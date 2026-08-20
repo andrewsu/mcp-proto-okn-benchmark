@@ -9,12 +9,15 @@ is added by writing a profile. The examples throughout use
 [`mcp-proto-okn`](https://github.com/sbl-sdsc/mcp-proto-okn), running **locally** over stdio
 or **remotely** over streamable HTTP.
 
-**Results so far** are in [`results/`](results/):
+**Results so far** — published at
+**[pwrose.github.io/mcp-proto-okn-benchmark](https://pwrose.github.io/mcp-proto-okn-benchmark/)**,
+where the figures render. The sources are in [`results/`](results/):
 
 - [`SUMMARY.md`](results/SUMMARY.md) — the completed three-model study: what it measures, what
-  the numbers say, and what they do not support. Also as
-  [`SUMMARY.html`](results/SUMMARY.html), a single self-contained file with the figures embedded.
+  the numbers say, and what they do not support.
+  ([read it](https://pwrose.github.io/mcp-proto-okn-benchmark/results/SUMMARY.html))
 - [`QUESTIONS.md`](results/QUESTIONS.md) — the same study read question by question.
+  ([read it](https://pwrose.github.io/mcp-proto-okn-benchmark/results/QUESTIONS.html))
 - Four cross-model figures, built by `results/build_comparison.py`.
 
 The runs behind them are in `runs-opus-cross/`, `runs-sonnet-cross/` and `runs-haiku-cross/`.
