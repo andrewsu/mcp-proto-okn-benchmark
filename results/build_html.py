@@ -40,17 +40,24 @@ _LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 #: Every markdown document in this folder that gets a standalone HTML copy.
 DOCUMENTS = ("SUMMARY.md", "QUESTIONS.md")
 
+#: Where markdown that is *not* converted has to be read instead. GitHub Pages
+#: serves a ``.md`` file as plain text, so a relative link to one hands the
+#: reader raw source; on github.com the same file renders.
+REPO = "https://github.com/pwrose/mcp-proto-okn-benchmark/blob/main/results"
+
 
 def _link(m: re.Match[str]) -> str:
-    """A link, repointed at the HTML copy when one is built.
+    """A link, repointed so it resolves from the published site.
 
-    Only for documents in :data:`DOCUMENTS`. Rewriting every ``.md`` target
-    would send a reader of the HTML to a file that was never generated —
-    ``README.md`` has no HTML copy and must keep pointing at the markdown.
+    Documents in :data:`DOCUMENTS` get their HTML copy. Any other markdown
+    target is sent to github.com, which renders it — a relative link would
+    resolve to a file Pages serves as plain text.
     """
     label, target = m.group(1), m.group(2)
     if target in DOCUMENTS:
         target = target[: -len(".md")] + ".html"
+    elif target.endswith(".md"):
+        target = f"{REPO}/{target}"
     return f'<a href="{target}">{label}</a>'
 
 
@@ -224,10 +231,38 @@ def build(name: str) -> None:
     print(f"  wrote results/{out.name}  ({len(page) // 1024} KB, self-contained)")
 
 
+#: Landing page for the published site. Pages serves the repository root, and
+#: without an index a visitor to the site root gets a 404 rather than the study.
+_INDEX = """<h1>What is an MCP server's tooling worth, and to which model?</h1>
+<p>Three models &mdash; Opus 5, Sonnet 5, Haiku 4.5 &mdash; answering the same twelve
+cross-graph questions over the Proto-OKN federation under three tool conditions:
+324 episodes.</p>
+<ul>
+<li><a href="results/SUMMARY.html">The study</a> &mdash; methods, four figures, and what the
+two ablations cost.</li>
+<li><a href="results/QUESTIONS.html">Question by question</a> &mdash; which questions
+discriminate between models, and which defeat all of them.</li>
+</ul>
+<p>The harness, the corpus and every recorded episode are in the
+<a href="https://github.com/pwrose/mcp-proto-okn-benchmark">repository</a>.</p>
+"""
+
+
 def main() -> None:
-    """Build an HTML copy of each results document."""
+    """Build an HTML copy of each results document, and the site index."""
     for name in DOCUMENTS:
         build(name)
+
+    root = HERE.parent
+    (root / ".nojekyll").write_text("")
+    (root / "index.html").write_text(
+        '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
+        "<title>What is an MCP server's tooling worth, and to which model?</title>\n"
+        f"<style>{_CSS}</style>\n</head>\n<body>\n{_INDEX}</body>\n</html>\n",
+        encoding="utf-8",
+    )
+    print("  wrote index.html and .nojekyll at the repository root")
 
 
 if __name__ == "__main__":
