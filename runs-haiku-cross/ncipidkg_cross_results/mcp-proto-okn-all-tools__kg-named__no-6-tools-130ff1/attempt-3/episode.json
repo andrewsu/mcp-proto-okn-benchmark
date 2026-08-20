@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 450.1,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've successfully identified and ranked the top 10 proteins involved in protein ubiquitination signaling relationships from ncipidkg that carry the most distinct annotated natural sequence variants recorded in prokn.\n\nThe analysis:\n- Found 467 proteins in curated protein-to-protein signaling relationships annotated with protein ubiquitination (GO:0016567) in ncipidkg\n- Cross-referenced these with natural sequence variant data in prokn\n- Identified the top 10 by variant count, ordered by descending variant count, alphabetically by symbol, then by IRI\n\n**Top result: TP53 with 1,364 variants**, followed by INSR (82), PIK3CA (55), and others down to NOTCH1 (8 variants).",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

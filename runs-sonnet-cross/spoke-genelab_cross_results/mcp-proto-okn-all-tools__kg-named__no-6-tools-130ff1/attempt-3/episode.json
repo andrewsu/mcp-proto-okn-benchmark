@@ -1,0 +1,11 @@
+{
+  "id": "spoke-genelab_cross",
+  "wall_s": 126.73,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the top 10 anatomical structures common to both sources, ordered by descending gene-expression-atlas assay count (ties broken by IRI):\n\n| structure_iri | spoke_genelab_assay_count | gene_expression_atlas_assay_count |\n|---|---|---|\n| UBERON_0000178 (blood) | 1216 | 674 |\n| UBERON_0000468 (multicellular organism) | 1242 | 640 |\n| UBERON_0002107 (liver) | 494 | 597 |\n| UBERON_0002048 (lung) | 72 | 483 |\n| UBERON_0002371 (bone marrow) | 68 | 301 |\n| UBERON_0000955 (brain) | 58 | 234 |\n| UBERON_0001155 (colon) | 56 | 183 |\n| UBERON_0000948 (heart) | 16 | 147 |\n| UBERON_0000922 (embryo) | 12 | 144 |\n| UBERON_0001911 (mammary gland) | 194 | 126 |",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

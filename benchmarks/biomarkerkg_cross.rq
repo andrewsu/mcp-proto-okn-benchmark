@@ -1,0 +1,40 @@
+#+ summary: Among proteins recorded both as a clinical biomarker diagnostic for some disease — as
+#+          opposed to indicating risk, prognosis or ongoing status — and as the target of a key
+#+          event in an adverse outcome pathway, return the 10 that appear in the most distinct
+#+          adverse outcome pathways. Return gene symbol, protein accession, and pathway count,
+#+          ordered by descending pathway count, then alphabetically by gene symbol, then by
+#+          accession to break ties.
+#+ tags:
+#+   - biomarkerkg
+#+   - biobricks-aopwiki
+
+PREFIX obo:  <http://purl.obolibrary.org/obo/>
+PREFIX aop:  <http://aopkb.org/aop_ontology#>
+PREFIX edam: <http://edamontology.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?geneSymbol ?accession (COUNT(DISTINCT ?aop) AS ?pathwayCount)
+WHERE {
+  # OBCI_1000002 = diagnostic for ; OBCI_1000009 = assessed entity (the protein assayed).
+  # Anchoring on the diagnostic-for edge keeps this to the ~200 protein biomarkers.
+  GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> {
+    ?biomarker obo:OBCI_1000002 ?disease ;
+               obo:OBCI_1000009 ?protein .
+    FILTER(STRSTARTS(STR(?protein), "http://purl.uniprot.org/uniprot/"))
+  }
+
+  # IRI normalization: biomarkerkg uses purl.uniprot.org/uniprot/{acc};
+  # AOP-Wiki's skos:exactMatch uses identifiers.org/uniprot/{acc}.
+  BIND(REPLACE(STR(?protein), "^.*/uniprot/", "") AS ?accession)
+  BIND(IRI(CONCAT("https://identifiers.org/uniprot/", ?accession)) AS ?aopProtein)
+
+  GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> {
+    ?target skos:exactMatch ?aopProtein ;
+            edam:data_2298  ?geneSymbol .
+    ?keyEvent edam:data_1025 ?target .
+    ?aop aop:has_key_event ?keyEvent .
+  }
+}
+GROUP BY ?geneSymbol ?accession
+ORDER BY DESC(?pathwayCount) ASC(?geneSymbol) ASC(?accession)
+LIMIT 10

@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 322.07,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the top 10 proteins by distinct annotated natural sequence variant count among those participating in curated protein-to-protein signaling relationships annotated with protein ubiquitination (GO_0016567).",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

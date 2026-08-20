@@ -1,0 +1,11 @@
+protein_symbol,protein_iri,variant_count
+TP53,http://purl.uniprot.org/uniprot/P04637,1363
+AR,http://purl.uniprot.org/uniprot/P10275,219
+ATM,http://purl.uniprot.org/uniprot/Q13315,188
+BRCA1,http://purl.uniprot.org/uniprot/P38398,170
+BRCA2,http://purl.uniprot.org/uniprot/P51587,160
+RET,http://purl.uniprot.org/uniprot/P07949,148
+MSH2,http://purl.uniprot.org/uniprot/P43246,139
+PSEN1,http://purl.uniprot.org/uniprot/P49768,137
+VHL,http://purl.uniprot.org/uniprot/P40337,133
+NOTCH3,http://purl.uniprot.org/uniprot/Q9UM47,131

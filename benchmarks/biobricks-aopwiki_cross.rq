@@ -1,0 +1,41 @@
+#+ summary: For the key event titled "Epithelial Mesenchymal Transition", take the human genes it
+#+          names as targets, and count for each how many distinct assays whose first experimental
+#+          group is spaceflight and whose second experimental group is ground control report that
+#+          gene as differentially expressed with an adjusted p-value at or below 0.05. Return
+#+          gene symbol, gene IRI, and assay count for the top 10 by descending assay count,
+#+          breaking ties alphabetically by gene symbol and then by gene IRI.
+#+ tags:
+#+   - biobricks-aopwiki
+#+   - spoke-genelab
+
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc:   <http://purl.org/dc/elements/1.1/>
+PREFIX edam: <http://edamontology.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX gl:   <https://purl.org/okn/frink/kg/spoke-genelab/schema/>
+
+SELECT ?symbol ?gene (COUNT(DISTINCT ?assay) AS ?assayCount)
+WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> {
+    ?keyEvent dc:title "Epithelial Mesenchymal Transition" ;
+              edam:data_1025 ?target .
+    ?target skos:exactMatch ?entrez .
+    FILTER(STRSTARTS(STR(?entrez), "https://identifiers.org/ncbigene/"))
+  }
+
+  BIND(IRI(CONCAT("http://www.ncbi.nlm.nih.gov/gene/",
+                  REPLACE(STR(?entrez), "^.*/ncbigene/", ""))) AS ?gene)
+
+  GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> {
+    ?assay gl:factor_space_1 "Space Flight" ;
+           gl:factor_space_2 "Ground Control" .
+    ?stmt rdf:subject    ?assay ;
+          rdf:object     ?gene ;
+          gl:adj_p_value ?adjPValue .
+    ?gene gl:symbol ?symbol .
+    FILTER(?adjPValue <= 0.05)
+  }
+}
+GROUP BY ?gene ?symbol
+ORDER BY DESC(?assayCount) ASC(?symbol) ASC(?gene)
+LIMIT 10

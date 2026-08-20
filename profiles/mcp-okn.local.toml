@@ -1,0 +1,8 @@
+# mcp-okn from a local checkout, over stdio. Adjust `cwd` to wherever the
+# repository lives.
+name = "mcp-okn"
+
+[upstream]
+transport = "stdio"
+command = "uv"
+args = ["run", "--directory", "~/GitRepositories/mcp-okn", "mcp-okn"]

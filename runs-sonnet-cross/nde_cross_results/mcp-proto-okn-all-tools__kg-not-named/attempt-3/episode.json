@@ -1,0 +1,11 @@
+{
+  "id": "nde_cross",
+  "wall_s": 397.82,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with 8 diseases that are both recorded health conditions of catalogued research datasets (from the NDE knowledge graph) and treated by at least one compound (from the SPOKE-OKN knowledge graph), joined via shared DOID identifiers. Results are ordered by descending dataset count, then descending compound count, then alphabetically by disease name.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

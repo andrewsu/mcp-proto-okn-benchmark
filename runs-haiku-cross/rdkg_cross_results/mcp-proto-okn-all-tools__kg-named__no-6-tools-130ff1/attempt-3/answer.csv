@@ -1,0 +1,17 @@
+phenotype name,phenotype IRI,total sample size,log odds ratio
+Fatigue,http://purl.obolibrary.org/obo/HP_0012378,328,1.73496
+Hypertension,http://purl.obolibrary.org/obo/HP_0000822,328,2.00853
+Vertigo,http://purl.obolibrary.org/obo/HP_0002321,298,1.62189
+Arrhythmia,http://purl.obolibrary.org/obo/HP_0011675,297,2.92615
+Hyperhidrosis,http://purl.obolibrary.org/obo/HP_0000975,295,2.9345
+Anxiety,http://purl.obolibrary.org/obo/HP_0000739,283,1.76205
+Nausea,http://purl.obolibrary.org/obo/HP_0002018,266,1.31002
+Hearing impairment,http://purl.obolibrary.org/obo/HP_0000365,222,2.02718
+Nausea and vomiting,http://purl.obolibrary.org/obo/HP_0002017,180,1.51482
+Stroke,http://purl.obolibrary.org/obo/HP_0001297,173,2.18261
+Fatigue,http://purl.obolibrary.org/obo/HP_0012378,67,1.33497
+Vertigo,http://purl.obolibrary.org/obo/HP_0002321,52,1.3457
+Stroke,http://purl.obolibrary.org/obo/HP_0001297,42,1.6057
+Hearing impairment,http://purl.obolibrary.org/obo/HP_0000365,32,1.58437
+Arrhythmia,http://purl.obolibrary.org/obo/HP_0011675,21,1.69747
+Hyperhidrosis,http://purl.obolibrary.org/obo/HP_0000975,14,1.67602

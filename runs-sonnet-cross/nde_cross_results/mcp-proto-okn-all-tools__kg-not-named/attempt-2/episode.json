@@ -1,0 +1,11 @@
+{
+  "id": "nde_cross",
+  "wall_s": 592.7,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "CSV submitted with 42 diseases that are both catalogued dataset health conditions (NDE) and treated by at least one compound (SPOKE-OKN), including disease name, full IRI, distinct dataset count, and distinct compound count, ordered by dataset count desc, compound count desc, then disease name.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

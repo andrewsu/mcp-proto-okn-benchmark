@@ -1,0 +1,83 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX bl:   <https://w3id.org/biolink/vocab/>\nPREFIX dig:  <https://purl.org/okn/frink/kg/digcfdekg/schema/>\n\nSELECT ?geneSymbol ?gene ?weight (COUNT(DISTINCT ?disease) AS ?diseaseEntryCount)\nWHERE {\n  GRAPH <https://purl.org/okn/frink/kg/digcfdekg> {\n    ?trait a dig:Trait ;\n           rdfs:label \"Retinitis pigmentosa\" .\n\n    # Anchor on the single trait, then walk in. Statements whose object is this trait and whose\n    # subject carries an NCBI Gene IRI are exactly the gene-to-trait edges, so matching on\n    # rdf:predicate is unnecessary and would force a full-predicate scan.\n    ?stmt rdf:object  ?trait ;\n          rdf:subject ?gene ;\n          dig:weight  ?weight .\n    ?gene rdfs:label ?geneSymbol .\n\n    # IRI-prefix FILTER rather than a type join: it evaluates locally and excludes\n    # gene-set subjects, which also carry weighted edges to a trait.\n    FILTER(STRSTARTS(STR(?gene), \"http://www.ncbi.nlm.nih.gov/gene/\"))\n  }\n\n  # IRI normalization: this graph mints genes as www.ncbi.nlm.nih.gov/gene/{entrez};\n  # the rare-disease catalogue uses identifiers.org/ncbigene/{entrez}.\n  BIND(IRI(REPLACE(STR(?gene),\n                   \"http://www.ncbi.nlm.nih.gov/gene/\",\n                   \"http://identifiers.org/ncbigene/\")) AS ?rareDiseaseGene)\n\n  # Every disease entry counts, with no filter on how the entry is identified. bl:related_to is\n  # materialized in BOTH directions in this graph, so subject/object choice does not matter.\n  # An earlier version of this benchmark restricted the count to entries carrying an individual\n  # disease-ontology IRI, which silently dropped three of the top-ranked genes; that restriction\n  # was not recoverable from the prose and is deliberately gone.\n  GRAPH <https://purl.org/okn/frink/kg/rdkg> {\n    ?rareDiseaseGene bl:related_to ?disease .\n  }\n}\nGROUP BY ?geneSymbol ?gene ?weight\nORDER BY DESC(?weight) ASC(?geneSymbol) ASC(?gene)\nLIMIT 10",
+  "answer_key_digest": "baae9ff8d52569f4",
+  "tags": [
+    "digcfdekg",
+    "rdkg"
+  ],
+  "id": "digcfdekg_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 1.04,
+  "error": null,
+  "vars": [
+    "geneSymbol",
+    "gene",
+    "weight",
+    "diseaseEntryCount"
+  ],
+  "rows": [
+    {
+      "geneSymbol": "CNGB1",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/1258",
+      "weight": 13.1,
+      "diseaseEntryCount": 1
+    },
+    {
+      "geneSymbol": "RP1",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/6101",
+      "weight": 13.1,
+      "diseaseEntryCount": 1
+    },
+    {
+      "geneSymbol": "TULP1",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/7287",
+      "weight": 13.1,
+      "diseaseEntryCount": 2
+    },
+    {
+      "geneSymbol": "RHO",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/6010",
+      "weight": 12.8,
+      "diseaseEntryCount": 6
+    },
+    {
+      "geneSymbol": "PDE6B",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/5158",
+      "weight": 12.0,
+      "diseaseEntryCount": 4
+    },
+    {
+      "geneSymbol": "RP1L1",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/94137",
+      "weight": 11.9,
+      "diseaseEntryCount": 1
+    },
+    {
+      "geneSymbol": "PDE6A",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/5145",
+      "weight": 11.6,
+      "diseaseEntryCount": 1
+    },
+    {
+      "geneSymbol": "ABCA4",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/24",
+      "weight": 11.5,
+      "diseaseEntryCount": 18
+    },
+    {
+      "geneSymbol": "CRX",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/1406",
+      "weight": 11.5,
+      "diseaseEntryCount": 9
+    },
+    {
+      "geneSymbol": "PRPH2",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/5961",
+      "weight": 11.4,
+      "diseaseEntryCount": 14
+    }
+  ]
+}

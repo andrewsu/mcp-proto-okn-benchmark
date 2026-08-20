@@ -1,0 +1,11 @@
+gene_symbol,gene_IRI,log2_fold_change,adjusted_p_value,T1D_beta_cell_direction
+INHBA,https://www.ncbi.nlm.nih.gov/gene/3624,4.9,4.19287e-14,Upregulated in T1D
+NEUROD1,https://www.ncbi.nlm.nih.gov/gene/4760,4.4,0.000440628,Downregulated in T1D
+EREG,https://www.ncbi.nlm.nih.gov/gene/2069,3.8,1.66262e-07,Upregulated in T1D
+IRF4,https://www.ncbi.nlm.nih.gov/gene/3662,3.8,4.9818e-05,Upregulated in T1D
+TNIP3,https://www.ncbi.nlm.nih.gov/gene/79931,3.8,2.16047e-10,Upregulated in T1D
+DAAM1,https://www.ncbi.nlm.nih.gov/gene/23002,3.7,3.91812e-54,Upregulated in T1D
+BIRC3,https://www.ncbi.nlm.nih.gov/gene/330,3.6,1.13689e-21,Upregulated in T1D
+EDN1,https://www.ncbi.nlm.nih.gov/gene/1906,3.6,4.3648e-06,Upregulated in T1D
+TNRC6B,https://www.ncbi.nlm.nih.gov/gene/23112,3.6,8.26778e-71,Upregulated in T1D
+LEO1,https://www.ncbi.nlm.nih.gov/gene/123169,3.5,5.90997e-32,Upregulated in T1D

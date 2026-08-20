@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 236.09,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The result joins spoke-okn chemicals (detected at locations via `FOUNDIN_CfL`, identified by PubChem InChIKey IRIs) with prokn's curated `schema:Drug` catalogue on InChIKey (`inchi_key_string`), using MW from `obo:MI_2025`.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

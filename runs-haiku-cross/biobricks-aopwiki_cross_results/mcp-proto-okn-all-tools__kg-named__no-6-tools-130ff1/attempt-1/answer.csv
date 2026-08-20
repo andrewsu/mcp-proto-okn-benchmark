@@ -1,0 +1,11 @@
+gene_symbol,gene_iri,assay_count
+FGFR1,https://identifiers.org/hgnc/FGFR1,7
+MAPK1,https://identifiers.org/hgnc/MAPK1,6
+MET,https://identifiers.org/hgnc/MET,6
+VIM,https://identifiers.org/hgnc/VIM,6
+IL6,https://identifiers.org/hgnc/IL6,5
+ZEB1,https://identifiers.org/hgnc/ZEB1,5
+EGF,https://identifiers.org/hgnc/EGF,4
+HGF,https://identifiers.org/hgnc/HGF,4
+SNAI1,https://identifiers.org/hgnc/SNAI1,4
+TWIST1,https://identifiers.org/hgnc/TWIST1,4

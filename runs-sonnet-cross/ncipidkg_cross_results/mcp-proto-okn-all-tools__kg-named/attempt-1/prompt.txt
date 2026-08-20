@@ -1,0 +1,6 @@
+Among proteins that take part — on either side — in a curated protein-to-protein signaling relationship annotated with the biological process protein ubiquitination, return the 10 carrying the most distinct annotated natural sequence variants on record elsewhere. Return protein symbol, protein IRI, and variant count, ordered by descending variant count, then alphabetically by protein symbol, then by protein IRI to break ties.
+
+Use these knowledge graphs: ncipidkg, prokn.
+
+Save the results as a csv file, no prose!
+Call the submit_csv tool with the complete result table. Use a header row of column names. Write IRIs in full — the complete IRI, not a prefixed or abbreviated form.

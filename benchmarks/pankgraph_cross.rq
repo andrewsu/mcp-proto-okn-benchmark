@@ -1,0 +1,35 @@
+#+ summary: For the pancreatic-islet gene GCK, list the biological processes it is functionally
+#+          annotated with, and for each report how many distinct proteins a separate source
+#+          records as involved in that same process. Return process name, process IRI, and
+#+          protein count for the top 10 by descending protein count, breaking ties alphabetically
+#+          by process name and then by process IRI.
+#+ tags:
+#+   - pankgraph
+#+   - prokn
+
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX bl:   <https://w3id.org/biolink/vocab/>
+PREFIX obo:  <http://purl.obolibrary.org/obo/>
+
+SELECT ?processName ?process (COUNT(DISTINCT ?protein) AS ?proteinCount)
+WHERE {
+  # Anchor on the single gene. Its functional annotations are reified statements, so the
+  # gene is reached through rdf:subject rather than a direct predicate.
+  GRAPH <https://purl.org/okn/frink/kg/pankgraph> {
+    ?gene rdfs:label "GCK" .
+    ?statement rdf:subject   ?gene ;
+               rdf:predicate bl:functional_association ;
+               rdf:object    ?process .
+  }
+
+  # Both graphs use the raw Gene Ontology IRI here, so this is a direct join with no rewrite.
+  # RO_0002331 = involved in.
+  GRAPH <https://purl.org/okn/frink/kg/prokn> {
+    ?process rdfs:label ?processName .
+    ?protein obo:RO_0002331 ?process .
+  }
+}
+GROUP BY ?process ?processName
+ORDER BY DESC(?proteinCount) ASC(?processName) ASC(?process)
+LIMIT 10

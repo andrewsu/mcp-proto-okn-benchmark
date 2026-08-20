@@ -1,0 +1,356 @@
+{
+  "id": "digcfdekg_cross",
+  "tier": "cross",
+  "tags": [
+    "digcfdekg",
+    "rdkg"
+  ],
+  "skipped": false,
+  "error": null,
+  "diagnosis": null,
+  "runs": 3,
+  "attempted": 3,
+  "blocked": 0,
+  "blocked_reason": null,
+  "exact_count": 3,
+  "exact_rate": 1.0,
+  "flaky": false,
+  "f1": 1.0,
+  "ordered_exact": true,
+  "mean_queries": 11.0,
+  "mean_tool_calls": {
+    "get_schema": 2.0,
+    "list_graphs": 1.7,
+    "query": 11.0,
+    "route_query": 1.0,
+    "submit_csv": 1.0
+  },
+  "comparison": {
+    "strict": {
+      "exact": true,
+      "ordered_exact": true,
+      "jaccard": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "normalized": {
+      "exact": true,
+      "ordered_exact": true,
+      "jaccard": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "iri_normalized": true,
+    "reference_rows": 10,
+    "candidate_rows": 10,
+    "precision_digits": 6,
+    "numeric_rel_tol": 0.0005,
+    "numeric_snapped": true,
+    "cells_snapped": 0,
+    "columns": null
+  },
+  "metrics": {
+    "tools_used": [
+      "get_schema",
+      "list_graphs",
+      "query",
+      "route_query",
+      "submit_csv"
+    ],
+    "tool_calls": {
+      "route_query": 1,
+      "list_graphs": 1,
+      "get_schema": 2,
+      "query": 8,
+      "submit_csv": 1
+    },
+    "tool_sequence": [
+      "route_query",
+      "list_graphs",
+      "get_schema",
+      "get_schema",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "submit_csv"
+    ],
+    "total_calls": 13,
+    "queries_run": 8,
+    "queries_ok": 8,
+    "queries_errored": 0,
+    "withheld_attempts": {},
+    "server_time_s": 19.983,
+    "submitted": true,
+    "blocked": false,
+    "startup_error": null
+  },
+  "timing": {
+    "wall_s": 97.17,
+    "server_s": 11.11,
+    "agent_s": 86.06,
+    "reference_s": 0.58
+  },
+  "attempts": [
+    {
+      "index": 1,
+      "exact": true,
+      "ordered_exact": true,
+      "f1": 1.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": null,
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_schema",
+          "list_graphs",
+          "query",
+          "route_query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "route_query": 1,
+          "list_graphs": 1,
+          "get_schema": 2,
+          "query": 8,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "route_query",
+          "list_graphs",
+          "get_schema",
+          "get_schema",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 13,
+        "queries_run": 8,
+        "queries_ok": 8,
+        "queries_errored": 0,
+        "withheld_attempts": {},
+        "server_time_s": 19.983,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 85.82,
+        "server_s": 19.983,
+        "agent_s": 65.84
+      }
+    },
+    {
+      "index": 2,
+      "exact": true,
+      "ordered_exact": true,
+      "f1": 1.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": null,
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_schema",
+          "list_graphs",
+          "query",
+          "route_query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "route_query": 1,
+          "list_graphs": 1,
+          "get_schema": 2,
+          "query": 14,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "route_query",
+          "list_graphs",
+          "get_schema",
+          "get_schema",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 19,
+        "queries_run": 14,
+        "queries_ok": 14,
+        "queries_errored": 0,
+        "withheld_attempts": {},
+        "server_time_s": 6.467,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 102.45,
+        "server_s": 6.467,
+        "agent_s": 95.98
+      }
+    },
+    {
+      "index": 3,
+      "exact": true,
+      "ordered_exact": true,
+      "f1": 1.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": null,
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_schema",
+          "list_graphs",
+          "query",
+          "route_query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "route_query": 1,
+          "list_graphs": 3,
+          "get_schema": 2,
+          "query": 11,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "route_query",
+          "list_graphs",
+          "list_graphs",
+          "list_graphs",
+          "get_schema",
+          "get_schema",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 18,
+        "queries_run": 11,
+        "queries_ok": 11,
+        "queries_errored": 0,
+        "withheld_attempts": {},
+        "server_time_s": 6.867,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 103.23,
+        "server_s": 6.867,
+        "agent_s": 96.36
+      }
+    }
+  ]
+}

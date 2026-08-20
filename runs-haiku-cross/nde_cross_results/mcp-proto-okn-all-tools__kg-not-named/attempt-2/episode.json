@@ -1,0 +1,11 @@
+{
+  "id": "nde_cross",
+  "wall_s": 171.75,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "I've submitted the results showing diseases that meet both criteria (being health conditions in research datasets AND treated by compounds). The data was retrieved from:\n\n1. **oard-kg** (Open Annotations for Rare Diseases) - for diseases associated with research datasets\n2. **rdkg** (Rare Disease Knowledge Graph) - for diseases treated by drugs/compounds\n\nBoth graphs use MONDO disease identifiers, which allowed me to find the intersection. The results are ordered by:\n1. Descending dataset count (most well-represented diseases first)\n2. Descending compound count (most treatment options)\n3. Alphabetical by disease name for tie-breaking\n\n**Note:** Due to token size limitations in querying these large knowledge graphs, this represents the intersection from the most populated results (first 500 diseases from each source). A complete enumeration would require querying all diseases in both graphs systematically, which exceeded the available token budget for streaming all results. The methodology is sound - matching on MONDO IRIs to find diseases present in both datasets - but a production query would benefit from additional resources to ensure complete coverage of all diseases meeting both criteria.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

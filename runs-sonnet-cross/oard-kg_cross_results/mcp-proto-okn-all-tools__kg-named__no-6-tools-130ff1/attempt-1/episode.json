@@ -1,0 +1,11 @@
+{
+  "id": "oard-kg_cross",
+  "wall_s": 193.04,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the top 10 diseases having both curated diagnostic biomarkers (biomarkerkg, via `OBCI_1000002 diagnostic_for`) and EHR-derived disease-to-phenotype associations (oard-kg), ordered by descending biomarker count, then descending phenotype count, then alphabetically.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

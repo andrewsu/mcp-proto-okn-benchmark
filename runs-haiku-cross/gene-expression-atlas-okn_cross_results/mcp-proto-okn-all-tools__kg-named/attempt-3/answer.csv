@@ -1,0 +1,11 @@
+gene_symbol,gene_iri,log2_fold_change,adjusted_p_value,beta_cell_regulation_direction
+DCDC2,https://www.ncbi.nlm.nih.gov/gene/51473,5.2,1.48403e-14,down
+INHBA,https://www.ncbi.nlm.nih.gov/gene/3624,4.9,4.19287e-14,up
+NEFM,https://www.ncbi.nlm.nih.gov/gene/4741,4.5,1.41352e-13,down
+NEUROD1,https://www.ncbi.nlm.nih.gov/gene/4760,4.4,0.000440628,up
+MYLK4,https://www.ncbi.nlm.nih.gov/gene/340156,3.9,7.27652e-19,up
+SYT13,https://www.ncbi.nlm.nih.gov/gene/57586,3.8,0.00135079,down
+ZBTB20,https://www.ncbi.nlm.nih.gov/gene/26137,3.8,6.46043e-55,up
+ZBTB43,https://www.ncbi.nlm.nih.gov/gene/23099,3.8,3.56607e-82,down
+ZFP3,https://www.ncbi.nlm.nih.gov/gene/124961,3.8,3.47357e-11,up
+ZNF441,https://www.ncbi.nlm.nih.gov/gene/126068,3.8,1.04392e-44,up

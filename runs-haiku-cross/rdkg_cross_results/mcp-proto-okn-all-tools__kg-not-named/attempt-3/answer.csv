@@ -1,0 +1,11 @@
+Phenotype Name,Phenotype IRI,Total Sample Size,Log Odds Ratio
+Fatigue,http://purl.obolibrary.org/obo/HP_0012378,328,1.73496
+Hypertension,http://purl.obolibrary.org/obo/HP_0000822,328,2.00853
+Vertigo,http://purl.obolibrary.org/obo/HP_0002321,298,1.62189
+Arrhythmia,http://purl.obolibrary.org/obo/HP_0011675,297,2.92615
+Hyperhidrosis,http://purl.obolibrary.org/obo/HP_0000975,295,2.9345
+Anxiety,http://purl.obolibrary.org/obo/HP_0000739,283,1.76205
+Nausea and vomiting,http://purl.obolibrary.org/obo/HP_0002017,180,1.51482
+Myalgia,http://purl.obolibrary.org/obo/HP_0003326,170,1.58979
+Paresthesia,http://purl.obolibrary.org/obo/HP_0003401,166,1.90899
+Hematuria,http://purl.obolibrary.org/obo/HP_0000790,161,1.84594

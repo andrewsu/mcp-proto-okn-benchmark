@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 372.93,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the 10 proteins (symbol, IRI, variant count) ranked by descending natural-variant annotation count, with ties broken alphabetically by symbol.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

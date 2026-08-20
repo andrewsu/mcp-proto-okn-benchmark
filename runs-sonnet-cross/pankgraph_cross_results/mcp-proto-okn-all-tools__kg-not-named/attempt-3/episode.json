@@ -1,0 +1,11 @@
+{
+  "id": "pankgraph_cross",
+  "wall_s": 174.57,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the top 10 biological processes GCK is functionally annotated with (from PanKgraph), along with distinct protein counts recorded by ProKN (via the RO_0002331 \"involved in\" relation) for each matching GO biological process term.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

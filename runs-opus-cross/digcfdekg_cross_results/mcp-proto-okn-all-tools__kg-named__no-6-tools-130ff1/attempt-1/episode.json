@@ -1,0 +1,11 @@
+{
+  "id": "digcfdekg_cross",
+  "wall_s": 148.65,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The top 10 retinitis pigmentosa (Orphanet_791) gene-to-trait associations from digcfdekg (PIGEAN weights), filtered to genes that rdkg links to ≥1 disease, with their rdkg disease counts.",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

@@ -1,0 +1,43 @@
+disease_name,disease_iri,dataset_count,compound_count
+leukemia,http://purl.obolibrary.org/obo/DOID_1240,3954,2
+prostate cancer,http://purl.obolibrary.org/obo/DOID_10283,2974,4
+diabetes mellitus,http://purl.obolibrary.org/obo/DOID_9351,2487,2
+colorectal cancer,http://purl.obolibrary.org/obo/DOID_9256,2010,7
+rheumatoid arthritis,http://purl.obolibrary.org/obo/DOID_7148,2006,4
+ovarian cancer,http://purl.obolibrary.org/obo/DOID_2394,1870,2
+glioblastoma,http://purl.obolibrary.org/obo/DOID_3068,1671,1
+squamous cell carcinoma,http://purl.obolibrary.org/obo/DOID_1749,1482,1
+asthma,http://purl.obolibrary.org/obo/DOID_2841,1043,3
+pancreatitis,http://purl.obolibrary.org/obo/DOID_4989,975,1
+brain cancer,http://purl.obolibrary.org/obo/DOID_1319,862,2
+multiple sclerosis,http://purl.obolibrary.org/obo/DOID_2377,797,3
+chronic obstructive pulmonary disease,http://purl.obolibrary.org/obo/DOID_3083,738,5
+Obesity,http://purl.obolibrary.org/obo/DOID_9970,735,3
+inflammatory bowel disease,http://purl.obolibrary.org/obo/DOID_0050589,574,1
+schizophrenia,http://purl.obolibrary.org/obo/DOID_5419,545,2
+Psoriasis,http://purl.obolibrary.org/obo/DOID_8893,438,2
+epilepsy,http://purl.obolibrary.org/obo/DOID_1826,416,2
+kidney cancer,http://purl.obolibrary.org/obo/DOID_263,247,1
+cervical cancer,http://purl.obolibrary.org/obo/DOID_4362,190,2
+thyroid cancer,http://purl.obolibrary.org/obo/DOID_1781,152,2
+non-Hodgkin lymphoma,http://purl.obolibrary.org/obo/DOID_0060060,145,3
+breast carcinoma,http://purl.obolibrary.org/obo/DOID_3459,138,8
+glaucoma,http://purl.obolibrary.org/obo/DOID_1686,134,1
+skin cancer,http://purl.obolibrary.org/obo/DOID_4159,129,2
+polycystic ovary syndrome,http://purl.obolibrary.org/obo/DOID_11612,110,1
+chronic kidney disease,http://purl.obolibrary.org/obo/DOID_784,99,2
+esophageal cancer,http://purl.obolibrary.org/obo/DOID_5041,86,2
+breast cancer,http://purl.obolibrary.org/obo/DOID_1612,79,8
+thalassemia,http://purl.obolibrary.org/obo/DOID_10241,62,1
+gastroesophageal reflux disease,http://purl.obolibrary.org/obo/DOID_8534,61,2
+acne,http://purl.obolibrary.org/obo/DOID_6543,55,4
+trachoma,http://purl.obolibrary.org/obo/DOID_11265,29,1
+biliary tract cancer,http://purl.obolibrary.org/obo/DOID_4607,13,1
+cocaine dependence,http://purl.obolibrary.org/obo/DOID_9975,11,1
+liver cancer,http://purl.obolibrary.org/obo/DOID_3571,5,2
+scabies,http://purl.obolibrary.org/obo/DOID_8295,5,2
+seborrheic dermatitis,http://purl.obolibrary.org/obo/DOID_8741,5,2
+uterine cancer,http://purl.obolibrary.org/obo/DOID_363,5,1
+urinary bladder cancer,http://purl.obolibrary.org/obo/DOID_11054,3,2
+conduct disorder,http://purl.obolibrary.org/obo/DOID_12995,2,1
+colon adenocarcinoma,http://purl.obolibrary.org/obo/DOID_234,1,3

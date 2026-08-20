@@ -1,0 +1,11 @@
+gene_symbol,protein_accession,pathway_count
+CAT,https://identifiers.org/uniprot/A0A384P5Q0,69
+BCL2,https://identifiers.org/uniprot/A0A024R2B3,46
+TP53,https://identifiers.org/uniprot/A0A087WT22,45
+FGFR1,https://identifiers.org/uniprot/A0A0S2Z3Q6,29
+FOS,https://identifiers.org/uniprot/G3V289,23
+CDKN1A,https://identifiers.org/uniprot/A0A024RCX5,16
+EGFR,https://identifiers.org/uniprot/C9JYS6,8
+RARA,https://identifiers.org/uniprot/A8MUP8,6
+BRCA2,https://identifiers.org/uniprot/A0A590UJ24,5
+CCND1,https://identifiers.org/uniprot/F5H437,5

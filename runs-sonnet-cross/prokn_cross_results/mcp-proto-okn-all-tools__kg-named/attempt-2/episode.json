@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 121.33,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the 10 chemicals detected at the most distinct monitored locations that also match entries in the curated compound catalogue (joined via shared InChIKey structure identifiers), including chemical name, structure identifier, molecular weight, and location count.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

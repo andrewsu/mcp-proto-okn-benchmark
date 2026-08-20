@@ -1,0 +1,11 @@
+Disease Name,Disease IRI,Biomarker Count,Phenotype Count
+gastrointestinal stromal tumor,http://purl.obolibrary.org/obo/MONDO_0011719,4342,482
+rhabdoid tumor,http://purl.obolibrary.org/obo/MONDO_0002728,2809,24
+prostate cancer,http://purl.obolibrary.org/obo/MONDO_0008315,2442,1218
+PTEN hamartoma tumor syndrome,http://purl.obolibrary.org/obo/MONDO_0017623,1174,11
+acute myeloid leukemia,http://purl.obolibrary.org/obo/MONDO_0018874,927,1486
+parathyroid gland carcinoma,http://purl.obolibrary.org/obo/MONDO_0012004,766,36
+juvenile myelomonocytic leukemia,http://purl.obolibrary.org/obo/MONDO_0011908,674,698
+systemic lupus erythematosus,http://purl.obolibrary.org/obo/MONDO_0007915,520,766
+lung adenocarcinoma,http://purl.obolibrary.org/obo/MONDO_0005061,376,330
+papillary renal cell carcinoma,http://purl.obolibrary.org/obo/MONDO_0017884,364,240

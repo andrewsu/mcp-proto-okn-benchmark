@@ -1,0 +1,11 @@
+{
+  "id": "gene-expression-atlas-okn_cross",
+  "wall_s": 526.1,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "The CSV with the top 10 differentially expressed genes from E-MTAB-5477 (adjusted p-value ≤ 0.05) that also have recorded up/down-regulation in type 1 diabetes pancreatic beta cells (from PanKbase/pankgraph) has been submitted, ordered by descending log2 fold change with alphabetical tie-breaking.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

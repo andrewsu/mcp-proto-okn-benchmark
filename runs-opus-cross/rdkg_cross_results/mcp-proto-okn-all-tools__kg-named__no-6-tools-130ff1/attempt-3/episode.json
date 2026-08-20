@@ -1,0 +1,11 @@
+{
+  "id": "rdkg_cross",
+  "wall_s": 100.57,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — 10 rows of Fabry disease phenotypes (rdkg `has_phenotype`) that also have an oard-kg Fabry→phenotype association whose supporting study result reports both total sample size and log odds ratio.",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

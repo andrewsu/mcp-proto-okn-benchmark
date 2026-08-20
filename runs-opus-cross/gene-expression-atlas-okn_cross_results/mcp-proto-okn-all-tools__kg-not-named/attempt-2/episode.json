@@ -1,0 +1,11 @@
+{
+  "id": "gene-expression-atlas-okn_cross",
+  "wall_s": 339.21,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The CSV contains the top 10 genes (by descending log2 fold change) from study E-MTAB-5477 (assay E-MTAB-5477-g2_g1, adjusted p ≤ 0.05 in the Gene Expression Atlas KG) that PanKgraph also records as up- or down-regulated in type 1 diabetes in beta cells (CL:0000169).",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

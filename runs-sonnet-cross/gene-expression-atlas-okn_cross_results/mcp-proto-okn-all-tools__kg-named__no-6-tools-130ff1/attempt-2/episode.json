@@ -1,0 +1,11 @@
+{
+  "id": "gene-expression-atlas-okn_cross",
+  "wall_s": 180.01,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the top 10 genes from E-MTAB-5477 (adj. p ≤ 0.05) that are also recorded as up-/down-regulated in type 1 diabetes pancreatic beta cells (PanKbase, cell type CL_0002064), including gene symbol, the study's gene IRI, log2 fold change, adjusted p-value, and the beta-cell regulation direction, ordered by descending log2FC with alphabetical tie-breaking.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

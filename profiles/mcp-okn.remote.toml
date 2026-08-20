@@ -1,0 +1,8 @@
+# mcp-okn, as deployed. Note the hosted build drifts behind the repo, so a run
+# against it is attributable to whatever it is serving that day — the probe and
+# meta.json record the build hash for exactly that reason.
+name = "mcp-okn"
+
+[upstream]
+transport = "http"
+url = "https://apps.okn.us/okn-mcp-dev/mcp"

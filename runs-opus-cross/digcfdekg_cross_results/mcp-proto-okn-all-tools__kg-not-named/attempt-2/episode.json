@@ -1,0 +1,11 @@
+{
+  "id": "digcfdekg_cross",
+  "wall_s": 102.45,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — top 10 retinitis pigmentosa (Orphanet:791) gene-to-trait associations from the CFDE REVEAL graph, filtered to genes the Rare Disease KG links to ≥1 disease, with disease counts.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

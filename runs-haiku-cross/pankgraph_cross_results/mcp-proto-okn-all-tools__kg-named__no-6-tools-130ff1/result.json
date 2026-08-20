@@ -1,0 +1,242 @@
+{
+  "id": "pankgraph_cross",
+  "tier": "cross",
+  "tags": [
+    "pankgraph",
+    "prokn"
+  ],
+  "skipped": false,
+  "error": "agent timed out after 900.0s",
+  "diagnosis": null,
+  "runs": 3,
+  "attempted": 3,
+  "blocked": 0,
+  "blocked_reason": null,
+  "exact_count": 0,
+  "exact_rate": 0.0,
+  "flaky": false,
+  "f1": 0.0,
+  "ordered_exact": false,
+  "mean_queries": 14.0,
+  "mean_tool_calls": {
+    "multi_graph_query": 11.3,
+    "query": 2.7
+  },
+  "comparison": null,
+  "metrics": {
+    "tools_used": [
+      "multi_graph_query"
+    ],
+    "tool_calls": {
+      "multi_graph_query": 34
+    },
+    "tool_sequence": [
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query",
+      "multi_graph_query"
+    ],
+    "total_calls": 34,
+    "queries_run": 34,
+    "queries_ok": 34,
+    "queries_errored": 0,
+    "queries_introspective": 8,
+    "withheld_attempts": {},
+    "leaks_blocked": {},
+    "server_time_s": 218.805,
+    "submitted": false,
+    "blocked": false,
+    "startup_error": null
+  },
+  "timing": {
+    "wall_s": 900.03,
+    "server_s": 81.72,
+    "agent_s": 818.3,
+    "reference_s": 0.31
+  },
+  "attempts": [
+    {
+      "index": 1,
+      "exact": false,
+      "ordered_exact": false,
+      "f1": 0.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": "agent timed out after 900.0s",
+      "diagnosis": null,
+      "comparison": null,
+      "metrics": {
+        "tools_used": [
+          "multi_graph_query"
+        ],
+        "tool_calls": {
+          "multi_graph_query": 34
+        },
+        "tool_sequence": [
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query",
+          "multi_graph_query"
+        ],
+        "total_calls": 34,
+        "queries_run": 34,
+        "queries_ok": 34,
+        "queries_errored": 0,
+        "queries_introspective": 8,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 218.805,
+        "submitted": false,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 900.02,
+        "server_s": 218.805,
+        "agent_s": 681.21
+      }
+    },
+    {
+      "index": 2,
+      "exact": false,
+      "ordered_exact": false,
+      "f1": 0.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": "agent timed out after 900.0s",
+      "diagnosis": null,
+      "comparison": null,
+      "metrics": {
+        "tools_used": [
+          "query"
+        ],
+        "tool_calls": {
+          "query": 4
+        },
+        "tool_sequence": [
+          "query",
+          "query",
+          "query",
+          "query"
+        ],
+        "total_calls": 4,
+        "queries_run": 4,
+        "queries_ok": 4,
+        "queries_errored": 0,
+        "queries_introspective": 3,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 14.137,
+        "submitted": false,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 900.04,
+        "server_s": 14.137,
+        "agent_s": 885.9
+      }
+    },
+    {
+      "index": 3,
+      "exact": false,
+      "ordered_exact": false,
+      "f1": 0.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": "agent timed out after 900.0s",
+      "diagnosis": null,
+      "comparison": null,
+      "metrics": {
+        "tools_used": [
+          "query"
+        ],
+        "tool_calls": {
+          "query": 4
+        },
+        "tool_sequence": [
+          "query",
+          "query",
+          "query",
+          "query"
+        ],
+        "total_calls": 4,
+        "queries_run": 4,
+        "queries_ok": 4,
+        "queries_errored": 0,
+        "queries_introspective": 2,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 12.221,
+        "submitted": false,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 900.02,
+        "server_s": 12.221,
+        "agent_s": 887.8
+      }
+    }
+  ]
+}

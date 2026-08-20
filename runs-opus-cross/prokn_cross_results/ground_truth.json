@@ -1,0 +1,83 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX bl:      <https://w3id.org/biolink/vocab/>\nPREFIX obo:     <http://purl.obolibrary.org/obo/>\nPREFIX so:      <https://purl.org/okn/frink/kg/spoke-okn/schema/>\nPREFIX chemrof: <https://chemkg.github.io/chemrof/>\n\nSELECT ?chemicalName ?structureKey ?molecularWeight (COUNT(DISTINCT ?location) AS ?locationCount)\nWHERE {\n  # The chemical node IRI IS the structure key; strip it off rather than looking for a\n  # separate identifier predicate.\n  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> {\n    ?chemical a bl:ChemicalEntity ;\n              rdfs:label     ?chemicalName ;\n              so:FOUNDIN_CfL ?location .\n    FILTER(CONTAINS(STR(?chemical), \"/inchikey/\"))\n    BIND(REPLACE(STR(?chemical), \".*/inchikey/\", \"\") AS ?structureKey)\n  }\n\n  # The compound catalogue stores the same key as a plain literal, so the join is\n  # literal-to-literal. MI_2025 = molecular weight.\n  GRAPH <https://purl.org/okn/frink/kg/prokn> {\n    ?compound chemrof:inchi_key_string ?structureKey ;\n              obo:MI_2025              ?molecularWeight .\n  }\n}\nGROUP BY ?chemicalName ?structureKey ?molecularWeight\nORDER BY DESC(?locationCount) ASC(?chemicalName) ASC(?structureKey)\nLIMIT 10",
+  "answer_key_digest": "cea87737e47997e5",
+  "tags": [
+    "prokn",
+    "spoke-okn"
+  ],
+  "id": "prokn_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 4.89,
+  "error": null,
+  "vars": [
+    "chemicalName",
+    "structureKey",
+    "molecularWeight",
+    "locationCount"
+  ],
+  "rows": [
+    {
+      "chemicalName": "Toluene",
+      "structureKey": "YXFVVABEGXRONW-UHFFFAOYSA-N",
+      "molecularWeight": 92.14,
+      "locationCount": 5059
+    },
+    {
+      "chemicalName": "Ammonia",
+      "structureKey": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+      "molecularWeight": 17.03,
+      "locationCount": 4763
+    },
+    {
+      "chemicalName": "Naphthalene",
+      "structureKey": "UFWIBTONFRDIAS-UHFFFAOYSA-N",
+      "molecularWeight": 128.17,
+      "locationCount": 4256
+    },
+    {
+      "chemicalName": "Trichloroethylene",
+      "structureKey": "XSTXAVWGXDQKEL-UHFFFAOYSA-N",
+      "molecularWeight": 131.39,
+      "locationCount": 3987
+    },
+    {
+      "chemicalName": "Tetrachloroethylene",
+      "structureKey": "CYTYCFOTNPOANT-UHFFFAOYSA-N",
+      "molecularWeight": 165.83,
+      "locationCount": 3935
+    },
+    {
+      "chemicalName": "Ethylene Glycol",
+      "structureKey": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+      "molecularWeight": 62.07,
+      "locationCount": 3904
+    },
+    {
+      "chemicalName": "Phenol",
+      "structureKey": "ISWSIDIOOBJBQZ-UHFFFAOYSA-N",
+      "molecularWeight": 94.11,
+      "locationCount": 3796
+    },
+    {
+      "chemicalName": "Formaldehyde",
+      "structureKey": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+      "molecularWeight": 30.03,
+      "locationCount": 3774
+    },
+    {
+      "chemicalName": "Vinyl Chloride",
+      "structureKey": "BZHJMEDXRYGGRV-UHFFFAOYSA-N",
+      "molecularWeight": 62.5,
+      "locationCount": 3682
+    },
+    {
+      "chemicalName": "Chloroform",
+      "structureKey": "HEDRZPFGACZZDS-UHFFFAOYSA-N",
+      "molecularWeight": 119.38,
+      "locationCount": 3651
+    }
+  ]
+}

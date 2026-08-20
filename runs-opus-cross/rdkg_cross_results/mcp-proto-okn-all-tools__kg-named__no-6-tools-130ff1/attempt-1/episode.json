@@ -1,0 +1,11 @@
+{
+  "id": "rdkg_cross",
+  "wall_s": 135.66,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — 10 rows of Fabry disease phenotypes (HPO features from rdkg) matched to OARD EHR co-occurrence associations with Fabry disease, ranked by total sample size.",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

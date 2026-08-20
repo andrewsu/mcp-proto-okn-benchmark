@@ -1,0 +1,11 @@
+{
+  "id": "spoke-okn_cross",
+  "wall_s": 311.11,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The result joins the 607 genes associated with cardiomyopathy (DOID_0050700) in spoke-okn with the weighted Gene_to_Trait associations in digcfdekg (matched on NCBI Gene IDs), taking the 10 highest weights.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

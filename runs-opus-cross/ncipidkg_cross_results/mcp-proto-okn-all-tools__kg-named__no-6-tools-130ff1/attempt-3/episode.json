@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 423.49,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. \n\n**Method:** In `ncipidkg`, I collected all proteins (`SIO_010043`) appearing as subject or object of curated statements annotated `processType = GO_0016567` (protein ubiquitination) — 466 protein nodes. Each node's `owl:sameAs` accession set was used to bridge to `prokn`, where distinct natural sequence variants (`biolink:has_sequence_variant` → `uniprot:Natural_Variant_Annotation`) were counted per protein group.\n\n| protein_symbol | protein_iri | variant_count |\n|---|---|---|\n| TP53 | http://purl.uniprot.org/uniprot/P04637 | 1363 |\n| AR | http://purl.uniprot.org/uniprot/A0A0B4J1T2 | 219 |\n| ATM | http://purl.uniprot.org/uniprot/B2RNX5 | 188 |\n| BRCA1 | http://purl.uniprot.org/uniprot/E9PFZ0 | 170 |\n| BRCA2 | http://purl.uniprot.org/uniprot/O00183 | 160 |\n| RET | http://purl.uniprot.org/uniprot/A8K6Z2 | 148 |\n| MSH2 | http://purl.uniprot.org/uniprot/B4E2Z2 | 139 |\n| PSEN1 | http://purl.uniprot.org/uniprot/B2R6D3 | 137 |\n| VHL | http://purl.uniprot.org/uniprot/B2RE45 | 133 |\n| NOTCH3 | http://purl.uniprot.org/uniprot/Q9UEB3 | 131 |\n\n(Next-highest were NF1 at 111 and CDKN2A at 103, so the cutoff is unambiguous.)",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

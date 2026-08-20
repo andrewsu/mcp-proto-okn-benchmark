@@ -1,0 +1,11 @@
+{
+  "id": "gene-expression-atlas-okn_cross",
+  "wall_s": 369.44,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The table joins the E-MTAB-5477 differential-expression results (Gene Expression Atlas KG, adj. p ≤ 0.05, assay E-MTAB-5477-g2_g1) with PanKgraph's T1D beta-cell (CL:0000169) up/down-regulation records, matched on gene symbol, ranked by descending log2 fold change.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

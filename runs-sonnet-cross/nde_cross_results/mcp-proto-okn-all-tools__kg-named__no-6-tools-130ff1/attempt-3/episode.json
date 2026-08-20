@@ -1,0 +1,11 @@
+{
+  "id": "nde_cross",
+  "wall_s": 116.52,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with 8 diseases that both have datasets in NDE and treating compounds in SPOKE, ordered by dataset count, then compound count, then alphabetically.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

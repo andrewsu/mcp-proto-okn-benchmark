@@ -1,0 +1,11 @@
+{
+  "id": "spoke-genelab_cross",
+  "wall_s": 308.85,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the results as a CSV with the top 10 anatomical structures common to both sources, ordered by descending assay count in the gene expression atlas collection.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

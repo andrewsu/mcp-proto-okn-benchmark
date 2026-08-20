@@ -1,0 +1,11 @@
+{
+  "id": "biobricks-aopwiki_cross",
+  "wall_s": 565.31,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've submitted the CSV with the results. \n\nThe analysis found 24 of the 27 target genes from the \"Epithelial Mesenchymal Transition\" key event that have differential expression data in spaceflight vs. ground control assays. The top 10 by assay count are:\n\n1. **VIM** - 37 assays\n2. **ZEB1** - 35 assays  \n3. **SNAI1** - 34 assays (tied, sorted alphabetically)\n4. **TWIST1** - 34 assays (tied)\n5. **CYP1B1** - 33 assays (tied, sorted alphabetically)\n6. **FGFR1** - 33 assays (tied)\n7. **S100A4** - 31 assays\n8. **MET** - 28 assays (tied, sorted alphabetically)\n9. **RHOB** - 28 assays (tied)\n10. **SLC22A3** - 26 assays\n\nThree genes (H3C14, ITK, TBXT) had no assays meeting the spaceflight/ground control criteria with p-value ≤ 0.05.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

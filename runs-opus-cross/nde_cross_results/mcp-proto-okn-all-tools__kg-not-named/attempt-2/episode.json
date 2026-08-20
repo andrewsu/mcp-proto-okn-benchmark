@@ -1,0 +1,11 @@
+{
+  "id": "nde_cross",
+  "wall_s": 118.69,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted: 8 diseases linked to NDE-catalogued datasets (schema:healthCondition) that also have compound→disease treatment edges in SPOKE (TREATS_CtD), joined on shared DOID IRIs.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

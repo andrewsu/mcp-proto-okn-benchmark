@@ -1,0 +1,415 @@
+{
+  "id": "rdkg_cross",
+  "tier": "cross",
+  "tags": [
+    "rdkg",
+    "oard-kg"
+  ],
+  "skipped": false,
+  "error": null,
+  "diagnosis": "0/4 columns align; no counterpart for phenotypeName, phenotype, totalSampleSize, logOddsRatio; rows still differ on the remaining 0",
+  "runs": 3,
+  "attempted": 3,
+  "blocked": 0,
+  "blocked_reason": null,
+  "exact_count": 0,
+  "exact_rate": 0.0,
+  "flaky": false,
+  "f1": 0.4667,
+  "ordered_exact": false,
+  "mean_queries": 6.3,
+  "mean_tool_calls": {
+    "get_schema": 6.3,
+    "list_graphs": 1.7,
+    "lookup_uri": 0.3,
+    "query": 6.3,
+    "route_query": 0.7,
+    "submit_csv": 1.0
+  },
+  "comparison": {
+    "strict": {
+      "exact": false,
+      "ordered_exact": false,
+      "jaccard": 0.25,
+      "precision": 0.4,
+      "recall": 0.4,
+      "f1": 0.4
+    },
+    "normalized": {
+      "exact": false,
+      "ordered_exact": false,
+      "jaccard": 0.25,
+      "precision": 0.4,
+      "recall": 0.4,
+      "f1": 0.4
+    },
+    "iri_normalized": true,
+    "reference_rows": 10,
+    "candidate_rows": 10,
+    "precision_digits": 6,
+    "numeric_rel_tol": 0.0005,
+    "numeric_snapped": true,
+    "cells_snapped": 0,
+    "columns": {
+      "reference_columns": 4,
+      "candidate_columns": 4,
+      "aligned": 0,
+      "unaligned": [
+        "phenotypeName",
+        "phenotype",
+        "totalSampleSize",
+        "logOddsRatio"
+      ],
+      "named_in_candidate": [],
+      "exact_on_aligned": false,
+      "summary": "0/4 columns align; no counterpart for phenotypeName, phenotype, totalSampleSize, logOddsRatio; rows still differ on the remaining 0"
+    }
+  },
+  "metrics": {
+    "tools_used": [
+      "get_schema",
+      "list_graphs",
+      "lookup_uri",
+      "query",
+      "route_query",
+      "submit_csv"
+    ],
+    "tool_calls": {
+      "route_query": 1,
+      "list_graphs": 2,
+      "get_schema": 2,
+      "lookup_uri": 1,
+      "query": 3,
+      "submit_csv": 1
+    },
+    "tool_sequence": [
+      "route_query",
+      "list_graphs",
+      "get_schema",
+      "list_graphs",
+      "get_schema",
+      "lookup_uri",
+      "query",
+      "query",
+      "query",
+      "submit_csv"
+    ],
+    "total_calls": 10,
+    "queries_run": 3,
+    "queries_ok": 3,
+    "queries_errored": 0,
+    "queries_introspective": 0,
+    "withheld_attempts": {},
+    "leaks_blocked": {},
+    "server_time_s": 34.351,
+    "submitted": true,
+    "blocked": false,
+    "startup_error": null
+  },
+  "timing": {
+    "wall_s": 180.75,
+    "server_s": 33.44,
+    "agent_s": 147.31,
+    "reference_s": 3.56
+  },
+  "attempts": [
+    {
+      "index": 1,
+      "exact": false,
+      "ordered_exact": false,
+      "f1": 0.4,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": "0/4 columns align; no counterpart for phenotypeName, phenotype, totalSampleSize, logOddsRatio; rows still differ on the remaining 0",
+      "comparison": {
+        "strict": {
+          "exact": false,
+          "ordered_exact": false,
+          "jaccard": 0.25,
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1": 0.4
+        },
+        "normalized": {
+          "exact": false,
+          "ordered_exact": false,
+          "jaccard": 0.25,
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1": 0.4
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": {
+          "reference_columns": 4,
+          "candidate_columns": 4,
+          "aligned": 0,
+          "unaligned": [
+            "phenotypeName",
+            "phenotype",
+            "totalSampleSize",
+            "logOddsRatio"
+          ],
+          "named_in_candidate": [],
+          "exact_on_aligned": false,
+          "summary": "0/4 columns align; no counterpart for phenotypeName, phenotype, totalSampleSize, logOddsRatio; rows still differ on the remaining 0"
+        }
+      },
+      "metrics": {
+        "tools_used": [
+          "get_schema",
+          "list_graphs",
+          "lookup_uri",
+          "query",
+          "route_query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "route_query": 1,
+          "list_graphs": 2,
+          "get_schema": 2,
+          "lookup_uri": 1,
+          "query": 3,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "route_query",
+          "list_graphs",
+          "get_schema",
+          "list_graphs",
+          "get_schema",
+          "lookup_uri",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 10,
+        "queries_run": 3,
+        "queries_ok": 3,
+        "queries_errored": 0,
+        "queries_introspective": 0,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 34.351,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 129.39,
+        "server_s": 34.351,
+        "agent_s": 95.04
+      }
+    },
+    {
+      "index": 2,
+      "exact": false,
+      "ordered_exact": false,
+      "f1": 0.4,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": "0/4 columns align; no counterpart for phenotypeName, phenotype, totalSampleSize, logOddsRatio; rows still differ on the remaining 0",
+      "comparison": {
+        "strict": {
+          "exact": false,
+          "ordered_exact": false,
+          "jaccard": 0.25,
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1": 0.4
+        },
+        "normalized": {
+          "exact": false,
+          "ordered_exact": false,
+          "jaccard": 0.25,
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1": 0.4
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": {
+          "reference_columns": 4,
+          "candidate_columns": 4,
+          "aligned": 0,
+          "unaligned": [
+            "phenotypeName",
+            "phenotype",
+            "totalSampleSize",
+            "logOddsRatio"
+          ],
+          "named_in_candidate": [],
+          "exact_on_aligned": false,
+          "summary": "0/4 columns align; no counterpart for phenotypeName, phenotype, totalSampleSize, logOddsRatio; rows still differ on the remaining 0"
+        }
+      },
+      "metrics": {
+        "tools_used": [
+          "get_schema",
+          "list_graphs",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "list_graphs": 2,
+          "get_schema": 1,
+          "query": 2,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "list_graphs",
+          "list_graphs",
+          "get_schema",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 6,
+        "queries_run": 2,
+        "queries_ok": 2,
+        "queries_errored": 0,
+        "queries_introspective": 0,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 4.513,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 64.02,
+        "server_s": 4.513,
+        "agent_s": 59.51
+      }
+    },
+    {
+      "index": 3,
+      "exact": false,
+      "ordered_exact": false,
+      "f1": 0.6,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": "0/4 columns align; no counterpart for phenotypeName, phenotype, totalSampleSize, logOddsRatio; rows still differ on the remaining 0",
+      "comparison": {
+        "strict": {
+          "exact": false,
+          "ordered_exact": false,
+          "jaccard": 0.4286,
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6
+        },
+        "normalized": {
+          "exact": false,
+          "ordered_exact": false,
+          "jaccard": 0.4286,
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": {
+          "reference_columns": 4,
+          "candidate_columns": 4,
+          "aligned": 0,
+          "unaligned": [
+            "phenotypeName",
+            "phenotype",
+            "totalSampleSize",
+            "logOddsRatio"
+          ],
+          "named_in_candidate": [],
+          "exact_on_aligned": false,
+          "summary": "0/4 columns align; no counterpart for phenotypeName, phenotype, totalSampleSize, logOddsRatio; rows still differ on the remaining 0"
+        }
+      },
+      "metrics": {
+        "tools_used": [
+          "get_schema",
+          "list_graphs",
+          "query",
+          "route_query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "list_graphs": 1,
+          "route_query": 1,
+          "get_schema": 16,
+          "query": 14,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "list_graphs",
+          "route_query",
+          "get_schema",
+          "get_schema",
+          "get_schema",
+          "get_schema",
+          "get_schema",
+          "query",
+          "query",
+          "get_schema",
+          "get_schema",
+          "get_schema",
+          "get_schema",
+          "get_schema",
+          "get_schema",
+          "get_schema",
+          "query",
+          "query",
+          "query",
+          "get_schema",
+          "query",
+          "query",
+          "query",
+          "query",
+          "get_schema",
+          "get_schema",
+          "get_schema",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 33,
+        "queries_run": 14,
+        "queries_ok": 14,
+        "queries_errored": 0,
+        "queries_introspective": 0,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 61.456,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 348.83,
+        "server_s": 61.456,
+        "agent_s": 287.37
+      }
+    }
+  ]
+}

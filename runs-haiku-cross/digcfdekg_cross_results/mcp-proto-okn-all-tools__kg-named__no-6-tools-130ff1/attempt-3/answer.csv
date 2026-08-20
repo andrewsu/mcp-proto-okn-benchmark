@@ -1,0 +1,11 @@
+gene_symbol,gene_iri,weight,disease_count
+RPE65,http://www.ncbi.nlm.nih.gov/gene/6121,9.92,22
+RPGR,http://www.ncbi.nlm.nih.gov/gene/6103,9.51,34
+USH2A,http://www.ncbi.nlm.nih.gov/gene/7399,9.46,1
+RS1,http://www.ncbi.nlm.nih.gov/gene/6247,5.07,26
+GUCY2D,http://www.ncbi.nlm.nih.gov/gene/3000,4.77,7
+AIPL1,http://www.ncbi.nlm.nih.gov/gene/23746,4.37,4
+MYO7A,http://www.ncbi.nlm.nih.gov/gene/4647,3.45,4
+MYOC,http://www.ncbi.nlm.nih.gov/gene/4653,2.04,18
+PTPN11,http://www.ncbi.nlm.nih.gov/gene/5781,2.03,5
+TP53,http://www.ncbi.nlm.nih.gov/gene/7157,1.69,14

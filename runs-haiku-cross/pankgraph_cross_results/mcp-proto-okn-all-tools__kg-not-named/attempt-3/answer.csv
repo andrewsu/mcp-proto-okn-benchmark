@@ -1,0 +1,11 @@
+Process Name,Process IRI,Protein Count
+Growth,https://biohealthkg.proto-okn.net/kg/node/C0018270,20725
+Gene Expression,https://biohealthkg.proto-okn.net/kg/node/C0017262,8316
+Phosphorylation,https://biohealthkg.proto-okn.net/kg/node/C0031715,7406
+Cell Survival,https://biohealthkg.proto-okn.net/kg/node/C0007620,7012
+Homeostasis,https://biohealthkg.proto-okn.net/kg/node/C0019868,6874
+Cell Growth,https://biohealthkg.proto-okn.net/kg/node/C0007595,6779
+enzyme activity,https://biohealthkg.proto-okn.net/kg/node/C0243102,5309
+Signal Transduction Pathways,https://biohealthkg.proto-okn.net/kg/node/C0086982,5172
+Respiration,https://biohealthkg.proto-okn.net/kg/node/C0035203,4811
+Binding Sites,https://biohealthkg.proto-okn.net/kg/node/C0005456,4672

@@ -1,0 +1,83 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX obo:  <http://purl.obolibrary.org/obo/>\nPREFIX bl:   <https://w3id.org/biolink/vocab/>\n\nSELECT ?diseaseName ?disease (COUNT(DISTINCT ?biomarker) AS ?biomarkerCount)\n                             (COUNT(DISTINCT ?phenotype) AS ?phenotypeCount)\nWHERE {\n  # OBCI_1000002 = diagnostic for. Anchor on the biomarker graph: its diagnostic-for edges\n  # are the smaller side, and they already pin the disease before the EHR graph is touched.\n  GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> {\n    ?biomarker obo:OBCI_1000002 ?disease .\n    ?disease rdfs:label ?diseaseName .\n    FILTER(STRSTARTS(STR(?disease), \"http://purl.obolibrary.org/obo/MONDO_\"))\n  }\n\n  # Both graphs key diseases on the same MONDO IRI, so this is a direct join with no rewrite.\n  GRAPH <https://purl.org/okn/frink/kg/oard-kg> {\n    ?association bl:subject ?disease ;\n                 bl:object  ?phenotype .\n    # Human Phenotype Ontology terms only -- equivalent to typing as a phenotypic feature,\n    # but evaluated locally rather than as a type join on an already-bound variable.\n    FILTER(STRSTARTS(STR(?phenotype), \"http://purl.obolibrary.org/obo/HP_\"))\n  }\n}\nGROUP BY ?disease ?diseaseName\nORDER BY DESC(?biomarkerCount) DESC(?phenotypeCount) ASC(?diseaseName)\nLIMIT 10",
+  "answer_key_digest": "59125913372b1cdd",
+  "tags": [
+    "oard-kg",
+    "biomarkerkg"
+  ],
+  "id": "oard-kg_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 5.0,
+  "error": null,
+  "vars": [
+    "diseaseName",
+    "disease",
+    "biomarkerCount",
+    "phenotypeCount"
+  ],
+  "rows": [
+    {
+      "diseaseName": "von Hippel-Lindau disease",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0008667",
+      "biomarkerCount": 288,
+      "phenotypeCount": 44
+    },
+    {
+      "diseaseName": "rhizomelic chondrodysplasia punctata",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0015776",
+      "biomarkerCount": 33,
+      "phenotypeCount": 1
+    },
+    {
+      "diseaseName": "prostate cancer",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0008315",
+      "biomarkerCount": 29,
+      "phenotypeCount": 1218
+    },
+    {
+      "diseaseName": "plasma cell myeloma",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0009693",
+      "biomarkerCount": 29,
+      "phenotypeCount": 853
+    },
+    {
+      "diseaseName": "chronic primary adrenal insufficiency",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0015129",
+      "biomarkerCount": 27,
+      "phenotypeCount": 1
+    },
+    {
+      "diseaseName": "porphyria cutanea tarda",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0015104",
+      "biomarkerCount": 21,
+      "phenotypeCount": 6
+    },
+    {
+      "diseaseName": "congenital adrenal hyperplasia",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0018479",
+      "biomarkerCount": 19,
+      "phenotypeCount": 142
+    },
+    {
+      "diseaseName": "acute myeloid leukemia",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0018874",
+      "biomarkerCount": 18,
+      "phenotypeCount": 1486
+    },
+    {
+      "diseaseName": "dermatitis herpetiformis",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0015614",
+      "biomarkerCount": 14,
+      "phenotypeCount": 464
+    },
+    {
+      "diseaseName": "maple syrup urine disease",
+      "disease": "http://purl.obolibrary.org/obo/MONDO_0009563",
+      "biomarkerCount": 13,
+      "phenotypeCount": 40
+    }
+  ]
+}

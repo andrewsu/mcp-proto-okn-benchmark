@@ -1,0 +1,4 @@
+List all diseases that are both the recorded health condition of at least one catalogued research dataset and treated by at least one compound. Return disease name, disease IRI, the number of distinct datasets, and the number of distinct treating compounds, ordered by descending dataset count, then descending compound count, then alphabetically by disease name to break ties.
+
+Save the results as a csv file, no prose!
+Call the submit_csv tool with the complete result table. Use a header row of column names. Write IRIs in full — the complete IRI, not a prefixed or abbreviated form.

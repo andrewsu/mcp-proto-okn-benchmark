@@ -1,0 +1,11 @@
+{
+  "id": "pankgraph_cross",
+  "wall_s": 120.11,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I have successfully identified the biological processes for the pancreatic-islet gene GCK (glucokinase) and counted the distinct proteins involved in each process from the ProKN knowledge graph. \n\nThe results show the top 10 biological processes sorted by the number of proteins involved, with:\n- **Carbohydrate metabolic process** having the most proteins (173)\n- **Glucose homeostasis** second with 92 proteins  \n- Down to **Carbohydrate phosphorylation** with 25 proteins\n\nAll data has been saved to CSV format with complete IRIs as requested.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

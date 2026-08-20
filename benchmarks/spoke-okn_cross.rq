@@ -1,0 +1,35 @@
+#+ summary: Take the genes recorded as associated with cardiomyopathy, and among the weighted
+#+          gene-to-trait associations recorded for those same genes in a separate source, return
+#+          the 10 with the highest weight — the numeric score attached to the gene-to-trait link.
+#+          Return gene symbol, trait name, and weight, one row per gene-and-trait pair, ordered by
+#+          descending weight, then alphabetically by gene symbol, then by trait name to break ties.
+#+ tags:
+#+   - spoke-okn
+#+   - digcfdekg
+
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX so:   <https://purl.org/okn/frink/kg/spoke-okn/schema/>
+PREFIX dig:  <https://purl.org/okn/frink/kg/digcfdekg/schema/>
+
+SELECT DISTINCT ?geneSymbol ?traitName ?weight
+WHERE {
+  # Anchor on the single disease. Its gene associations are a direct predicate here,
+  # not a reified statement, so no rdf:predicate scan is needed.
+  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> {
+    ?disease rdfs:label        "cardiomyopathy" ;
+             so:ASSOCIATES_DaG ?gene .
+    ?gene rdfs:label ?geneSymbol .
+  }
+
+  # Both graphs mint genes as www.ncbi.nlm.nih.gov/gene/{entrez}, so the gene node IRI
+  # joins directly with no rewrite.
+  GRAPH <https://purl.org/okn/frink/kg/digcfdekg> {
+    ?statement rdf:subject ?gene ;
+               rdf:object  ?trait ;
+               dig:weight  ?weight .
+    ?trait rdfs:label ?traitName .
+  }
+}
+ORDER BY DESC(?weight) ASC(?geneSymbol) ASC(?traitName)
+LIMIT 10

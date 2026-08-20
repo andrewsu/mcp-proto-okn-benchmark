@@ -1,0 +1,11 @@
+gene_symbol,trait_name,weight
+ABCC6,liver cancer,2
+ACE2,kidney cancer,2
+MYL3,kidney cancer,2
+REN,kidney cancer,2
+SLC22A5,kidney cancer,2
+TFR2,liver cancer,2
+ABCC6,kidney cancer,1
+ABCC8,pancreatic cancer,1
+ABCC9,kidney cancer,1
+ABHD5,colorectal cancer,1

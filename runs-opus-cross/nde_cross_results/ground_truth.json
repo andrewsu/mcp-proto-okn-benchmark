@@ -1,0 +1,71 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX bl:     <https://w3id.org/biolink/vocab/>\nPREFIX schema: <http://schema.org/>\nPREFIX so:     <https://purl.org/okn/frink/kg/spoke-okn/schema/>\n\nSELECT ?diseaseName ?disease (COUNT(DISTINCT ?dataset) AS ?datasetCount)\n                             (COUNT(DISTINCT ?compound) AS ?treatingCompoundCount)\nWHERE {\n  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> {\n    ?disease a bl:Disease ;\n             rdfs:label ?diseaseName .\n    FILTER(STRSTARTS(STR(?disease), \"http://purl.obolibrary.org/obo/DOID_\"))\n\n    ?statement rdf:object    ?disease ;\n               rdf:predicate so:TREATS_CtD ;\n               rdf:subject   ?compound .\n  }\n\n  GRAPH <https://purl.org/okn/frink/kg/nde> {\n    ?dataset schema:healthCondition ?disease .\n  }\n}\nGROUP BY ?disease ?diseaseName\nORDER BY DESC(?datasetCount) DESC(?treatingCompoundCount) ASC(?diseaseName)",
+  "answer_key_digest": "a3fa9771b43af0ba",
+  "tags": [
+    "nde",
+    "spoke-okn"
+  ],
+  "id": "nde_cross",
+  "ok": true,
+  "row_count": 8,
+  "elapsed_s": 0.29,
+  "error": null,
+  "vars": [
+    "diseaseName",
+    "disease",
+    "datasetCount",
+    "treatingCompoundCount"
+  ],
+  "rows": [
+    {
+      "diseaseName": "skin cancer",
+      "disease": "http://purl.obolibrary.org/obo/DOID_4159",
+      "datasetCount": 129,
+      "treatingCompoundCount": 2
+    },
+    {
+      "diseaseName": "breast cancer",
+      "disease": "http://purl.obolibrary.org/obo/DOID_1612",
+      "datasetCount": 79,
+      "treatingCompoundCount": 8
+    },
+    {
+      "diseaseName": "acne",
+      "disease": "http://purl.obolibrary.org/obo/DOID_6543",
+      "datasetCount": 7,
+      "treatingCompoundCount": 4
+    },
+    {
+      "diseaseName": "brain cancer",
+      "disease": "http://purl.obolibrary.org/obo/DOID_1319",
+      "datasetCount": 6,
+      "treatingCompoundCount": 2
+    },
+    {
+      "diseaseName": "bipolar disorder",
+      "disease": "http://purl.obolibrary.org/obo/DOID_3312",
+      "datasetCount": 2,
+      "treatingCompoundCount": 4
+    },
+    {
+      "diseaseName": "cervical cancer",
+      "disease": "http://purl.obolibrary.org/obo/DOID_4362",
+      "datasetCount": 1,
+      "treatingCompoundCount": 2
+    },
+    {
+      "diseaseName": "schizophrenia",
+      "disease": "http://purl.obolibrary.org/obo/DOID_5419",
+      "datasetCount": 1,
+      "treatingCompoundCount": 2
+    },
+    {
+      "diseaseName": "urinary bladder cancer",
+      "disease": "http://purl.obolibrary.org/obo/DOID_11054",
+      "datasetCount": 1,
+      "treatingCompoundCount": 2
+    }
+  ]
+}

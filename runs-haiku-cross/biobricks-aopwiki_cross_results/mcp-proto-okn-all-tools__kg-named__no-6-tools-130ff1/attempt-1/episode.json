@@ -1,0 +1,11 @@
+{
+  "id": "biobricks-aopwiki_cross",
+  "wall_s": 584.32,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "I have successfully completed the analysis and submitted the results. Here's a summary of what was found:\n\n**Analysis Summary:**\n1. Located the \"Epithelial Mesenchymal Transition\" key event (KE 1457) in biobricks-aopwiki\n2. Identified 27 human target genes from this key event\n3. Mapped genes to NCBI Gene IDs in the spoke-genelab knowledge graph\n4. Queried for differential expression results from assays comparing spaceflight (first group) vs. ground control (second group)\n5. Filtered for significant results (adjusted p-value ≤ 0.05)\n6. Counted distinct assays per gene and ranked by assay count\n\n**Top 10 Results:**\nThe top 10 genes with the most distinct assays showing differential expression under spaceflight vs. ground control conditions are led by:\n- **FGFR1** with 7 assays\n- **MAPK1, MET, and VIM** each with 6 assays  \n- **IL6 and ZEB1** each with 5 assays\n- **EGF, HGF, SNAI1, and TWIST1** each with 4 assays\n\nThe results have been saved as a CSV file with complete IRIs and assay counts.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

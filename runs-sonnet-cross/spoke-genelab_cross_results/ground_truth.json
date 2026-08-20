@@ -1,0 +1,72 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX bl: <https://w3id.org/biolink/vocab/>\nPREFIX gl: <https://purl.org/okn/frink/kg/spoke-genelab/schema/>\n\nSELECT ?structure\n       (COUNT(DISTINCT ?spaceflightAssay) AS ?spaceflightAssayCount)\n       (COUNT(DISTINCT ?otherAssay) AS ?otherAssayCount)\nWHERE {\n  # EVERY assay in this graph counts, controls included -- which is why the prose now says so\n  # outright. The graph is not uniformly flight data: project_type splits 118 Spaceflight Study\n  # against 82 Ground Study, and factor_space_1 splits 2215 \"Space Flight\" against 1339 \"Ground\n  # Control\", 335 \"Vivarium Control\" and 302 \"Basal Control\". Reading \"spaceflight assays\" as\n  # \"assays flagged as flown\" is the more natural reading of the old wording, and it is wrong\n  # here: filtering on factor_space cuts 7106 assays to 2022 and 42 structures to 34, filtering\n  # on project_type cuts them to 3042 and 35.\n  #\n  # That filter changes the ANSWER, not just the counts, even though the ordering key is the\n  # expression-atlas count and no filter touches it. The join is inner, so a structure survives\n  # only while it keeps at least one assay here. Lung (UBERON_0002048) and embryo\n  # (UBERON_0000922) have zero flown-flagged assays and drop out under either filter, promoting\n  # UBERON_0002106 and UBERON_0000966 into the top 10; the factor_space filter also drops blood\n  # (UBERON_0000178) outright, freeing a third slot.\n  GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> {\n    ?spaceflightAssay gl:INVESTIGATED_ASiA ?structure .\n  }\n\n  # ASSAYS ONLY, and the prose now says so outright rather than leaving it here. bl:has_attribute\n  # is asserted on biolink:Study as well as biolink:Assay -- 11313 Assay subjects against 2472\n  # Study subjects -- so dropping the type restriction silently counts studies too. Embryo\n  # (UBERON_0000922) is the term it moves: 144 assays, but 218 subjects of any type, which lifts\n  # it from rank 9 to rank 7 and makes the answer wrong in ORDER while every membership is still\n  # right. That is the whole failure -- an F1 of 0.97, not a visibly broken query.\n  #\n  # The type pattern is in ANCHOR position -- it is the first pattern binding ?otherAssay -- not\n  # a type join applied to a variable earlier patterns already bound.\n  GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> {\n    ?otherAssay a bl:Assay ;\n                bl:has_attribute ?structure .\n  }\n}\nGROUP BY ?structure\nORDER BY DESC(?otherAssayCount) ASC(?structure)\nLIMIT 10",
+  "answer_key_digest": "c6da4ab41b80c8b1",
+  "tags": [
+    "spoke-genelab",
+    "gene-expression-atlas-okn"
+  ],
+  "id": "spoke-genelab_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 0.54,
+  "error": null,
+  "vars": [
+    "structure",
+    "spaceflightAssayCount",
+    "otherAssayCount"
+  ],
+  "rows": [
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0000178",
+      "spaceflightAssayCount": 1216,
+      "otherAssayCount": 674
+    },
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0000468",
+      "spaceflightAssayCount": 1242,
+      "otherAssayCount": 640
+    },
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0002107",
+      "spaceflightAssayCount": 494,
+      "otherAssayCount": 597
+    },
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0002048",
+      "spaceflightAssayCount": 72,
+      "otherAssayCount": 483
+    },
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0002371",
+      "spaceflightAssayCount": 68,
+      "otherAssayCount": 301
+    },
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0000955",
+      "spaceflightAssayCount": 58,
+      "otherAssayCount": 234
+    },
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0001155",
+      "spaceflightAssayCount": 56,
+      "otherAssayCount": 183
+    },
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0000948",
+      "spaceflightAssayCount": 16,
+      "otherAssayCount": 147
+    },
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0000922",
+      "spaceflightAssayCount": 12,
+      "otherAssayCount": 144
+    },
+    {
+      "structure": "http://purl.obolibrary.org/obo/UBERON_0001911",
+      "spaceflightAssayCount": 194,
+      "otherAssayCount": 126
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "spoke-okn_cross",
+  "wall_s": 627.83,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "I have submitted the top 10 gene-to-trait associations for cardiomyopathy genes by weight. The results show:\n\n1. **DMD** - Genetic neuromuscular disease (weight: 13.8)\n2. **RYR2** - Rare cardiac disease (weight: 13.4)\n3. **RYR2** - Rare genetic cardiac disease (weight: 13.2)\n4. **LDB3** - Familial isolated dilated cardiomyopathy (weight: 11.5)\n5. **LDB3** - Rare disorder potentially indicated for heart transplant (weight: 11.4)\n6. **LDB3** - Qualitative or quantitative defects of dystrophin (weight: 11.4)\n7. **ABCC9** - Rare genetic cardiac disease (weight: 11.4)\n8. **HCN4** - Rare cardiac rhythm disease (weight: 11.3)\n9. **ADAR** - Rare central nervous system and retinal vascular disease (weight: 11.3)\n10. **SDCCAG8** - Genetic cystic renal disease (weight: 11.3)\n\nAll genes are from the 607 cardiomyopathy-associated genes identified in spoke-okn, and the weights and trait associations are from digcfdekg, sorted by descending weight as requested.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

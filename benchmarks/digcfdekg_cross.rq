@@ -1,0 +1,52 @@
+#+ summary: For genes tied to the trait retinitis pigmentosa by a weighted gene-to-trait
+#+          association, and that a rare-disease catalogue also links to at least one disease
+#+          entry, return the top 10 by descending association weight — the numeric score attached
+#+          to the gene-to-trait link. Return gene symbol, gene IRI, weight, and the number of
+#+          distinct disease entries that catalogue links the gene to, breaking ties alphabetically
+#+          by gene symbol and then by gene IRI.
+#+ tags:
+#+   - digcfdekg
+#+   - rdkg
+
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX bl:   <https://w3id.org/biolink/vocab/>
+PREFIX dig:  <https://purl.org/okn/frink/kg/digcfdekg/schema/>
+
+SELECT ?geneSymbol ?gene ?weight (COUNT(DISTINCT ?disease) AS ?diseaseEntryCount)
+WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/digcfdekg> {
+    ?trait a dig:Trait ;
+           rdfs:label "Retinitis pigmentosa" .
+
+    # Anchor on the single trait, then walk in. Statements whose object is this trait and whose
+    # subject carries an NCBI Gene IRI are exactly the gene-to-trait edges, so matching on
+    # rdf:predicate is unnecessary and would force a full-predicate scan.
+    ?stmt rdf:object  ?trait ;
+          rdf:subject ?gene ;
+          dig:weight  ?weight .
+    ?gene rdfs:label ?geneSymbol .
+
+    # IRI-prefix FILTER rather than a type join: it evaluates locally and excludes
+    # gene-set subjects, which also carry weighted edges to a trait.
+    FILTER(STRSTARTS(STR(?gene), "http://www.ncbi.nlm.nih.gov/gene/"))
+  }
+
+  # IRI normalization: this graph mints genes as www.ncbi.nlm.nih.gov/gene/{entrez};
+  # the rare-disease catalogue uses identifiers.org/ncbigene/{entrez}.
+  BIND(IRI(REPLACE(STR(?gene),
+                   "http://www.ncbi.nlm.nih.gov/gene/",
+                   "http://identifiers.org/ncbigene/")) AS ?rareDiseaseGene)
+
+  # Every disease entry counts, with no filter on how the entry is identified. bl:related_to is
+  # materialized in BOTH directions in this graph, so subject/object choice does not matter.
+  # An earlier version of this benchmark restricted the count to entries carrying an individual
+  # disease-ontology IRI, which silently dropped three of the top-ranked genes; that restriction
+  # was not recoverable from the prose and is deliberately gone.
+  GRAPH <https://purl.org/okn/frink/kg/rdkg> {
+    ?rareDiseaseGene bl:related_to ?disease .
+  }
+}
+GROUP BY ?geneSymbol ?gene ?weight
+ORDER BY DESC(?weight) ASC(?geneSymbol) ASC(?gene)
+LIMIT 10

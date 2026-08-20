@@ -1,0 +1,27 @@
+disease_name,disease_iri,dataset_count,compound_count
+breast cancer,http://purl.obolibrary.org/obo/DOID_1612,79,8
+colorectal cancer,http://purl.obolibrary.org/obo/MONDO_0005575,2010,7
+pancreatic neoplasm,http://purl.obolibrary.org/obo/MONDO_0021040,1344,6
+coronary artery disorder,http://purl.obolibrary.org/obo/MONDO_0005010,382,5
+rheumatoid arthritis,http://purl.obolibrary.org/obo/MONDO_0008383,2006,4
+prostate cancer,http://purl.obolibrary.org/obo/MONDO_0008315,2974,4
+asthma,http://purl.obolibrary.org/obo/MONDO_0004979,1043,3
+multiple sclerosis,http://purl.obolibrary.org/obo/MONDO_0005301,797,3
+Parkinson disease,http://purl.obolibrary.org/obo/MONDO_0005180,678,3
+obesity disorder,http://purl.obolibrary.org/obo/MONDO_0011122,1896,3
+non-Hodgkin lymphoma,http://purl.obolibrary.org/obo/MONDO_0018908,145,3
+colon cancer,http://purl.obolibrary.org/obo/DOID_219,0,3
+colon adenocarcinoma,http://purl.obolibrary.org/obo/DOID_234,0,3
+colonic benign neoplasm,http://purl.obolibrary.org/obo/DOID_235,0,3
+liver cancer,http://purl.obolibrary.org/obo/MONDO_0002691,5,2
+skin cancer,http://purl.obolibrary.org/obo/DOID_4159,129,2
+cervical cancer,http://purl.obolibrary.org/obo/MONDO_0002974,189,2
+esophageal cancer,http://purl.obolibrary.org/obo/MONDO_0007576,86,2
+ovarian cancer,http://purl.obolibrary.org/obo/MONDO_0008170,1870,2
+thyroid cancer,http://purl.obolibrary.org/obo/MONDO_0002108,152,2
+epilepsy,http://purl.obolibrary.org/obo/MONDO_0005027,416,2
+brain cancer,http://purl.obolibrary.org/obo/MONDO_0001657,857,2
+leukemia,http://purl.obolibrary.org/obo/MONDO_0005059,3954,2
+Alzheimer disease,http://purl.obolibrary.org/obo/MONDO_0004975,2288,2
+diabetes mellitus,http://purl.obolibrary.org/obo/MONDO_0005015,2487,2
+schizophrenia,http://purl.obolibrary.org/obo/MONDO_0005090,544,2

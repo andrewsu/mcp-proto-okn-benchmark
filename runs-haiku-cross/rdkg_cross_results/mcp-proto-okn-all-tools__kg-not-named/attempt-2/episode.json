@@ -1,0 +1,11 @@
+{
+  "id": "rdkg_cross",
+  "wall_s": 64.02,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've queried the OARD-KG (Open Annotations for Rare Diseases) knowledge graph to find Fabry disease phenotypes curated as disease features that also appear in EHR co-occurrence associations. The results show the 10 phenotypes with the largest supporting study sample sizes, sorted by total sample size (descending), then alphabetically by phenotype name and IRI, with full phenotype IRIs in complete form.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

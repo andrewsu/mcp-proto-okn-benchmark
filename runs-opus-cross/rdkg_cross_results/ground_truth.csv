@@ -1,0 +1,11 @@
+phenotypeName,phenotype,totalSampleSize,logOddsRatio
+Seizure,http://purl.obolibrary.org/obo/HP_0001250,459,INF
+Angiokeratoma corporis diffusum,http://purl.obolibrary.org/obo/HP_0001071,427,INF
+Fatigue,http://purl.obolibrary.org/obo/HP_0012378,328,1.73496
+Hypertension,http://purl.obolibrary.org/obo/HP_0000822,328,2.00853
+Vertigo,http://purl.obolibrary.org/obo/HP_0002321,298,1.62189
+Arrhythmia,http://purl.obolibrary.org/obo/HP_0011675,297,2.92615
+Hyperhidrosis,http://purl.obolibrary.org/obo/HP_0000975,295,2.9345
+Anxiety,http://purl.obolibrary.org/obo/HP_0000739,283,1.76205
+Nausea,http://purl.obolibrary.org/obo/HP_0002018,266,1.31002
+Hearing impairment,http://purl.obolibrary.org/obo/HP_0000365,222,2.02718

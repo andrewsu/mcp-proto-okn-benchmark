@@ -1,0 +1,11 @@
+{
+  "id": "digcfdekg_cross",
+  "wall_s": 119.9,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the top 10 genes tied to retinitis pigmentosa by weighted gene-to-trait association (digcfdekg) that are also linked to at least one disease entry in the rare-disease catalogue (rdkg), ranked by weight descending with alphabetical tie-breaking.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

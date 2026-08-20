@@ -1,0 +1,11 @@
+{
+  "id": "gene-expression-atlas-okn_cross",
+  "wall_s": 185.33,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — 10 rows of E-MTAB-5477 significant DE genes (adj p ≤ 0.05) that PanKgraph records as up/down-regulated in T1D beta cells (CL_0000169), ranked by descending log2 fold change.",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

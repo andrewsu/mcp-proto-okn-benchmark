@@ -1,0 +1,72 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX so:   <https://purl.org/okn/frink/kg/spoke-okn/schema/>\nPREFIX dig:  <https://purl.org/okn/frink/kg/digcfdekg/schema/>\n\nSELECT DISTINCT ?geneSymbol ?traitName ?weight\nWHERE {\n  # Anchor on the single disease. Its gene associations are a direct predicate here,\n  # not a reified statement, so no rdf:predicate scan is needed.\n  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> {\n    ?disease rdfs:label        \"cardiomyopathy\" ;\n             so:ASSOCIATES_DaG ?gene .\n    ?gene rdfs:label ?geneSymbol .\n  }\n\n  # Both graphs mint genes as www.ncbi.nlm.nih.gov/gene/{entrez}, so the gene node IRI\n  # joins directly with no rewrite.\n  GRAPH <https://purl.org/okn/frink/kg/digcfdekg> {\n    ?statement rdf:subject ?gene ;\n               rdf:object  ?trait ;\n               dig:weight  ?weight .\n    ?trait rdfs:label ?traitName .\n  }\n}\nORDER BY DESC(?weight) ASC(?geneSymbol) ASC(?traitName)\nLIMIT 10",
+  "answer_key_digest": "2251026509ca8016",
+  "tags": [
+    "spoke-okn",
+    "digcfdekg"
+  ],
+  "id": "spoke-okn_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 18.04,
+  "error": null,
+  "vars": [
+    "geneSymbol",
+    "traitName",
+    "weight"
+  ],
+  "rows": [
+    {
+      "geneSymbol": "DMD",
+      "traitName": "Genetic neuromuscular disease",
+      "weight": 13.8
+    },
+    {
+      "geneSymbol": "DES",
+      "traitName": "Genetic neuromuscular disease",
+      "weight": 13.7
+    },
+    {
+      "geneSymbol": "RYR2",
+      "traitName": "Rare cardiac disease",
+      "weight": 13.4
+    },
+    {
+      "geneSymbol": "RYR2",
+      "traitName": "Rare genetic cardiac disease",
+      "weight": 13.2
+    },
+    {
+      "geneSymbol": "DES",
+      "traitName": "Neuromuscular disease",
+      "weight": 13.1
+    },
+    {
+      "geneSymbol": "MKS1",
+      "traitName": "Renal ciliopathy",
+      "weight": 13.1
+    },
+    {
+      "geneSymbol": "DMD",
+      "traitName": "Neuromuscular disease",
+      "weight": 12.9
+    },
+    {
+      "geneSymbol": "NDUFS7",
+      "traitName": "Metabolic myopathy",
+      "weight": 12.9
+    },
+    {
+      "geneSymbol": "SCN5A",
+      "traitName": "Rare cardiac disease",
+      "weight": 12.9
+    },
+    {
+      "geneSymbol": "DES",
+      "traitName": "Qualitative or quantitative protein defects in neuromuscular diseases",
+      "weight": 12.8
+    }
+  ]
+}

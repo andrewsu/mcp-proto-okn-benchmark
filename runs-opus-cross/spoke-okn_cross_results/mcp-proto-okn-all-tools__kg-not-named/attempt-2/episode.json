@@ -1,0 +1,11 @@
+{
+  "id": "spoke-okn_cross",
+  "wall_s": 145.81,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The result joins spoke-okn's 607 cardiomyopathy-associated genes (DOID_0050700) to digcfdekg's weighted gene-to-trait associations by gene symbol, taking the top 10 by weight.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

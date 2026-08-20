@@ -1,0 +1,11 @@
+{
+  "id": "biobricks-aopwiki_cross",
+  "wall_s": 106.54,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — top 10 EMT (KE 1457) human target genes by count of Space Flight vs Ground Control assays reporting differential expression at adj. p ≤ 0.05, led by VIM (37), ZEB1 (35), and SNAI1/TWIST1 (34 each).",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

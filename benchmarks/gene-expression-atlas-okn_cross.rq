@@ -1,0 +1,65 @@
+#+ summary: For the study with accession E-MTAB-5477, take its differential-expression results with
+#+          an adjusted p-value at or below 0.05, and keep the genes that a separate source also
+#+          records as up- or down-regulated in type 1 diabetes in pancreatic beta cells. Return
+#+          gene symbol, the gene IRI that the study's own results point at, log2 fold change,
+#+          adjusted p-value, and that recorded direction of change in beta cells, for the top 10
+#+          by descending log2 fold change, breaking ties alphabetically by gene symbol and then by
+#+          that gene IRI.
+#+ tags:
+#+   - gene-expression-atlas-okn
+#+   - pankgraph
+
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX bl:   <https://w3id.org/biolink/vocab/>
+PREFIX obo:  <http://purl.obolibrary.org/obo/>
+PREFIX pk:   <https://purl.org/okn/frink/kg/pankgraph/schema/>
+PREFIX wobd: <http://purl.org/okn/wobd/>
+
+SELECT DISTINCT ?symbol ?atlasGene ?log2fc ?adjPValue ?isletDirection
+WHERE {
+  # Anchor on the single study. It has exactly one assay, so there is one differential-expression
+  # result per gene and the row grain is unambiguous without any aggregation.
+  #
+  # This item deliberately carries NO cross-graph count. Two earlier versions ranked by a
+  # "count of things in the other graph" and both failed blind runs on the counted unit
+  # (association records vs assays). The ranking key here is the study's own log2 fold change,
+  # and the partner graph contributes a categorical label instead of a number.
+  GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> {
+    ?study bl:name "E-MTAB-5477" ;
+           bl:has_output ?assay .
+    ?assoc bl:subject       ?assay ;
+           bl:object        ?atlasGene ;
+           wobd:log2fc      ?log2fc ;
+           wobd:adj_p_value ?adjPValue .
+    ?atlasGene bl:id ?ensembl .
+    FILTER(?adjPValue <= 0.05)
+  }
+
+  # Read the bare accession off bl:id rather than matching gene node IRIs. This graph mints gene
+  # nodes under two IRI forms and hangs its fold-change statements off the NCBI-form node, so a
+  # node-IRI join reaches the gene catalogue and almost none of the expression data.
+  BIND(IRI(CONCAT("http://identifiers.org/ensembl/", ?ensembl)) AS ?gene)
+
+  # CL_0000169 = type B pancreatic cell (beta cell). The direction label is the partner graph's
+  # entire contribution and it varies across the answer (both up and down appear in the top 10),
+  # so the second graph is a real join and not a constant lookup.
+  #
+  # The symbol comes from the partner graph, which carries exactly one label per gene node. The
+  # atlas side has alias symbols (23 of this study's 600 genes carry two), which would split a
+  # gene across two rows.
+  #
+  # The RETURNED IRI is the atlas's own gene node (?atlasGene), not the accession IRI built for
+  # the join. The gene exists as a node in both graphs under different IRIs, so "gene IRI" alone
+  # was ambiguous -- two independent solvers on two different clients both flagged it and both
+  # returned the atlas node. The prose now says "the gene IRI that the study's own results point
+  # at". Grain is unaffected: 600 results, 600 atlas nodes, 600 accessions, 600 symbols.
+  GRAPH <https://purl.org/okn/frink/kg/pankgraph> {
+    ?stmt rdf:subject ?gene ;
+          rdf:object  obo:CL_0000169 ;
+          pk:UpOrDownRegulation ?isletDirection .
+    ?gene rdfs:label ?symbol .
+  }
+}
+ORDER BY DESC(?log2fc) ASC(?symbol) ASC(?atlasGene)
+LIMIT 10

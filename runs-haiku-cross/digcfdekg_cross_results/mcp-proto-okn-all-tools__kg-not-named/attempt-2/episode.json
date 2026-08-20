@@ -1,0 +1,11 @@
+{
+  "id": "digcfdekg_cross",
+  "wall_s": 84.07,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've successfully retrieved and submitted the top 10 genes associated with retinitis pigmentosa by descending association weight from the CFDE REVEAL Knowledge Graph (digcfdekg). All 10 genes have at least one disease entry link in the Rare Disease Knowledge Graph (rdkg), as required.\n\nThe results include:\n- **Gene symbol** and **full Gene IRI** (from NCBI)\n- **Association weight** (from the gene-to-trait link in digcfdekg)\n- **Disease entry count** (distinct disease entries linked in rdkg)\n\nTies in weight were resolved alphabetically by gene symbol, then by gene IRI.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

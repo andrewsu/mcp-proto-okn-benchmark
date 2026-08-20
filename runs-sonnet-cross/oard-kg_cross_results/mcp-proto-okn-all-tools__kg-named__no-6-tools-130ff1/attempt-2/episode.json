@@ -1,0 +1,11 @@
+{
+  "id": "oard-kg_cross",
+  "wall_s": 130.05,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "The CSV has been submitted with the 10 diseases having the most distinct diagnostic biomarkers among those that also have EHR-derived disease-to-phenotype associations, ordered by biomarker count (descending), phenotype count (descending), and disease name (alphabetically) as tiebreakers.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

@@ -1,0 +1,34 @@
+#+ summary: List all diseases that are both the recorded health condition of at least one
+#+          catalogued research dataset and treated by at least one compound. Return disease name,
+#+          disease IRI, the number of distinct datasets, and the number of distinct treating
+#+          compounds, ordered by descending dataset count, then descending compound count, then
+#+          alphabetically by disease name to break ties.
+#+ tags:
+#+   - nde
+#+   - spoke-okn
+
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX bl:     <https://w3id.org/biolink/vocab/>
+PREFIX schema: <http://schema.org/>
+PREFIX so:     <https://purl.org/okn/frink/kg/spoke-okn/schema/>
+
+SELECT ?diseaseName ?disease (COUNT(DISTINCT ?dataset) AS ?datasetCount)
+                             (COUNT(DISTINCT ?compound) AS ?treatingCompoundCount)
+WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> {
+    ?disease a bl:Disease ;
+             rdfs:label ?diseaseName .
+    FILTER(STRSTARTS(STR(?disease), "http://purl.obolibrary.org/obo/DOID_"))
+
+    ?statement rdf:object    ?disease ;
+               rdf:predicate so:TREATS_CtD ;
+               rdf:subject   ?compound .
+  }
+
+  GRAPH <https://purl.org/okn/frink/kg/nde> {
+    ?dataset schema:healthCondition ?disease .
+  }
+}
+GROUP BY ?disease ?diseaseName
+ORDER BY DESC(?datasetCount) DESC(?treatingCompoundCount) ASC(?diseaseName)

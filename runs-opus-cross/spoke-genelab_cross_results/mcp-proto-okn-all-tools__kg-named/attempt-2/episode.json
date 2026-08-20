@@ -1,0 +1,11 @@
+{
+  "id": "spoke-genelab_cross",
+  "wall_s": 48.61,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — 10 rows: structure IRI, spoke-genelab assay count (all assays via INVESTIGATED_ASiA), and gene-expression-atlas assay count (has_attribute restricted to biolink:Assay subjects, excluding Study).",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

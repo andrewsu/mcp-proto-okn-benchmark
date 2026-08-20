@@ -1,0 +1,11 @@
+gene_symbol,gene_iri,log2_fold_change,adjusted_p_value,beta_cell_direction
+LEO1,https://www.ncbi.nlm.nih.gov/gene/123169,3.5,5.90997e-32,Upregulated in T1D
+ARL13B,https://www.ncbi.nlm.nih.gov/gene/200894,3.2,2.80125e-27,Upregulated in T1D
+INO80D,https://www.ncbi.nlm.nih.gov/gene/54891,3.2,3.02924e-57,Upregulated in T1D
+ZNHIT6,https://www.ncbi.nlm.nih.gov/gene/54680,3.2,2.4446e-30,Upregulated in T1D
+ACSL4,https://www.ncbi.nlm.nih.gov/gene/2182,3.0,7.20825e-39,Upregulated in T1D
+QTRT2,https://www.ncbi.nlm.nih.gov/gene/79691,3.0,2.92463e-48,Upregulated in T1D
+QTRTD1,https://www.ncbi.nlm.nih.gov/gene/79691,3.0,2.92463e-48,Upregulated in T1D
+MYSM1,https://www.ncbi.nlm.nih.gov/gene/114803,2.9,5.54425e-26,Upregulated in T1D
+RBBP5,https://www.ncbi.nlm.nih.gov/gene/5929,2.9,9.60439e-41,Upregulated in T1D
+RFX3,https://www.ncbi.nlm.nih.gov/gene/5991,2.9,1.39892e-31,Upregulated in T1D

@@ -1,0 +1,72 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX obo:  <http://purl.obolibrary.org/obo/>\nPREFIX aop:  <http://aopkb.org/aop_ontology#>\nPREFIX edam: <http://edamontology.org/>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\n\nSELECT ?geneSymbol ?accession (COUNT(DISTINCT ?aop) AS ?pathwayCount)\nWHERE {\n  # OBCI_1000002 = diagnostic for ; OBCI_1000009 = assessed entity (the protein assayed).\n  # Anchoring on the diagnostic-for edge keeps this to the ~200 protein biomarkers.\n  GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> {\n    ?biomarker obo:OBCI_1000002 ?disease ;\n               obo:OBCI_1000009 ?protein .\n    FILTER(STRSTARTS(STR(?protein), \"http://purl.uniprot.org/uniprot/\"))\n  }\n\n  # IRI normalization: biomarkerkg uses purl.uniprot.org/uniprot/{acc};\n  # AOP-Wiki's skos:exactMatch uses identifiers.org/uniprot/{acc}.\n  BIND(REPLACE(STR(?protein), \"^.*/uniprot/\", \"\") AS ?accession)\n  BIND(IRI(CONCAT(\"https://identifiers.org/uniprot/\", ?accession)) AS ?aopProtein)\n\n  GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> {\n    ?target skos:exactMatch ?aopProtein ;\n            edam:data_2298  ?geneSymbol .\n    ?keyEvent edam:data_1025 ?target .\n    ?aop aop:has_key_event ?keyEvent .\n  }\n}\nGROUP BY ?geneSymbol ?accession\nORDER BY DESC(?pathwayCount) ASC(?geneSymbol) ASC(?accession)\nLIMIT 10",
+  "answer_key_digest": "50208443ccabe583",
+  "tags": [
+    "biomarkerkg",
+    "biobricks-aopwiki"
+  ],
+  "id": "biomarkerkg_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 0.78,
+  "error": null,
+  "vars": [
+    "geneSymbol",
+    "accession",
+    "pathwayCount"
+  ],
+  "rows": [
+    {
+      "geneSymbol": "IL6",
+      "accession": "P05231",
+      "pathwayCount": 52
+    },
+    {
+      "geneSymbol": "BCL2",
+      "accession": "P10415",
+      "pathwayCount": 46
+    },
+    {
+      "geneSymbol": "TP53",
+      "accession": "P04637",
+      "pathwayCount": 45
+    },
+    {
+      "geneSymbol": "CXCL8",
+      "accession": "P10145",
+      "pathwayCount": 21
+    },
+    {
+      "geneSymbol": "NEFL",
+      "accession": "P07196",
+      "pathwayCount": 7
+    },
+    {
+      "geneSymbol": "SLPI",
+      "accession": "P03973",
+      "pathwayCount": 5
+    },
+    {
+      "geneSymbol": "IL1B",
+      "accession": "P01584",
+      "pathwayCount": 4
+    },
+    {
+      "geneSymbol": "SIGLEC1",
+      "accession": "Q9BZZ2",
+      "pathwayCount": 4
+    },
+    {
+      "geneSymbol": "CTSB",
+      "accession": "P07858",
+      "pathwayCount": 3
+    },
+    {
+      "geneSymbol": "SREBF1",
+      "accession": "P36956",
+      "pathwayCount": 2
+    }
+  ]
+}

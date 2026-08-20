@@ -1,0 +1,3 @@
+gene_symbol,gene_iri,log2_fold_change,adjusted_p_value,t1d_beta_cell_direction
+NEUROD1,https://www.ncbi.nlm.nih.gov/gene/4760,4.4,0.000440628,up
+IFIH1,https://www.ncbi.nlm.nih.gov/gene/64135,3.0,3.72151e-14,up

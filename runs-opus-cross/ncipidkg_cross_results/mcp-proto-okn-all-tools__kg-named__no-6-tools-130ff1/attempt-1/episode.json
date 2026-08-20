@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 332.71,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The CSV lists the top 10 proteins involved in NCI-PID ubiquitination-annotated (GO:0016567) signaling statements, ranked by distinct UniProt natural variant annotations in ProKN — led by TP53 (1363), INSR (82), and PIK3CA (51).",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

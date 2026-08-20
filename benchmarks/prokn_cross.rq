@@ -1,0 +1,37 @@
+#+ summary: Among chemicals recorded as detected at monitored locations and also present in a
+#+          curated compound catalogue that is matched to them by chemical structure, return the
+#+          10 detected at the most distinct locations. Return chemical name, the shared structure
+#+          identifier, molecular weight, and location count, ordered by descending location count,
+#+          then alphabetically by chemical name, then by structure identifier to break ties.
+#+ tags:
+#+   - prokn
+#+   - spoke-okn
+
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX bl:      <https://w3id.org/biolink/vocab/>
+PREFIX obo:     <http://purl.obolibrary.org/obo/>
+PREFIX so:      <https://purl.org/okn/frink/kg/spoke-okn/schema/>
+PREFIX chemrof: <https://chemkg.github.io/chemrof/>
+
+SELECT ?chemicalName ?structureKey ?molecularWeight (COUNT(DISTINCT ?location) AS ?locationCount)
+WHERE {
+  # The chemical node IRI IS the structure key; strip it off rather than looking for a
+  # separate identifier predicate.
+  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> {
+    ?chemical a bl:ChemicalEntity ;
+              rdfs:label     ?chemicalName ;
+              so:FOUNDIN_CfL ?location .
+    FILTER(CONTAINS(STR(?chemical), "/inchikey/"))
+    BIND(REPLACE(STR(?chemical), ".*/inchikey/", "") AS ?structureKey)
+  }
+
+  # The compound catalogue stores the same key as a plain literal, so the join is
+  # literal-to-literal. MI_2025 = molecular weight.
+  GRAPH <https://purl.org/okn/frink/kg/prokn> {
+    ?compound chemrof:inchi_key_string ?structureKey ;
+              obo:MI_2025              ?molecularWeight .
+  }
+}
+GROUP BY ?chemicalName ?structureKey ?molecularWeight
+ORDER BY DESC(?locationCount) ASC(?chemicalName) ASC(?structureKey)
+LIMIT 10

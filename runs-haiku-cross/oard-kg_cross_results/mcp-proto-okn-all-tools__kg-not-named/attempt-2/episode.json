@@ -1,0 +1,11 @@
+{
+  "id": "oard-kg_cross",
+  "wall_s": 328.92,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've identified and submitted the 10 diseases with the most distinct diagnostic biomarkers that also have electronic-health-record-derived associations to phenotypic features.\n\nThe results show:\n- **kidney disorder** leads with 194 curated diagnostic biomarkers and 746 distinct EHR-associated phenotypic features\n- **cirrhosis of liver** follows with 32 biomarkers and 713 phenotypic features  \n- The remaining diseases include common conditions like diabetes mellitus variants, multiple sclerosis, and various cardiac/metabolic disorders\n\nAll entries were retrieved from MONDO ontology identifiers in biomarkerkg (for diagnostic biomarkers) and matched to UMLS-based entities in biohealth (for MIMIC-derived EHR phenotype associations), sorted as requested by biomarker count, then phenotype count, then alphabetically.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

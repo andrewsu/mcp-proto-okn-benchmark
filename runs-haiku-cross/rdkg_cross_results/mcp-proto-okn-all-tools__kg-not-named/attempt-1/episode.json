@@ -1,0 +1,11 @@
+{
+  "id": "rdkg_cross",
+  "wall_s": 129.39,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've retrieved and submitted the 10 Fabry disease-associated phenotypes with the largest electronic health record co-occurrence sample sizes. The results come from the OARD-KG (Open Annotations for Rare Diseases) knowledge graph and include disease-to-phenotypic feature associations that have supporting studies with both total sample size and log odds ratio data.\n\nThe phenotypes are sorted by total sample size (descending), with ties broken alphabetically by phenotype name and then by IRI. The top phenotype is \"Respiratory distress\" with a sample size of 472, followed by \"Seizure\" with 459 and \"Neoplasm\" with 438.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

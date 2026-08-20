@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 126.12,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — top 10 chemicals detected at the most distinct locations (spoke-okn FOUNDIN_CfL), matched to prokn's ChEMBL compound catalogue by InChIKey, with ChEMBL molecular weights.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

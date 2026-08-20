@@ -1,0 +1,11 @@
+{
+  "id": "digcfdekg_cross",
+  "wall_s": 304.75,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've submitted the results as a CSV file containing the top 10 genes tied to retinitis pigmentosa with weighted associations in digcfdekg that also have links to disease entries in the rare-disease knowledge graph (rdkg). \n\nThe results are ranked by descending association weight and include:\n- Gene symbol\n- Full gene IRI \n- Association weight (the numeric score from the gene-to-trait link)\n- Count of distinct disease entries from the rare-disease catalogue",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

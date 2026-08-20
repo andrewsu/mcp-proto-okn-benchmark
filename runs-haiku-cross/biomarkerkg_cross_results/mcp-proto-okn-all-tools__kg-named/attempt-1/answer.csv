@@ -1,0 +1,11 @@
+gene_symbol,protein_accession,pathway_count
+BCL2,https://identifiers.org/hgnc/BCL2,46
+BRAF,https://identifiers.org/hgnc/BRAF,3
+BRCA1,https://identifiers.org/hgnc/BRCA1,2
+BRCA2,https://identifiers.org/hgnc/BRCA2,5
+CDKN1A,https://identifiers.org/hgnc/CDKN1A,16
+EGFR,https://identifiers.org/hgnc/EGFR,8
+FGFR1,https://identifiers.org/hgnc/FGFR1,29
+FOS,https://identifiers.org/hgnc/FOS,23
+PTEN,https://identifiers.org/hgnc/PTEN,5
+TP53,https://identifiers.org/hgnc/TP53,45

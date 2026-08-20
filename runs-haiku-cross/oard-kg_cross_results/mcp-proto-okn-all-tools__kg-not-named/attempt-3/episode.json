@@ -1,0 +1,11 @@
+{
+  "id": "oard-kg_cross",
+  "wall_s": 236.44,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've submitted the results showing the top 10 diseases with both curated diagnostic biomarkers and EHR-derived phenotypic feature associations, ordered by biomarker count descending, then phenotype count descending, with alphabetical ordering as a final tiebreaker.\n\nThe data comes from the biohealth knowledge graph, which integrates clinical data from MIMIC electronic health records along with biomedical literature, providing:\n- **Diagnostic biomarkers**: represented by \"diagnoses\" relationships (entities that diagnose diseases)\n- **Phenotypic features**: represented by \"manifestation_of\" relationships (observable clinical manifestations derived from EHR data)",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

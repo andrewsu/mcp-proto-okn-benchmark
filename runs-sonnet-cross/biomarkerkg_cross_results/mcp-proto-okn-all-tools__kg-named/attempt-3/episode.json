@@ -1,0 +1,11 @@
+{
+  "id": "biomarkerkg_cross",
+  "wall_s": 138.72,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "The CSV has been submitted with the top 10 proteins that are both diagnostic biomarkers (via the \"diagnostic for\" relation, excluding risk/prognostic/monitoring relations) and targets of key events in adverse outcome pathways, ranked by the number of distinct AOPs they appear in.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

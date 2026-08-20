@@ -1,0 +1,11 @@
+gene_symbol,trait_name,weight
+DMD,Genetic neuromuscular disease,13.8
+DES,Genetic neuromuscular disease,13.7
+RYR2,Rare cardiac disease,13.4
+RYR2,Rare genetic cardiac disease,13.2
+DES,Neuromuscular disease,13.1
+MKS1,Renal ciliopathy,13.1
+DMD,Neuromuscular disease,12.9
+NDUFS7,Metabolic myopathy,12.9
+SCN5A,Rare cardiac disease,12.9
+DES,Qualitative or quantitative protein defects in neuromuscular diseases,12.8

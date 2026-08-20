@@ -1,0 +1,9 @@
+diseaseName,disease,datasetCount,treatingCompoundCount
+skin cancer,http://purl.obolibrary.org/obo/DOID_4159,129,2
+breast cancer,http://purl.obolibrary.org/obo/DOID_1612,79,8
+acne,http://purl.obolibrary.org/obo/DOID_6543,7,4
+brain cancer,http://purl.obolibrary.org/obo/DOID_1319,6,2
+bipolar disorder,http://purl.obolibrary.org/obo/DOID_3312,2,4
+cervical cancer,http://purl.obolibrary.org/obo/DOID_4362,1,2
+schizophrenia,http://purl.obolibrary.org/obo/DOID_5419,1,2
+urinary bladder cancer,http://purl.obolibrary.org/obo/DOID_11054,1,2

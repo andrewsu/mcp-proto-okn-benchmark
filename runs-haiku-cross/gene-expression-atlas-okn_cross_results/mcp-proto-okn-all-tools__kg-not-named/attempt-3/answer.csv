@@ -1,0 +1,11 @@
+Gene Symbol,Gene IRI,Log2 Fold Change,Adjusted P-value,T1D Beta Cell Direction
+NEFM,https://www.ncbi.nlm.nih.gov/gene/4741,4.5,1.41352e-13,up
+FRMD4B,https://www.ncbi.nlm.nih.gov/gene/23150,3.0,8.29684e-35,up
+RNF19A,https://www.ncbi.nlm.nih.gov/gene/25897,3.0,2.72402e-30,up
+CREB5,https://www.ncbi.nlm.nih.gov/gene/9586,2.9,1.82852e-46,up
+EPB41L2,https://www.ncbi.nlm.nih.gov/gene/2037,2.9,3.14723e-42,up
+EPC2,https://www.ncbi.nlm.nih.gov/gene/26122,2.9,2.01317e-34,up
+RASSF9,https://www.ncbi.nlm.nih.gov/gene/9182,2.9,5.91009e-18,up
+TTC39B,https://www.ncbi.nlm.nih.gov/gene/158219,2.9,9.76815e-41,up
+ZNF260,https://www.ncbi.nlm.nih.gov/gene/339324,2.9,1.4824e-20,up
+CD53,https://www.ncbi.nlm.nih.gov/gene/963,2.8,0.000226919,up

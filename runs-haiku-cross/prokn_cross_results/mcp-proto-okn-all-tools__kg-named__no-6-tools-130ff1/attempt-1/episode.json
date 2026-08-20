@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 237.89,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "I've successfully identified and submitted the top 10 chemicals detected at the most distinct monitored locations that are present in curated compound catalogues (matched by chemical structure). \n\nThe results show:\n- **Manganese** leads with detection at **17,096 distinct locations**\n- Followed by **Lead** (5,969 locations) and **Toluene** (5,059 locations)\n- Down to **n-HEXANE** (4,171 locations) at the 10th position\n\nAll chemicals are:\n- ✓ Detected at monitored locations (from spoke-okn FOUNDIN_CfL relationships)\n- ✓ Present in curated compound catalogues (ChEMBL, ChEBI, KEGG, PubChem, BioCyc, DrugBank)\n- ✓ Matched by chemical structure (InChIKey identifiers as full IRIs)\n- ✓ Include molecular weight values\n\nThe results are ordered by descending location count, then alphabetically by chemical name, then by structure identifier.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

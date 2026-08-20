@@ -1,0 +1,407 @@
+{
+  "id": "nde_cross",
+  "tier": "cross",
+  "tags": [
+    "nde",
+    "spoke-okn"
+  ],
+  "skipped": false,
+  "error": null,
+  "diagnosis": "0/4 columns align; no counterpart for diseaseName, disease, datasetCount, treatingCompoundCount; rows still differ on the remaining 0",
+  "runs": 3,
+  "attempted": 3,
+  "blocked": 0,
+  "blocked_reason": null,
+  "exact_count": 2,
+  "exact_rate": 0.6667,
+  "flaky": true,
+  "f1": 0.7059,
+  "ordered_exact": false,
+  "mean_queries": 21.3,
+  "mean_tool_calls": {
+    "get_join_strategy": 0.3,
+    "multi_graph_query": 0.7,
+    "query": 20.7,
+    "submit_csv": 1.0
+  },
+  "comparison": {
+    "strict": {
+      "exact": false,
+      "ordered_exact": false,
+      "jaccard": 0.0625,
+      "precision": 0.0769,
+      "recall": 0.25,
+      "f1": 0.1176
+    },
+    "normalized": {
+      "exact": false,
+      "ordered_exact": false,
+      "jaccard": 0.0625,
+      "precision": 0.0769,
+      "recall": 0.25,
+      "f1": 0.1176
+    },
+    "iri_normalized": true,
+    "reference_rows": 8,
+    "candidate_rows": 26,
+    "precision_digits": 6,
+    "numeric_rel_tol": 0.0005,
+    "numeric_snapped": true,
+    "cells_snapped": 0,
+    "columns": {
+      "reference_columns": 4,
+      "candidate_columns": 4,
+      "aligned": 0,
+      "unaligned": [
+        "diseaseName",
+        "disease",
+        "datasetCount",
+        "treatingCompoundCount"
+      ],
+      "named_in_candidate": [],
+      "exact_on_aligned": false,
+      "summary": "0/4 columns align; no counterpart for diseaseName, disease, datasetCount, treatingCompoundCount; rows still differ on the remaining 0"
+    }
+  },
+  "metrics": {
+    "tools_used": [
+      "get_join_strategy",
+      "query",
+      "submit_csv"
+    ],
+    "tool_calls": {
+      "query": 27,
+      "get_join_strategy": 1,
+      "submit_csv": 1
+    },
+    "tool_sequence": [
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "get_join_strategy",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "submit_csv"
+    ],
+    "total_calls": 29,
+    "queries_run": 27,
+    "queries_ok": 27,
+    "queries_errored": 0,
+    "queries_introspective": 0,
+    "withheld_attempts": {},
+    "leaks_blocked": {},
+    "server_time_s": 42.617,
+    "submitted": true,
+    "blocked": false,
+    "startup_error": null
+  },
+  "timing": {
+    "wall_s": 263.7,
+    "server_s": 80.96,
+    "agent_s": 182.74,
+    "reference_s": 0.25
+  },
+  "attempts": [
+    {
+      "index": 1,
+      "exact": false,
+      "ordered_exact": false,
+      "f1": 0.1176,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": "0/4 columns align; no counterpart for diseaseName, disease, datasetCount, treatingCompoundCount; rows still differ on the remaining 0",
+      "comparison": {
+        "strict": {
+          "exact": false,
+          "ordered_exact": false,
+          "jaccard": 0.0625,
+          "precision": 0.0769,
+          "recall": 0.25,
+          "f1": 0.1176
+        },
+        "normalized": {
+          "exact": false,
+          "ordered_exact": false,
+          "jaccard": 0.0625,
+          "precision": 0.0769,
+          "recall": 0.25,
+          "f1": 0.1176
+        },
+        "iri_normalized": true,
+        "reference_rows": 8,
+        "candidate_rows": 26,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": {
+          "reference_columns": 4,
+          "candidate_columns": 4,
+          "aligned": 0,
+          "unaligned": [
+            "diseaseName",
+            "disease",
+            "datasetCount",
+            "treatingCompoundCount"
+          ],
+          "named_in_candidate": [],
+          "exact_on_aligned": false,
+          "summary": "0/4 columns align; no counterpart for diseaseName, disease, datasetCount, treatingCompoundCount; rows still differ on the remaining 0"
+        }
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "query": 27,
+          "get_join_strategy": 1,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 29,
+        "queries_run": 27,
+        "queries_ok": 27,
+        "queries_errored": 0,
+        "queries_introspective": 0,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 42.617,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 350.97,
+        "server_s": 42.617,
+        "agent_s": 308.35
+      }
+    },
+    {
+      "index": 2,
+      "exact": true,
+      "ordered_exact": true,
+      "f1": 1.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": null,
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 8,
+        "candidate_rows": 8,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "multi_graph_query",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "query": 15,
+          "multi_graph_query": 1,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "multi_graph_query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 17,
+        "queries_run": 16,
+        "queries_ok": 16,
+        "queries_errored": 0,
+        "queries_introspective": 4,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 130.24,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 256.54,
+        "server_s": 130.24,
+        "agent_s": 126.3
+      }
+    },
+    {
+      "index": 3,
+      "exact": true,
+      "ordered_exact": true,
+      "f1": 1.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": null,
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 8,
+        "candidate_rows": 8,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "multi_graph_query",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "query": 20,
+          "multi_graph_query": 1,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "multi_graph_query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 22,
+        "queries_run": 21,
+        "queries_ok": 21,
+        "queries_errored": 0,
+        "queries_introspective": 2,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 70.024,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 183.59,
+        "server_s": 70.024,
+        "agent_s": 113.57
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 207.69,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — 10 rows joining spoke-okn `FOUNDIN_CfL` detections (location counts) with prokn's drug catalogue via InChIKey (structure identifier) and molecular weight.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

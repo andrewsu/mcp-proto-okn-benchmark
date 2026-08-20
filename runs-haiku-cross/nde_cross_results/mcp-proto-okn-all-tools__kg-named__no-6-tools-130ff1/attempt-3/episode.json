@@ -1,0 +1,11 @@
+{
+  "id": "nde_cross",
+  "wall_s": 183.59,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "I've successfully identified all diseases that are both recorded health conditions in research datasets (from NDE) and treated by compounds (from SPOKE-OKN). \n\nThe analysis found **8 diseases** that meet both criteria:\n\n1. **Skin cancer** - leads with 129 datasets and 2 treating compounds\n2. **Breast cancer** - 79 datasets and 8 treating compounds  \n3. **Acne** - 7 datasets and 4 treating compounds\n4. **Brain cancer** - 6 datasets and 2 treating compounds\n5. **Bipolar disorder** - 2 datasets and 4 treating compounds\n6. **Cervical cancer** - 1 dataset and 2 treating compounds\n7. **Schizophrenia** - 1 dataset and 2 treating compounds\n8. **Urinary bladder cancer** - 1 dataset and 2 treating compounds\n\nThe results have been saved to CSV with complete disease IRIs, sorted by descending dataset count, then descending compound count, then alphabetically by disease name.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

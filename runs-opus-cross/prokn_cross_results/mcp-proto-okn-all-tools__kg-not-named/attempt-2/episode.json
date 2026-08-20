@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 525.76,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The result joins spoke-okn's compound–location detection edges (FOUNDIN_CfL) to prokn's curated compound/drug catalogue on the shared canonical SMILES structure string, reporting prokn's molecular weight and the count of distinct locations.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

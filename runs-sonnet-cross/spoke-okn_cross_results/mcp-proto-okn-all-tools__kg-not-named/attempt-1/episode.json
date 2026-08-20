@@ -1,0 +1,11 @@
+{
+  "id": "spoke-okn_cross",
+  "wall_s": 309.15,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "I identified the 607 genes associated with cardiomyopathy (DOID_0050700) in the spoke-okn knowledge graph, then cross-referenced them with weighted Gene_to_Trait associations in the digcfdekg (CFDE REVEAL) knowledge graph, joining on shared NCBI Gene identifiers. The top 10 gene-trait pairs by weight were submitted as a CSV.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

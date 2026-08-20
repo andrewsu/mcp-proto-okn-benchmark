@@ -1,0 +1,11 @@
+{
+  "id": "digcfdekg_cross",
+  "wall_s": 156.79,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the top 10 genes associated with retinitis pigmentosa (from digcfdekg's PIGEAN gene-to-trait weights), each confirmed to have at least one disease entry link in rdkg (the rare-disease catalogue), including gene symbol, full gene IRI, weight, and distinct disease entry count.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "biobricks-aopwiki_cross",
+  "wall_s": 316.77,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've submitted the CSV with the top 10 genes from the \"Epithelial Mesenchymal Transition\" key event, ranked by the count of distinct assays in the spoke-genelab database that report them as differentially expressed (adjusted p-value ≤ 0.05) when comparing spaceflight vs. ground control experimental groups.\n\nThe results show VIM (vimentin) has the most supporting assays (37), followed by ZEB1 (35), and SNAI1 and TWIST1 (both 34). These are known EMT-related genes, which validates the result.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

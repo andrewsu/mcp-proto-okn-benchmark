@@ -1,0 +1,11 @@
+gene_symbol,protein_accession,pathway_count
+IL6,http://purl.uniprot.org/uniprot/P05231,56
+TP53,http://purl.uniprot.org/uniprot/P04637,52
+BCL2,http://purl.uniprot.org/uniprot/P10415,51
+CXCL8,http://purl.uniprot.org/uniprot/P10145,31
+MMP9,http://purl.uniprot.org/uniprot/P14780,8
+NEFL,http://purl.uniprot.org/uniprot/P07196,8
+RELA,http://purl.uniprot.org/uniprot/Q04206,8
+IL1B,http://purl.uniprot.org/uniprot/P01584,7
+HP,http://purl.uniprot.org/uniprot/P00738,6
+SLPI,http://purl.uniprot.org/uniprot/P03973,6

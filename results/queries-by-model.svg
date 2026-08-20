@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" width="1000" height="490" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img">
+<title>Queries per Attempt, by Model</title>
+<desc>Heatmap of queries run per attempt, three models x three conditions.</desc>
+<rect width="1000" height="490" fill="#fcfcfb"/>
+<text x="22" y="22" font-size="15" font-weight="600" fill="#0b0b0b">Queries per Attempt, by Model</text>
+<g transform="translate(0 30)">
+<rect x="232.3" y="10" width="20.0" height="10" fill="#184f95"/>
+<rect x="252.3" y="10" width="20.0" height="10" fill="#256abf"/>
+<rect x="272.3" y="10" width="20.0" height="10" fill="#3987e5"/>
+<rect x="292.3" y="10" width="20.0" height="10" fill="#86b6ef"/>
+<rect x="312.3" y="10" width="20.0" height="10" fill="#cde2fb"/>
+<rect x="332.3" y="10" width="20.0" height="10" fill="#f0efec"/>
+<rect x="352.3" y="10" width="20.0" height="10" fill="#fadbd9"/>
+<rect x="372.3" y="10" width="20.0" height="10" fill="#f2a9a6"/>
+<rect x="392.3" y="10" width="20.0" height="10" fill="#e87a76"/>
+<rect x="412.3" y="10" width="20.0" height="10" fill="#d64b47"/>
+<rect x="432.3" y="10" width="20.0" height="10" fill="#9e2b28"/>
+<text x="232.3" y="34" text-anchor="start" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace">1</text>
+<text x="424.3" y="34" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace">100</text>
+<line x1="342.3" y1="20" x2="342.3" y2="38" stroke="#c3c2b7" stroke-width="1"/><text x="342.3" y="50" text-anchor="middle" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace">median 14 queries</text>
+<rect x="478.3" y="10" width="10" height="10" rx="2" fill="#e87a76" stroke="#0b0b0b" stroke-width="1.6"/><text x="494.3" y="19" font-size="12" fill="#52514e">hit the 900s timeout</text>
+</g>
+<text x="982.0" y="110.0" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace">total</text>
+<text x="84.1" y="143.1" text-anchor="end" font-size="12.5" font-weight="600" fill="#0b0b0b">Opus 5</text>
+<text x="215.3" y="126.8" text-anchor="end" font-size="11" fill="#52514e">KG named</text>
+<text x="982.0" y="126.8" text-anchor="end" font-size="11" fill="#52514e" font-family="ui-monospace, Menlo, monospace">344</text>
+<rect class="cell" x="232.3" y="116.0" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG named · biobricks-aopwiki_cross · 6 queries</title></rect>
+<rect class="cell" x="249.7" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · biobricks-aopwiki_cross · 7 queries</title></rect>
+<rect class="cell" x="267.0" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · biobricks-aopwiki_cross · 7 queries</title></rect>
+<rect class="cell" x="291.4" y="116.0" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named · biomarkerkg_cross · 22 queries</title></rect>
+<rect class="cell" x="308.8" y="116.0" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named · biomarkerkg_cross · 13 queries</title></rect>
+<rect class="cell" x="326.1" y="116.0" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named · biomarkerkg_cross · 18 queries</title></rect>
+<rect class="cell" x="350.5" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · digcfdekg_cross · 8 queries</title></rect>
+<rect class="cell" x="367.9" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · digcfdekg_cross · 7 queries</title></rect>
+<rect class="cell" x="385.2" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · digcfdekg_cross · 10 queries</title></rect>
+<rect class="cell" x="409.6" y="116.0" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named · gene-expression-atlas-okn_cross · 15 queries</title></rect>
+<rect class="cell" x="427.0" y="116.0" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named · gene-expression-atlas-okn_cross · 21 queries</title></rect>
+<rect class="cell" x="444.3" y="116.0" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named · gene-expression-atlas-okn_cross · 18 queries</title></rect>
+<rect class="cell" x="468.7" y="116.0" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named · ncipidkg_cross · 13 queries</title></rect>
+<rect class="cell" x="486.1" y="116.0" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named · ncipidkg_cross · 11 queries</title></rect>
+<rect class="cell" x="503.4" y="116.0" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named · ncipidkg_cross · 13 queries</title></rect>
+<rect class="cell" x="527.8" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · nde_cross · 9 queries</title></rect>
+<rect class="cell" x="545.2" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · nde_cross · 9 queries</title></rect>
+<rect class="cell" x="562.5" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · nde_cross · 8 queries</title></rect>
+<rect class="cell" x="586.9" y="116.0" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG named · oard-kg_cross · 4 queries</title></rect>
+<rect class="cell" x="604.3" y="116.0" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG named · oard-kg_cross · 5 queries</title></rect>
+<rect class="cell" x="621.6" y="116.0" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG named · oard-kg_cross · 6 queries</title></rect>
+<rect class="cell" x="646.0" y="116.0" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named · pankgraph_cross · 11 queries</title></rect>
+<rect class="cell" x="663.4" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · pankgraph_cross · 8 queries</title></rect>
+<rect class="cell" x="680.7" y="116.0" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG named · pankgraph_cross · 6 queries</title></rect>
+<rect class="cell" x="705.1" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · prokn_cross · 8 queries</title></rect>
+<rect class="cell" x="722.5" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · prokn_cross · 8 queries</title></rect>
+<rect class="cell" x="739.8" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · prokn_cross · 10 queries</title></rect>
+<rect class="cell" x="764.2" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · rdkg_cross · 7 queries</title></rect>
+<rect class="cell" x="781.6" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · rdkg_cross · 7 queries</title></rect>
+<rect class="cell" x="798.9" y="116.0" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG named · rdkg_cross · 5 queries</title></rect>
+<rect class="cell" x="823.3" y="116.0" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG named · spoke-genelab_cross · 5 queries</title></rect>
+<rect class="cell" x="840.7" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · spoke-genelab_cross · 7 queries</title></rect>
+<rect class="cell" x="858.0" y="116.0" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG named · spoke-genelab_cross · 6 queries</title></rect>
+<rect class="cell" x="882.4" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · spoke-okn_cross · 7 queries</title></rect>
+<rect class="cell" x="899.8" y="116.0" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named · spoke-okn_cross · 7 queries</title></rect>
+<rect class="cell" x="917.1" y="116.0" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named · spoke-okn_cross · 12 queries</title></rect>
+<text x="215.3" y="148.1" text-anchor="end" font-size="11" fill="#52514e">KG not named</text>
+<text x="982.0" y="148.1" text-anchor="end" font-size="11" fill="#52514e" font-family="ui-monospace, Menlo, monospace">413</text>
+<rect class="cell" x="232.3" y="137.4" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG not named · biobricks-aopwiki_cross · 6 queries</title></rect>
+<rect class="cell" x="249.7" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · biobricks-aopwiki_cross · 7 queries</title></rect>
+<rect class="cell" x="267.0" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · biobricks-aopwiki_cross · 8 queries</title></rect>
+<rect class="cell" x="291.4" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · biomarkerkg_cross · 12 queries</title></rect>
+<rect class="cell" x="308.8" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · biomarkerkg_cross · 14 queries</title></rect>
+<rect class="cell" x="326.1" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · biomarkerkg_cross · 18 queries</title></rect>
+<rect class="cell" x="350.5" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · digcfdekg_cross · 8 queries</title></rect>
+<rect class="cell" x="367.9" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · digcfdekg_cross · 14 queries</title></rect>
+<rect class="cell" x="385.2" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · digcfdekg_cross · 11 queries</title></rect>
+<rect class="cell" x="409.6" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · gene-expression-atlas-okn_cross · 15 queries</title></rect>
+<rect class="cell" x="427.0" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · gene-expression-atlas-okn_cross · 18 queries</title></rect>
+<rect class="cell" x="444.3" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · gene-expression-atlas-okn_cross · 15 queries</title></rect>
+<rect class="cell" x="468.7" y="137.4" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG not named · ncipidkg_cross · 21 queries</title></rect>
+<rect class="cell" x="486.1" y="137.4" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG not named · ncipidkg_cross · 19 queries</title></rect>
+<rect class="cell" x="503.4" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · ncipidkg_cross · 11 queries</title></rect>
+<rect class="cell" x="527.8" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · nde_cross · 12 queries</title></rect>
+<rect class="cell" x="545.2" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · nde_cross · 10 queries</title></rect>
+<rect class="cell" x="562.5" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · nde_cross · 11 queries</title></rect>
+<rect class="cell" x="586.9" y="137.4" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG not named · oard-kg_cross · 5 queries</title></rect>
+<rect class="cell" x="604.3" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · oard-kg_cross · 7 queries</title></rect>
+<rect class="cell" x="621.6" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · oard-kg_cross · 7 queries</title></rect>
+<rect class="cell" x="646.0" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · pankgraph_cross · 7 queries</title></rect>
+<rect class="cell" x="663.4" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · pankgraph_cross · 7 queries</title></rect>
+<rect class="cell" x="680.7" y="137.4" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG not named · pankgraph_cross · 6 queries</title></rect>
+<rect class="cell" x="705.1" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · prokn_cross · 14 queries</title></rect>
+<rect class="cell" x="722.5" y="137.4" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG not named · prokn_cross · 28 queries</title></rect>
+<rect class="cell" x="739.8" y="137.4" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Opus 5 · KG not named · prokn_cross · 33 queries</title></rect>
+<rect class="cell" x="764.2" y="137.4" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG not named · rdkg_cross · 6 queries</title></rect>
+<rect class="cell" x="781.6" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · rdkg_cross · 7 queries</title></rect>
+<rect class="cell" x="798.9" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · rdkg_cross · 9 queries</title></rect>
+<rect class="cell" x="823.3" y="137.4" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG not named · spoke-genelab_cross · 5 queries</title></rect>
+<rect class="cell" x="840.7" y="137.4" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG not named · spoke-genelab_cross · 5 queries</title></rect>
+<rect class="cell" x="858.0" y="137.4" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Opus 5 · KG not named · spoke-genelab_cross · 6 queries</title></rect>
+<rect class="cell" x="882.4" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · spoke-okn_cross · 10 queries</title></rect>
+<rect class="cell" x="899.8" y="137.4" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG not named · spoke-okn_cross · 10 queries</title></rect>
+<rect class="cell" x="917.1" y="137.4" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG not named · spoke-okn_cross · 11 queries</title></rect>
+<text x="215.3" y="169.5" text-anchor="end" font-size="11" fill="#52514e">KG named, −6 tools</text>
+<text x="982.0" y="169.5" text-anchor="end" font-size="11" fill="#52514e" font-family="ui-monospace, Menlo, monospace">533</text>
+<rect class="cell" x="232.3" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · biobricks-aopwiki_cross · 14 queries</title></rect>
+<rect class="cell" x="249.7" y="158.7" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named, −6 tools · biobricks-aopwiki_cross · 22 queries</title></rect>
+<rect class="cell" x="267.0" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · biobricks-aopwiki_cross · 11 queries</title></rect>
+<rect class="cell" x="291.4" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · biomarkerkg_cross · 15 queries</title></rect>
+<rect class="cell" x="308.8" y="158.7" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named, −6 tools · biomarkerkg_cross · 19 queries</title></rect>
+<rect class="cell" x="326.1" y="158.7" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named, −6 tools · biomarkerkg_cross · 24 queries</title></rect>
+<rect class="cell" x="350.5" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · digcfdekg_cross · 12 queries</title></rect>
+<rect class="cell" x="367.9" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · digcfdekg_cross · 15 queries</title></rect>
+<rect class="cell" x="385.2" y="158.7" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named, −6 tools · digcfdekg_cross · 9 queries</title></rect>
+<rect class="cell" x="409.6" y="158.7" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named, −6 tools · gene-expression-atlas-okn_cross · 27 queries</title></rect>
+<rect class="cell" x="427.0" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · gene-expression-atlas-okn_cross · 16 queries</title></rect>
+<rect class="cell" x="444.3" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · gene-expression-atlas-okn_cross · 17 queries</title></rect>
+<rect class="cell" x="468.7" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · ncipidkg_cross · 16 queries</title></rect>
+<rect class="cell" x="486.1" y="158.7" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named, −6 tools · ncipidkg_cross · 22 queries</title></rect>
+<rect class="cell" x="503.4" y="158.7" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named, −6 tools · ncipidkg_cross · 25 queries</title></rect>
+<rect class="cell" x="527.8" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · nde_cross · 18 queries</title></rect>
+<rect class="cell" x="545.2" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · nde_cross · 15 queries</title></rect>
+<rect class="cell" x="562.5" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · nde_cross · 12 queries</title></rect>
+<rect class="cell" x="586.9" y="158.7" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named, −6 tools · oard-kg_cross · 19 queries</title></rect>
+<rect class="cell" x="604.3" y="158.7" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named, −6 tools · oard-kg_cross · 10 queries</title></rect>
+<rect class="cell" x="621.6" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · oard-kg_cross · 13 queries</title></rect>
+<rect class="cell" x="646.0" y="158.7" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named, −6 tools · pankgraph_cross · 8 queries</title></rect>
+<rect class="cell" x="663.4" y="158.7" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named, −6 tools · pankgraph_cross · 10 queries</title></rect>
+<rect class="cell" x="680.7" y="158.7" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named, −6 tools · pankgraph_cross · 9 queries</title></rect>
+<rect class="cell" x="705.1" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · prokn_cross · 15 queries</title></rect>
+<rect class="cell" x="722.5" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · prokn_cross · 17 queries</title></rect>
+<rect class="cell" x="739.8" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · prokn_cross · 11 queries</title></rect>
+<rect class="cell" x="764.2" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · rdkg_cross · 11 queries</title></rect>
+<rect class="cell" x="781.6" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · rdkg_cross · 12 queries</title></rect>
+<rect class="cell" x="798.9" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · rdkg_cross · 11 queries</title></rect>
+<rect class="cell" x="823.3" y="158.7" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named, −6 tools · spoke-genelab_cross · 9 queries</title></rect>
+<rect class="cell" x="840.7" y="158.7" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named, −6 tools · spoke-genelab_cross · 9 queries</title></rect>
+<rect class="cell" x="858.0" y="158.7" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Opus 5 · KG named, −6 tools · spoke-genelab_cross · 8 queries</title></rect>
+<rect class="cell" x="882.4" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · spoke-okn_cross · 17 queries</title></rect>
+<rect class="cell" x="899.8" y="158.7" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Opus 5 · KG named, −6 tools · spoke-okn_cross · 12 queries</title></rect>
+<rect class="cell" x="917.1" y="158.7" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Opus 5 · KG named, −6 tools · spoke-okn_cross · 23 queries</title></rect>
+<line x1="22" x2="982" y1="191.1" y2="191.1" stroke="#e1e0d9" stroke-width="1"/>
+<text x="84.1" y="229.2" text-anchor="end" font-size="12.5" font-weight="600" fill="#0b0b0b">Sonnet 5</text>
+<text x="215.3" y="212.9" text-anchor="end" font-size="11" fill="#52514e">KG named</text>
+<text x="982.0" y="212.9" text-anchor="end" font-size="11" fill="#52514e" font-family="ui-monospace, Menlo, monospace">≥542</text>
+<rect class="cell" x="232.3" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · biobricks-aopwiki_cross · 7 queries</title></rect>
+<rect class="cell" x="249.7" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · biobricks-aopwiki_cross · 8 queries</title></rect>
+<rect class="cell" x="267.0" y="202.1" width="14.4" height="14.4" rx="2" fill="#256abf"><title>Sonnet 5 · KG named · biobricks-aopwiki_cross · 2 queries</title></rect>
+<rect class="cell" x="291.4" y="202.1" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named · biomarkerkg_cross · 14 queries</title></rect>
+<rect class="cell" x="308.8" y="202.1" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named · biomarkerkg_cross · 21 queries</title></rect>
+<rect class="cell" x="326.1" y="202.1" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named · biomarkerkg_cross · 26 queries</title></rect>
+<rect class="cell" x="350.5" y="202.1" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named · digcfdekg_cross · 24 queries</title></rect>
+<rect class="cell" x="367.9" y="202.1" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named · digcfdekg_cross · 14 queries</title></rect>
+<rect class="cell" x="385.2" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · digcfdekg_cross · 10 queries</title></rect>
+<rect class="cell" x="409.6" y="202.1" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG named · gene-expression-atlas-okn_cross · 31 queries</title></rect>
+<rect class="cell" x="427.0" y="202.1" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named · gene-expression-atlas-okn_cross · 26 queries</title></rect>
+<rect class="cell" x="444.3" y="202.1" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG named · gene-expression-atlas-okn_cross · 34 queries</title></rect>
+<rect class="cell" x="468.7" y="202.1" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG named · ncipidkg_cross · 36 queries</title></rect>
+<rect class="cell" x="486.1" y="202.1" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named · ncipidkg_cross · 21 queries</title></rect>
+<rect class="cell" x="503.4" y="202.1" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named · ncipidkg_cross · 25 queries</title></rect>
+<rect class="cell" x="527.8" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · nde_cross · 7 queries</title></rect>
+<rect class="cell" x="545.2" y="202.1" width="14.4" height="14.4" rx="2" fill="#f2a9a6" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG named · nde_cross · 33 queries</title></rect>
+<rect class="cell" x="562.5" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · nde_cross · 8 queries</title></rect>
+<rect class="cell" x="586.9" y="202.1" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Sonnet 5 · KG named · oard-kg_cross · 5 queries</title></rect>
+<rect class="cell" x="604.3" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · oard-kg_cross · 7 queries</title></rect>
+<rect class="cell" x="621.6" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · oard-kg_cross · 7 queries</title></rect>
+<rect class="cell" x="646.0" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · pankgraph_cross · 7 queries</title></rect>
+<rect class="cell" x="663.4" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG named · pankgraph_cross · 8 queries</title></rect>
+<rect class="cell" x="680.7" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG named · pankgraph_cross · 9 queries</title></rect>
+<rect class="cell" x="705.1" y="202.1" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG named · prokn_cross · 34 queries</title></rect>
+<rect class="cell" x="722.5" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · prokn_cross · 10 queries</title></rect>
+<rect class="cell" x="739.8" y="202.1" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named · prokn_cross · 16 queries</title></rect>
+<rect class="cell" x="764.2" y="202.1" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Sonnet 5 · KG named · rdkg_cross · 5 queries</title></rect>
+<rect class="cell" x="781.6" y="202.1" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Sonnet 5 · KG named · rdkg_cross · 6 queries</title></rect>
+<rect class="cell" x="798.9" y="202.1" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Sonnet 5 · KG named · rdkg_cross · 5 queries</title></rect>
+<rect class="cell" x="823.3" y="202.1" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named · spoke-genelab_cross · 12 queries</title></rect>
+<rect class="cell" x="840.7" y="202.1" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named · spoke-genelab_cross · 11 queries</title></rect>
+<rect class="cell" x="858.0" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · spoke-genelab_cross · 8 queries</title></rect>
+<rect class="cell" x="882.4" y="202.1" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named · spoke-okn_cross · 13 queries</title></rect>
+<rect class="cell" x="899.8" y="202.1" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named · spoke-okn_cross · 22 queries</title></rect>
+<rect class="cell" x="917.1" y="202.1" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named · spoke-okn_cross · 10 queries</title></rect>
+<text x="215.3" y="234.2" text-anchor="end" font-size="11" fill="#52514e">KG not named</text>
+<text x="982.0" y="234.2" text-anchor="end" font-size="11" fill="#52514e" font-family="ui-monospace, Menlo, monospace">≥723</text>
+<rect class="cell" x="232.3" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG not named · biobricks-aopwiki_cross · 11 queries</title></rect>
+<rect class="cell" x="249.7" y="223.5" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Sonnet 5 · KG not named · biobricks-aopwiki_cross · 4 queries</title></rect>
+<rect class="cell" x="267.0" y="223.5" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Sonnet 5 · KG not named · biobricks-aopwiki_cross · 5 queries</title></rect>
+<rect class="cell" x="291.4" y="223.5" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG not named · biomarkerkg_cross · 23 queries</title></rect>
+<rect class="cell" x="308.8" y="223.5" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG not named · biomarkerkg_cross · 36 queries</title></rect>
+<rect class="cell" x="326.1" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG not named · biomarkerkg_cross · 12 queries</title></rect>
+<rect class="cell" x="350.5" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG not named · digcfdekg_cross · 15 queries</title></rect>
+<rect class="cell" x="367.9" y="223.5" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG not named · digcfdekg_cross · 7 queries</title></rect>
+<rect class="cell" x="385.2" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG not named · digcfdekg_cross · 11 queries</title></rect>
+<rect class="cell" x="409.6" y="223.5" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG not named · gene-expression-atlas-okn_cross · 41 queries</title></rect>
+<rect class="cell" x="427.0" y="223.5" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG not named · gene-expression-atlas-okn_cross · 41 queries</title></rect>
+<rect class="cell" x="444.3" y="223.5" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG not named · gene-expression-atlas-okn_cross · 27 queries</title></rect>
+<rect class="cell" x="468.7" y="223.5" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG not named · ncipidkg_cross · 19 queries</title></rect>
+<rect class="cell" x="486.1" y="223.5" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG not named · ncipidkg_cross · 41 queries</title></rect>
+<rect class="cell" x="503.4" y="223.5" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG not named · ncipidkg_cross · 23 queries</title></rect>
+<rect class="cell" x="527.8" y="223.5" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Sonnet 5 · KG not named · nde_cross · 6 queries</title></rect>
+<rect class="cell" x="545.2" y="223.5" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG not named · nde_cross · 39 queries</title></rect>
+<rect class="cell" x="562.5" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG not named · nde_cross · 14 queries</title></rect>
+<rect class="cell" x="586.9" y="223.5" width="14.4" height="14.4" rx="2" fill="#3987e5" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG not named · oard-kg_cross · 3 queries</title></rect>
+<rect class="cell" x="604.3" y="223.5" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG not named · oard-kg_cross · 10 queries</title></rect>
+<rect class="cell" x="621.6" y="223.5" width="14.4" height="14.4" rx="2" fill="#86b6ef" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG not named · oard-kg_cross · 4 queries</title></rect>
+<rect class="cell" x="646.0" y="223.5" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Sonnet 5 · KG not named · pankgraph_cross · 6 queries</title></rect>
+<rect class="cell" x="663.4" y="223.5" width="14.4" height="14.4" rx="2" fill="#256abf" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG not named · pankgraph_cross · 2 queries</title></rect>
+<rect class="cell" x="680.7" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG not named · pankgraph_cross · 16 queries</title></rect>
+<rect class="cell" x="705.1" y="223.5" width="14.4" height="14.4" rx="2" fill="#e87a76"><title>Sonnet 5 · KG not named · prokn_cross · 64 queries</title></rect>
+<rect class="cell" x="722.5" y="223.5" width="14.4" height="14.4" rx="2" fill="#e87a76" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG not named · prokn_cross · 79 queries</title></rect>
+<rect class="cell" x="739.8" y="223.5" width="14.4" height="14.4" rx="2" fill="#f2a9a6" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG not named · prokn_cross · 47 queries</title></rect>
+<rect class="cell" x="764.2" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG not named · rdkg_cross · 11 queries</title></rect>
+<rect class="cell" x="781.6" y="223.5" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG not named · rdkg_cross · 21 queries</title></rect>
+<rect class="cell" x="798.9" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG not named · rdkg_cross · 12 queries</title></rect>
+<rect class="cell" x="823.3" y="223.5" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG not named · spoke-genelab_cross · 8 queries</title></rect>
+<rect class="cell" x="840.7" y="223.5" width="14.4" height="14.4" rx="2" fill="#cde2fb" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG not named · spoke-genelab_cross · 9 queries</title></rect>
+<rect class="cell" x="858.0" y="223.5" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG not named · spoke-genelab_cross · 7 queries</title></rect>
+<rect class="cell" x="882.4" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG not named · spoke-okn_cross · 11 queries</title></rect>
+<rect class="cell" x="899.8" y="223.5" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG not named · spoke-okn_cross · 21 queries</title></rect>
+<rect class="cell" x="917.1" y="223.5" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG not named · spoke-okn_cross · 17 queries</title></rect>
+<text x="215.3" y="255.6" text-anchor="end" font-size="11" fill="#52514e">KG named, −6 tools</text>
+<text x="982.0" y="255.6" text-anchor="end" font-size="11" fill="#52514e" font-family="ui-monospace, Menlo, monospace">≥749</text>
+<rect class="cell" x="232.3" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · biobricks-aopwiki_cross · 24 queries</title></rect>
+<rect class="cell" x="249.7" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · biobricks-aopwiki_cross · 11 queries</title></rect>
+<rect class="cell" x="267.0" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · biobricks-aopwiki_cross · 18 queries</title></rect>
+<rect class="cell" x="291.4" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG named, −6 tools · biomarkerkg_cross · 17 queries</title></rect>
+<rect class="cell" x="308.8" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · biomarkerkg_cross · 23 queries</title></rect>
+<rect class="cell" x="326.1" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG named, −6 tools · biomarkerkg_cross · 27 queries</title></rect>
+<rect class="cell" x="350.5" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · digcfdekg_cross · 20 queries</title></rect>
+<rect class="cell" x="367.9" y="244.8" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG named, −6 tools · digcfdekg_cross · 34 queries</title></rect>
+<rect class="cell" x="385.2" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · digcfdekg_cross · 26 queries</title></rect>
+<rect class="cell" x="409.6" y="244.8" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG named, −6 tools · gene-expression-atlas-okn_cross · 34 queries</title></rect>
+<rect class="cell" x="427.0" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · gene-expression-atlas-okn_cross · 19 queries</title></rect>
+<rect class="cell" x="444.3" y="244.8" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG named, −6 tools · gene-expression-atlas-okn_cross · 36 queries</title></rect>
+<rect class="cell" x="468.7" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · ncipidkg_cross · 27 queries</title></rect>
+<rect class="cell" x="486.1" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · ncipidkg_cross · 26 queries</title></rect>
+<rect class="cell" x="503.4" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · ncipidkg_cross · 27 queries</title></rect>
+<rect class="cell" x="527.8" y="244.8" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named, −6 tools · nde_cross · 10 queries</title></rect>
+<rect class="cell" x="545.2" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · nde_cross · 13 queries</title></rect>
+<rect class="cell" x="562.5" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · nde_cross · 14 queries</title></rect>
+<rect class="cell" x="586.9" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · oard-kg_cross · 19 queries</title></rect>
+<rect class="cell" x="604.3" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · oard-kg_cross · 20 queries</title></rect>
+<rect class="cell" x="621.6" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · oard-kg_cross · 20 queries</title></rect>
+<rect class="cell" x="646.0" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · pankgraph_cross · 11 queries</title></rect>
+<rect class="cell" x="663.4" y="244.8" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Sonnet 5 · KG named, −6 tools · pankgraph_cross · 10 queries</title></rect>
+<rect class="cell" x="680.7" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · pankgraph_cross · 13 queries</title></rect>
+<rect class="cell" x="705.1" y="244.8" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG named, −6 tools · prokn_cross · 44 queries</title></rect>
+<rect class="cell" x="722.5" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · prokn_cross · 24 queries</title></rect>
+<rect class="cell" x="739.8" y="244.8" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Sonnet 5 · KG named, −6 tools · prokn_cross · 43 queries</title></rect>
+<rect class="cell" x="764.2" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec" stroke="#0b0b0b" stroke-width="1.6"><title>Sonnet 5 · KG named, −6 tools · rdkg_cross · 17 queries</title></rect>
+<rect class="cell" x="781.6" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · rdkg_cross · 14 queries</title></rect>
+<rect class="cell" x="798.9" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · rdkg_cross · 14 queries</title></rect>
+<rect class="cell" x="823.3" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · spoke-genelab_cross · 13 queries</title></rect>
+<rect class="cell" x="840.7" y="244.8" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Sonnet 5 · KG named, −6 tools · spoke-genelab_cross · 23 queries</title></rect>
+<rect class="cell" x="858.0" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · spoke-genelab_cross · 15 queries</title></rect>
+<rect class="cell" x="882.4" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · spoke-okn_cross · 17 queries</title></rect>
+<rect class="cell" x="899.8" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · spoke-okn_cross · 14 queries</title></rect>
+<rect class="cell" x="917.1" y="244.8" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Sonnet 5 · KG named, −6 tools · spoke-okn_cross · 12 queries</title></rect>
+<line x1="22" x2="982" y1="277.2" y2="277.2" stroke="#e1e0d9" stroke-width="1"/>
+<text x="84.1" y="315.3" text-anchor="end" font-size="12.5" font-weight="600" fill="#0b0b0b">Haiku 4.5</text>
+<text x="215.3" y="299.0" text-anchor="end" font-size="11" fill="#52514e">KG named</text>
+<text x="982.0" y="299.0" text-anchor="end" font-size="11" fill="#52514e" font-family="ui-monospace, Menlo, monospace">≥541</text>
+<rect class="cell" x="232.3" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · biobricks-aopwiki_cross · 11 queries</title></rect>
+<rect class="cell" x="249.7" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG named · biobricks-aopwiki_cross · 8 queries</title></rect>
+<rect class="cell" x="267.0" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · biobricks-aopwiki_cross · 13 queries</title></rect>
+<rect class="cell" x="291.4" y="288.2" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named · biomarkerkg_cross · 22 queries</title></rect>
+<rect class="cell" x="308.8" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · biomarkerkg_cross · 18 queries</title></rect>
+<rect class="cell" x="326.1" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · biomarkerkg_cross · 15 queries</title></rect>
+<rect class="cell" x="350.5" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · digcfdekg_cross · 13 queries</title></rect>
+<rect class="cell" x="367.9" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · digcfdekg_cross · 16 queries</title></rect>
+<rect class="cell" x="385.2" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · digcfdekg_cross · 18 queries</title></rect>
+<rect class="cell" x="409.6" y="288.2" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named · gene-expression-atlas-okn_cross · 34 queries</title></rect>
+<rect class="cell" x="427.0" y="288.2" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named · gene-expression-atlas-okn_cross · 31 queries</title></rect>
+<rect class="cell" x="444.3" y="288.2" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named · gene-expression-atlas-okn_cross · 20 queries</title></rect>
+<rect class="cell" x="468.7" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · ncipidkg_cross · 18 queries</title></rect>
+<rect class="cell" x="486.1" y="288.2" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named · ncipidkg_cross · 30 queries</title></rect>
+<rect class="cell" x="503.4" y="288.2" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named · ncipidkg_cross · 24 queries</title></rect>
+<rect class="cell" x="527.8" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG named · nde_cross · 7 queries</title></rect>
+<rect class="cell" x="545.2" y="288.2" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named · nde_cross · 23 queries</title></rect>
+<rect class="cell" x="562.5" y="288.2" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Haiku 4.5 · KG named · nde_cross · 6 queries</title></rect>
+<rect class="cell" x="586.9" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG named · oard-kg_cross · 7 queries</title></rect>
+<rect class="cell" x="604.3" y="288.2" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Haiku 4.5 · KG named · oard-kg_cross · 6 queries</title></rect>
+<rect class="cell" x="621.6" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named · oard-kg_cross · 8 queries</title></rect>
+<rect class="cell" x="646.0" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named · pankgraph_cross · 11 queries</title></rect>
+<rect class="cell" x="663.4" y="288.2" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named · pankgraph_cross · 26 queries</title></rect>
+<rect class="cell" x="680.7" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named · pankgraph_cross · 7 queries</title></rect>
+<rect class="cell" x="705.1" y="288.2" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named · prokn_cross · 22 queries</title></rect>
+<rect class="cell" x="722.5" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · prokn_cross · 17 queries</title></rect>
+<rect class="cell" x="739.8" y="288.2" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named · prokn_cross · 24 queries</title></rect>
+<rect class="cell" x="764.2" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named · rdkg_cross · 10 queries</title></rect>
+<rect class="cell" x="781.6" y="288.2" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named · rdkg_cross · 13 queries</title></rect>
+<rect class="cell" x="798.9" y="288.2" width="14.4" height="14.4" rx="2" fill="#fadbd9" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named · rdkg_cross · 19 queries</title></rect>
+<rect class="cell" x="823.3" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG named · spoke-genelab_cross · 8 queries</title></rect>
+<rect class="cell" x="840.7" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG named · spoke-genelab_cross · 10 queries</title></rect>
+<rect class="cell" x="858.0" y="288.2" width="14.4" height="14.4" rx="2" fill="#3987e5"><title>Haiku 4.5 · KG named · spoke-genelab_cross · 3 queries</title></rect>
+<rect class="cell" x="882.4" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG named · spoke-okn_cross · 10 queries</title></rect>
+<rect class="cell" x="899.8" y="288.2" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG named · spoke-okn_cross · 9 queries</title></rect>
+<rect class="cell" x="917.1" y="288.2" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Haiku 4.5 · KG named · spoke-okn_cross · 4 queries</title></rect>
+<text x="215.3" y="320.3" text-anchor="end" font-size="11" fill="#52514e">KG not named</text>
+<text x="982.0" y="320.3" text-anchor="end" font-size="11" fill="#52514e" font-family="ui-monospace, Menlo, monospace">576</text>
+<rect class="cell" x="232.3" y="309.6" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG not named · biobricks-aopwiki_cross · 19 queries</title></rect>
+<rect class="cell" x="249.7" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · biobricks-aopwiki_cross · 11 queries</title></rect>
+<rect class="cell" x="267.0" y="309.6" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG not named · biobricks-aopwiki_cross · 10 queries</title></rect>
+<rect class="cell" x="291.4" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · biomarkerkg_cross · 15 queries</title></rect>
+<rect class="cell" x="308.8" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · biomarkerkg_cross · 16 queries</title></rect>
+<rect class="cell" x="326.1" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · biomarkerkg_cross · 18 queries</title></rect>
+<rect class="cell" x="350.5" y="309.6" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG not named · digcfdekg_cross · 24 queries</title></rect>
+<rect class="cell" x="367.9" y="309.6" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG not named · digcfdekg_cross · 7 queries</title></rect>
+<rect class="cell" x="385.2" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · digcfdekg_cross · 12 queries</title></rect>
+<rect class="cell" x="409.6" y="309.6" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG not named · gene-expression-atlas-okn_cross · 42 queries</title></rect>
+<rect class="cell" x="427.0" y="309.6" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG not named · gene-expression-atlas-okn_cross · 34 queries</title></rect>
+<rect class="cell" x="444.3" y="309.6" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG not named · gene-expression-atlas-okn_cross · 24 queries</title></rect>
+<rect class="cell" x="468.7" y="309.6" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG not named · ncipidkg_cross · 20 queries</title></rect>
+<rect class="cell" x="486.1" y="309.6" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG not named · ncipidkg_cross · 9 queries</title></rect>
+<rect class="cell" x="503.4" y="309.6" width="14.4" height="14.4" rx="2" fill="#3987e5"><title>Haiku 4.5 · KG not named · ncipidkg_cross · 3 queries</title></rect>
+<rect class="cell" x="527.8" y="309.6" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Haiku 4.5 · KG not named · nde_cross · 6 queries</title></rect>
+<rect class="cell" x="545.2" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · nde_cross · 14 queries</title></rect>
+<rect class="cell" x="562.5" y="309.6" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Haiku 4.5 · KG not named · nde_cross · 6 queries</title></rect>
+<rect class="cell" x="586.9" y="309.6" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG not named · oard-kg_cross · 21 queries</title></rect>
+<rect class="cell" x="604.3" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · oard-kg_cross · 15 queries</title></rect>
+<rect class="cell" x="621.6" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · oard-kg_cross · 15 queries</title></rect>
+<rect class="cell" x="646.0" y="309.6" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG not named · pankgraph_cross · 27 queries</title></rect>
+<rect class="cell" x="663.4" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · pankgraph_cross · 16 queries</title></rect>
+<rect class="cell" x="680.7" y="309.6" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG not named · pankgraph_cross · 9 queries</title></rect>
+<rect class="cell" x="705.1" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · prokn_cross · 14 queries</title></rect>
+<rect class="cell" x="722.5" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · prokn_cross · 15 queries</title></rect>
+<rect class="cell" x="739.8" y="309.6" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG not named · prokn_cross · 26 queries</title></rect>
+<rect class="cell" x="764.2" y="309.6" width="14.4" height="14.4" rx="2" fill="#3987e5"><title>Haiku 4.5 · KG not named · rdkg_cross · 3 queries</title></rect>
+<rect class="cell" x="781.6" y="309.6" width="14.4" height="14.4" rx="2" fill="#256abf"><title>Haiku 4.5 · KG not named · rdkg_cross · 2 queries</title></rect>
+<rect class="cell" x="798.9" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · rdkg_cross · 14 queries</title></rect>
+<rect class="cell" x="823.3" y="309.6" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG not named · spoke-genelab_cross · 9 queries</title></rect>
+<rect class="cell" x="840.7" y="309.6" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG not named · spoke-genelab_cross · 10 queries</title></rect>
+<rect class="cell" x="858.0" y="309.6" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Haiku 4.5 · KG not named · spoke-genelab_cross · 5 queries</title></rect>
+<rect class="cell" x="882.4" y="309.6" width="14.4" height="14.4" rx="2" fill="#e87a76"><title>Haiku 4.5 · KG not named · spoke-okn_cross · 62 queries</title></rect>
+<rect class="cell" x="899.8" y="309.6" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG not named · spoke-okn_cross · 13 queries</title></rect>
+<rect class="cell" x="917.1" y="309.6" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG not named · spoke-okn_cross · 10 queries</title></rect>
+<text x="215.3" y="341.7" text-anchor="end" font-size="11" fill="#52514e">KG named, −6 tools</text>
+<text x="982.0" y="341.7" text-anchor="end" font-size="11" fill="#52514e" font-family="ui-monospace, Menlo, monospace">≥940</text>
+<rect class="cell" x="232.3" y="330.9" width="14.4" height="14.4" rx="2" fill="#cde2fb"><title>Haiku 4.5 · KG named, −6 tools · biobricks-aopwiki_cross · 8 queries</title></rect>
+<rect class="cell" x="249.7" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · biobricks-aopwiki_cross · 29 queries</title></rect>
+<rect class="cell" x="267.0" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · biobricks-aopwiki_cross · 25 queries</title></rect>
+<rect class="cell" x="291.4" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · biomarkerkg_cross · 41 queries</title></rect>
+<rect class="cell" x="308.8" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · biomarkerkg_cross · 50 queries</title></rect>
+<rect class="cell" x="326.1" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · biomarkerkg_cross · 31 queries</title></rect>
+<rect class="cell" x="350.5" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · digcfdekg_cross · 29 queries</title></rect>
+<rect class="cell" x="367.9" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · digcfdekg_cross · 25 queries</title></rect>
+<rect class="cell" x="385.2" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · digcfdekg_cross · 19 queries</title></rect>
+<rect class="cell" x="409.6" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · gene-expression-atlas-okn_cross · 39 queries</title></rect>
+<rect class="cell" x="427.0" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · gene-expression-atlas-okn_cross · 37 queries</title></rect>
+<rect class="cell" x="444.3" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · gene-expression-atlas-okn_cross · 52 queries</title></rect>
+<rect class="cell" x="468.7" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · ncipidkg_cross · 36 queries</title></rect>
+<rect class="cell" x="486.1" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · ncipidkg_cross · 48 queries</title></rect>
+<rect class="cell" x="503.4" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · ncipidkg_cross · 33 queries</title></rect>
+<rect class="cell" x="527.8" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · nde_cross · 27 queries</title></rect>
+<rect class="cell" x="545.2" y="330.9" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named, −6 tools · nde_cross · 16 queries</title></rect>
+<rect class="cell" x="562.5" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · nde_cross · 21 queries</title></rect>
+<rect class="cell" x="586.9" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · oard-kg_cross · 32 queries</title></rect>
+<rect class="cell" x="604.3" y="330.9" width="14.4" height="14.4" rx="2" fill="#86b6ef" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named, −6 tools · oard-kg_cross · 4 queries</title></rect>
+<rect class="cell" x="621.6" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named, −6 tools · oard-kg_cross · 22 queries</title></rect>
+<rect class="cell" x="646.0" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named, −6 tools · pankgraph_cross · 34 queries</title></rect>
+<rect class="cell" x="663.4" y="330.9" width="14.4" height="14.4" rx="2" fill="#86b6ef" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named, −6 tools · pankgraph_cross · 4 queries</title></rect>
+<rect class="cell" x="680.7" y="330.9" width="14.4" height="14.4" rx="2" fill="#86b6ef" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named, −6 tools · pankgraph_cross · 4 queries</title></rect>
+<rect class="cell" x="705.1" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · prokn_cross · 21 queries</title></rect>
+<rect class="cell" x="722.5" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · prokn_cross · 38 queries</title></rect>
+<rect class="cell" x="739.8" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · prokn_cross · 27 queries</title></rect>
+<rect class="cell" x="764.2" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named, −6 tools · rdkg_cross · 25 queries</title></rect>
+<rect class="cell" x="781.6" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · rdkg_cross · 24 queries</title></rect>
+<rect class="cell" x="798.9" y="330.9" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named, −6 tools · rdkg_cross · 16 queries</title></rect>
+<rect class="cell" x="823.3" y="330.9" width="14.4" height="14.4" rx="2" fill="#f0efec"><title>Haiku 4.5 · KG named, −6 tools · spoke-genelab_cross · 16 queries</title></rect>
+<rect class="cell" x="840.7" y="330.9" width="14.4" height="14.4" rx="2" fill="#cde2fb" stroke="#0b0b0b" stroke-width="1.6"><title>Haiku 4.5 · KG named, −6 tools · spoke-genelab_cross · 9 queries</title></rect>
+<rect class="cell" x="858.0" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · spoke-genelab_cross · 27 queries</title></rect>
+<rect class="cell" x="882.4" y="330.9" width="14.4" height="14.4" rx="2" fill="#86b6ef"><title>Haiku 4.5 · KG named, −6 tools · spoke-okn_cross · 6 queries</title></rect>
+<rect class="cell" x="899.8" y="330.9" width="14.4" height="14.4" rx="2" fill="#f2a9a6"><title>Haiku 4.5 · KG named, −6 tools · spoke-okn_cross · 41 queries</title></rect>
+<rect class="cell" x="917.1" y="330.9" width="14.4" height="14.4" rx="2" fill="#fadbd9"><title>Haiku 4.5 · KG named, −6 tools · spoke-okn_cross · 24 queries</title></rect>
+<text x="256.9" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 256.9 364.3)">biobricks-aopwiki</text>
+<text x="316.0" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 316.0 364.3)">biomarkerkg</text>
+<text x="375.1" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 375.1 364.3)">digcfdekg</text>
+<text x="434.1" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 434.1 364.3)">gene-expression-atlas-okn</text>
+<text x="493.2" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 493.2 364.3)">ncipidkg</text>
+<text x="552.4" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 552.4 364.3)">nde</text>
+<text x="611.5" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 611.5 364.3)">oard-kg</text>
+<text x="670.5" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 670.5 364.3)">pankgraph</text>
+<text x="729.7" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 729.7 364.3)">prokn</text>
+<text x="788.8" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 788.8 364.3)">rdkg</text>
+<text x="847.9" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 847.9 364.3)">spoke-genelab</text>
+<text x="907.0" y="364.3" text-anchor="end" font-size="10.5" fill="#898781" font-family="ui-monospace, Menlo, monospace" transform="rotate(-45 907.0 364.3)">spoke-okn</text>
+</svg>

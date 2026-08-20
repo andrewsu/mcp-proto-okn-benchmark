@@ -1,0 +1,16 @@
+# mcp-proto-okn from a local checkout, over stdio.
+#
+# Use the *unified* server: the per-KG `mcp-proto-okn` entry point requires one
+# process per graph (`--endpoint` is mandatory), which is not comparable with
+# mcp-okn's single process. The unified server exposes 13 tools over all graphs.
+name = "mcp-proto-okn"
+
+[upstream]
+transport = "stdio"
+command = "uv"
+args = [
+    "run",
+    "--directory",
+    "~/GitRepositories/mcp-proto-okn",
+    "mcp-proto-okn-unified",
+]

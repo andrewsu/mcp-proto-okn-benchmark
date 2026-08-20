@@ -1,0 +1,11 @@
+{
+  "id": "spoke-genelab_cross",
+  "wall_s": 239.08,
+  "exit_code": 1,
+  "error": "claude exited 1: ",
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "API Error: Server error mid-response. The response above may be incomplete.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

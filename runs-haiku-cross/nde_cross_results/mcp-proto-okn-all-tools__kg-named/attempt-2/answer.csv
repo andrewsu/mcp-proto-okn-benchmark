@@ -1,0 +1,67 @@
+disease_name,disease_IRI,dataset_count,compound_count
+breast cancer,http://purl.obolibrary.org/obo/DOID_1612,79,8
+breast carcinoma,http://purl.obolibrary.org/obo/DOID_3459,138,8
+colorectal cancer,http://purl.obolibrary.org/obo/DOID_9256,2010,7
+colorectal carcinoma,http://purl.obolibrary.org/obo/DOID_0080199,2010,7
+pancreatic cancer,http://purl.obolibrary.org/obo/DOID_1793,859,6
+coronary artery disease,http://purl.obolibrary.org/obo/DOID_3393,382,5
+chronic obstructive pulmonary disease,http://purl.obolibrary.org/obo/DOID_3083,738,5
+rheumatoid arthritis,http://purl.obolibrary.org/obo/DOID_7148,2006,4
+bipolar disorder,http://purl.obolibrary.org/obo/DOID_3312,152,4
+multiple myeloma,http://purl.obolibrary.org/obo/DOID_9538,1115,4
+hypertension,http://purl.obolibrary.org/obo/DOID_10763,41,4
+acne,http://purl.obolibrary.org/obo/DOID_6543,48,4
+prostate cancer,http://purl.obolibrary.org/obo/DOID_10283,2974,4
+asthma,http://purl.obolibrary.org/obo/DOID_2841,1043,3
+colon cancer,http://purl.obolibrary.org/obo/DOID_219,1,3
+colon adenocarcinoma,http://purl.obolibrary.org/obo/DOID_234,1,3
+colonic benign neoplasm,http://purl.obolibrary.org/obo/DOID_235,0,3
+multiple sclerosis,http://purl.obolibrary.org/obo/DOID_2377,797,3
+reticulosarcoma,http://purl.obolibrary.org/obo/DOID_8538,0,3
+Parkinson's disease,http://purl.obolibrary.org/obo/DOID_14330,678,3
+obesity,http://purl.obolibrary.org/obo/DOID_9970,735,3
+non-Hodgkin lymphoma,http://purl.obolibrary.org/obo/DOID_0060060,145,3
+liver cancer,http://purl.obolibrary.org/obo/DOID_3571,5,2
+chronic kidney disease,http://purl.obolibrary.org/obo/DOID_784,99,2
+skin benign neoplasm,http://purl.obolibrary.org/obo/DOID_3165,92,2
+skin cancer,http://purl.obolibrary.org/obo/DOID_4159,129,2
+cervical cancer,http://purl.obolibrary.org/obo/DOID_4362,189,2
+esophageal cancer,http://purl.obolibrary.org/obo/DOID_5041,86,2
+scabies,http://purl.obolibrary.org/obo/DOID_8295,5,2
+gastroesophageal reflux disease,http://purl.obolibrary.org/obo/DOID_8534,61,2
+human immunodeficiency virus infectious disease,http://purl.obolibrary.org/obo/DOID_526,720,2
+schizophrenia,http://purl.obolibrary.org/obo/DOID_5419,544,2
+ovarian cancer,http://purl.obolibrary.org/obo/DOID_2394,1870,2
+rectum cancer,http://purl.obolibrary.org/obo/DOID_1993,61,2
+thyroid cancer,http://purl.obolibrary.org/obo/DOID_1781,152,2
+psoriasis,http://purl.obolibrary.org/obo/DOID_8893,438,2
+alcohol use disorder,http://purl.obolibrary.org/obo/DOID_1574,13,2
+brain cancer,http://purl.obolibrary.org/obo/DOID_1319,857,2
+seborrheic dermatitis,http://purl.obolibrary.org/obo/DOID_8741,5,2
+leukemia,http://purl.obolibrary.org/obo/DOID_1240,3954,2
+diabetes mellitus,http://purl.obolibrary.org/obo/DOID_9351,2487,2
+urinary bladder cancer,http://purl.obolibrary.org/obo/DOID_11054,1,2
+Alzheimer's disease,http://purl.obolibrary.org/obo/DOID_10652,2288,2
+stomach cancer,http://purl.obolibrary.org/obo/DOID_10534,64,2
+glioblastoma,http://purl.obolibrary.org/obo/DOID_3068,1671,1
+cocaine dependence,http://purl.obolibrary.org/obo/DOID_9975,11,1
+acute gonococcal endometritis,http://purl.obolibrary.org/obo/DOID_7527,0,1
+nasopharynx carcinoma,http://purl.obolibrary.org/obo/DOID_9261,119,1
+migraine,http://purl.obolibrary.org/obo/DOID_6364,95,1
+pancreatic cancer,http://purl.obolibrary.org/obo/DOID_1793,90,1
+pancreatitis,http://purl.obolibrary.org/obo/DOID_4989,975,1
+biliary tract cancer,http://purl.obolibrary.org/obo/DOID_4607,13,1
+ascariasis,http://purl.obolibrary.org/obo/DOID_456,0,1
+uterine cancer,http://purl.obolibrary.org/obo/DOID_363,5,1
+giant cell glioblastoma,http://purl.obolibrary.org/obo/DOID_3074,0,1
+inflammatory bowel disease,http://purl.obolibrary.org/obo/DOID_0050589,574,1
+kidney cancer,http://purl.obolibrary.org/obo/DOID_263,247,1
+larynx cancer,http://purl.obolibrary.org/obo/DOID_2596,10,1
+squamous cell carcinoma,http://purl.obolibrary.org/obo/DOID_1749,1482,1
+glaucoma,http://purl.obolibrary.org/obo/DOID_1686,134,1
+conduct disorder,http://purl.obolibrary.org/obo/DOID_12995,2,1
+polycystic ovary syndrome,http://purl.obolibrary.org/obo/DOID_11612,110,1
+trachoma,http://purl.obolibrary.org/obo/DOID_11265,29,1
+thalassemia,http://purl.obolibrary.org/obo/DOID_10241,62,1
+peripheral artery disease,http://purl.obolibrary.org/obo/DOID_0050830,23,1
+epilepsy,http://purl.obolibrary.org/obo/DOID_1826,416,2

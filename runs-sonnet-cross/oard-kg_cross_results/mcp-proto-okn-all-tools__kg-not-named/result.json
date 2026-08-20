@@ -1,0 +1,291 @@
+{
+  "id": "oard-kg_cross",
+  "tier": "cross",
+  "tags": [
+    "oard-kg",
+    "biomarkerkg"
+  ],
+  "skipped": false,
+  "error": "agent timed out after 900.0s",
+  "diagnosis": null,
+  "runs": 3,
+  "attempted": 3,
+  "blocked": 0,
+  "blocked_reason": null,
+  "exact_count": 1,
+  "exact_rate": 0.3333,
+  "flaky": true,
+  "f1": 0.3333,
+  "ordered_exact": false,
+  "mean_queries": 5.7,
+  "mean_tool_calls": {
+    "get_join_strategy": 0.7,
+    "get_schema": 3.0,
+    "list_graphs": 5.3,
+    "query": 5.7,
+    "route_query": 1.7,
+    "submit_csv": 0.3
+  },
+  "comparison": null,
+  "metrics": {
+    "tools_used": [
+      "get_join_strategy",
+      "get_schema",
+      "list_graphs",
+      "query",
+      "route_query"
+    ],
+    "tool_calls": {
+      "route_query": 2,
+      "list_graphs": 6,
+      "get_schema": 2,
+      "get_join_strategy": 1,
+      "query": 3
+    },
+    "tool_sequence": [
+      "route_query",
+      "list_graphs",
+      "list_graphs",
+      "list_graphs",
+      "route_query",
+      "list_graphs",
+      "list_graphs",
+      "list_graphs",
+      "get_schema",
+      "get_schema",
+      "get_join_strategy",
+      "query",
+      "query",
+      "query"
+    ],
+    "total_calls": 14,
+    "queries_run": 3,
+    "queries_ok": 3,
+    "queries_errored": 0,
+    "queries_introspective": 0,
+    "withheld_attempts": {},
+    "leaks_blocked": {},
+    "server_time_s": 3.022,
+    "submitted": false,
+    "blocked": false,
+    "startup_error": null
+  },
+  "timing": {
+    "wall_s": 650.27,
+    "server_s": 3.88,
+    "agent_s": 646.39,
+    "reference_s": 4.62
+  },
+  "attempts": [
+    {
+      "index": 1,
+      "exact": false,
+      "ordered_exact": false,
+      "f1": 0.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": "agent timed out after 900.0s",
+      "diagnosis": null,
+      "comparison": null,
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "get_schema",
+          "list_graphs",
+          "query",
+          "route_query"
+        ],
+        "tool_calls": {
+          "route_query": 2,
+          "list_graphs": 6,
+          "get_schema": 2,
+          "get_join_strategy": 1,
+          "query": 3
+        },
+        "tool_sequence": [
+          "route_query",
+          "list_graphs",
+          "list_graphs",
+          "list_graphs",
+          "route_query",
+          "list_graphs",
+          "list_graphs",
+          "list_graphs",
+          "get_schema",
+          "get_schema",
+          "get_join_strategy",
+          "query",
+          "query",
+          "query"
+        ],
+        "total_calls": 14,
+        "queries_run": 3,
+        "queries_ok": 3,
+        "queries_errored": 0,
+        "queries_introspective": 0,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 3.022,
+        "submitted": false,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 900.04,
+        "server_s": 3.022,
+        "agent_s": 897.02
+      }
+    },
+    {
+      "index": 2,
+      "exact": true,
+      "ordered_exact": true,
+      "f1": 1.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": null,
+      "diagnosis": null,
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_schema",
+          "list_graphs",
+          "query",
+          "route_query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "get_schema": 4,
+          "list_graphs": 5,
+          "route_query": 2,
+          "query": 10,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "get_schema",
+          "list_graphs",
+          "route_query",
+          "list_graphs",
+          "list_graphs",
+          "route_query",
+          "get_schema",
+          "get_schema",
+          "list_graphs",
+          "list_graphs",
+          "get_schema",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 22,
+        "queries_run": 10,
+        "queries_ok": 10,
+        "queries_errored": 0,
+        "queries_introspective": 0,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 5.092,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 150.75,
+        "server_s": 5.092,
+        "agent_s": 145.66
+      }
+    },
+    {
+      "index": 3,
+      "exact": false,
+      "ordered_exact": false,
+      "f1": 0.0,
+      "blocked": false,
+      "blocked_reason": null,
+      "error": "agent timed out after 900.0s",
+      "diagnosis": null,
+      "comparison": null,
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "get_schema",
+          "list_graphs",
+          "query",
+          "route_query"
+        ],
+        "tool_calls": {
+          "route_query": 1,
+          "get_schema": 3,
+          "list_graphs": 5,
+          "get_join_strategy": 1,
+          "query": 4
+        },
+        "tool_sequence": [
+          "route_query",
+          "get_schema",
+          "list_graphs",
+          "list_graphs",
+          "list_graphs",
+          "list_graphs",
+          "list_graphs",
+          "get_schema",
+          "get_schema",
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query"
+        ],
+        "total_calls": 14,
+        "queries_run": 4,
+        "queries_ok": 4,
+        "queries_errored": 0,
+        "queries_introspective": 0,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 3.522,
+        "submitted": false,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 900.02,
+        "server_s": 3.522,
+        "agent_s": 896.5
+      }
+    }
+  ]
+}

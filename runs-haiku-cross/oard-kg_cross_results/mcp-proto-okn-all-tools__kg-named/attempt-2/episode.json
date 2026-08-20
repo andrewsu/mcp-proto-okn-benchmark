@@ -1,0 +1,11 @@
+{
+  "id": "oard-kg_cross",
+  "wall_s": 221.8,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've submitted the results. The table contains the 10 diseases with the most curated diagnostic biomarkers that also have EHR-derived phenotypic feature associations. \n\nThe results show:\n- **Acute myeloid leukemia** leads with 1,563 phenotypic features and 18 diagnostic biomarkers\n- **Prostate cancer** and **plasma cell myeloma** tie for the most diagnostic biomarkers (29 each)\n- **Neuroblastoma** has the third-highest phenotypic feature count (1,110) with 11 biomarkers\n\nAll diseases are from the MONDO ontology with full IRIs as requested.",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "nde_cross",
+  "wall_s": 76.06,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — 8 diseases matched by shared DOID IRI between nde `schema:healthCondition` datasets and spoke-okn `TREATS_CtD` compound edges.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

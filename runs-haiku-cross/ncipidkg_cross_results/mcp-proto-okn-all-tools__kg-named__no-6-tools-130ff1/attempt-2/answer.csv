@@ -1,0 +1,11 @@
+protein_symbol,protein_iri,variant_count
+TP53,http://purl.uniprot.org/uniprot/P04637,1363
+INSR,http://purl.uniprot.org/uniprot/P06213,82
+PIK3CA,http://purl.uniprot.org/uniprot/P42336,51
+IL2RG,http://purl.uniprot.org/uniprot/P31785,36
+TERT,http://purl.uniprot.org/uniprot/O14746,36
+CD40LG,http://purl.uniprot.org/uniprot/P29965,35
+MTOR,http://purl.uniprot.org/uniprot/P42345,31
+WAS,http://purl.uniprot.org/uniprot/P42768,31
+INS,http://purl.uniprot.org/uniprot/P01308,27
+ATR,http://purl.uniprot.org/uniprot/Q13535,21

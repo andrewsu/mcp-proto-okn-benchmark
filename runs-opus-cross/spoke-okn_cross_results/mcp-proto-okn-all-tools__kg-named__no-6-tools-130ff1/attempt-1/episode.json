@@ -1,0 +1,11 @@
+{
+  "id": "spoke-okn_cross",
+  "wall_s": 383.17,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The 10 highest-weighted gene-to-trait associations (digcfdekg, PIGEAN combined scores) among the 607 genes linked to cardiomyopathy (DOID_0050700) in spoke-okn.",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

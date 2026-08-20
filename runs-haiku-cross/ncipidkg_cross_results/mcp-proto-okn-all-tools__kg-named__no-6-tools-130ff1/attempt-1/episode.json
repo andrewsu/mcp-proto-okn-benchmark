@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 379.76,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've submitted the results showing the top 10 proteins involved in curated protein-to-protein signaling relationships annotated with the biological process protein ubiquitination, ranked by their number of distinct annotated natural sequence variants. The results are ordered by descending variant count, then alphabetically by protein symbol, then by protein IRI.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

@@ -1,0 +1,10 @@
+question,tier,condition,server,tools,kg_hint,attempt,attempts_total,blocked,exact,ordered,f1,queries,tools_called,wall_s,server_s,notes
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,1,3,false,false,false,0.9,11,queryx11 get_schemax2 submit_csvx1,137.17,40.719,"0/3 columns align; no counterpart for symbol, gene, assayCount; rows still differ on the remaining 0"
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,2,3,false,true,true,1.0,8,queryx8 get_schemax2 submit_csvx1,751.52,648.076,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,3,3,false,true,true,1.0,13,queryx13 get_schemax2 submit_csvx1,104.58,24.44,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,1,3,false,true,true,1.0,19,queryx19 list_graphsx2 get_schemax2 submit_csvx1,159.02,46.024,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,2,3,false,true,true,1.0,11,queryx11 get_schemax3 list_graphsx1 route_queryx1 submit_csvx1,565.31,468.933,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,3,3,false,false,false,0.9,10,queryx10 get_schemax3 list_graphsx1 route_queryx1 submit_csvx1,95.76,7.094,"0/3 columns align; no counterpart for symbol, gene, assayCount; rows still differ on the remaining 0"
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,1,3,false,false,false,0.0,8,queryx8 submit_csvx1,584.32,19.238,"0/3 columns align; no counterpart for symbol, gene, assayCount; rows still differ on the remaining 0"
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,2,3,false,true,true,1.0,29,queryx29 submit_csvx1,345.97,182.002,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,3,3,false,false,false,0.0,25,queryx25 get_join_strategyx1 submit_csvx1,316.77,172.442,2/3 columns align; no counterpart for gene; rows match on the remaining 2

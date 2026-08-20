@@ -1,0 +1,10 @@
+question,tier,condition,server,tools,kg_hint,attempt,attempts_total,blocked,exact,ordered,f1,queries,tools_called,wall_s,server_s,notes
+prokn_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,1,3,false,false,false,0.0,34,queryx34 get_schemax3 get_descriptionx2 get_join_strategyx1 submit_csvx1,446.2,252.313,3/4 columns align; no counterpart for chemicalName; rows match on the remaining 3
+prokn_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,2,3,false,true,true,1.0,10,queryx10 get_schemax2 get_join_strategyx1 submit_csvx1,121.33,6.64,
+prokn_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,3,3,false,true,true,1.0,16,queryx16 get_schemax2 get_join_strategyx1 get_descriptionx1 submit_csvx1,219.66,31.371,
+prokn_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,1,3,false,true,true,1.0,64,queryx64 list_graphsx12 get_schemax7 get_join_strategyx6 get_descriptionx2 get_query_templatex2 route_queryx1 submit_csvx1,665.34,183.426,
+prokn_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,2,3,false,false,false,0.0,79,queryx79 get_descriptionx28 get_join_strategyx9 list_graphsx5 get_schemax5 route_queryx1,900.04,352.8,agent timed out after 900.0s
+prokn_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,3,3,false,false,false,0.0,47,queryx47 list_graphsx19 get_schemax4 get_join_strategyx3 get_descriptionx3 route_queryx1 lookup_urix1,900.04,498.303,agent timed out after 900.0s
+prokn_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,1,3,false,true,true,1.0,44,queryx44 get_join_strategyx30 lookup_urix2 submit_csvx1,898.02,545.02,
+prokn_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,2,3,false,true,true,1.0,24,queryx24 get_join_strategyx1 submit_csvx1,214.46,73.535,
+prokn_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,3,3,false,true,true,1.0,43,queryx43 get_join_strategyx1 submit_csvx1,661.37,372.9,

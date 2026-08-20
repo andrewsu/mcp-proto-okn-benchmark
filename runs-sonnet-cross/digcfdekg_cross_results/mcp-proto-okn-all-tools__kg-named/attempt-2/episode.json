@@ -1,0 +1,11 @@
+{
+  "id": "digcfdekg_cross",
+  "wall_s": 93.58,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the top 10 genes (by descending weighted gene-to-trait association for retinitis pigmentosa in digcfdekg) that also have at least one disease entry linked in rdkg, including gene symbol, full gene IRI, weight, and distinct disease count.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

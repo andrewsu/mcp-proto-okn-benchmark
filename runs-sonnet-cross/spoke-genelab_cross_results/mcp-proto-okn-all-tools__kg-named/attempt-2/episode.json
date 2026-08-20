@@ -1,0 +1,11 @@
+{
+  "id": "spoke-genelab_cross",
+  "wall_s": 192.0,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the 10 anatomical structures shared between the spoke-genelab (spaceflight repository) and gene-expression-atlas-okn (separate collection) that appear in the most distinct assays in the gene-expression-atlas-okn, ordered by descending gene-expression-atlas assay count and then by structure IRI.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

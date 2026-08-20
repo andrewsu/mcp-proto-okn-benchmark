@@ -1,0 +1,11 @@
+Disease_Name,Disease_IRI,Biomarker_Count,Phenotypic_Feature_Count
+Epilepsy,http://purl.obolibrary.org/obo/MONDO_0002125,328,2714
+Cystic Fibrosis,http://purl.obolibrary.org/obo/MONDO_0009061,337,575
+Lymphoma Non-Hodgkin,http://purl.obolibrary.org/obo/MONDO_0018908,184,2670
+Amyotrophic Lateral Sclerosis,http://purl.obolibrary.org/obo/MONDO_0004976,248,2850
+Vasculitis,http://purl.obolibrary.org/obo/MONDO_0018882,167,1721
+Encephalitis,http://purl.obolibrary.org/obo/MONDO_0019956,100,1757
+Sjogren Syndrome,http://purl.obolibrary.org/obo/MONDO_0010030,145,858
+Dilated Cardiomyopathy,http://purl.obolibrary.org/obo/MONDO_0005021,126,1326
+Hypertrophic Cardiomyopathy,http://purl.obolibrary.org/obo/MONDO_0005045,159,1022
+Myasthenia Gravis,http://purl.obolibrary.org/obo/MONDO_0009688,135,297

@@ -1,0 +1,11 @@
+{
+  "id": "biomarkerkg_cross",
+  "wall_s": 158.75,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the top 10 proteins that are both recorded as clinical diagnostic biomarkers and targets of key events in adverse outcome pathways, ranked by distinct AOP count:\n\n| gene_symbol | protein_accession | pathway_count |\n|---|---|---|\n| IL6 | P05231 | 56 |\n| TP53 | P04637 | 52 |\n| BCL2 | P10415 | 51 |\n| CXCL8 | P10145 | 31 |\n| MMP9 | P14780 | 8 |\n| NEFL | P07196 | 8 |\n| RELA | Q04206 | 8 |\n| IL1B | P01584 | 7 |\n| HP | P00738 | 6 |\n| SLPI | P03973 | 6 |",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

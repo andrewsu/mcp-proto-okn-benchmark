@@ -1,0 +1,11 @@
+disease_name,disease_iri,biomarker_count,phenotypic_feature_count
+von Hippel-Lindau disease,http://purl.obolibrary.org/obo/MONDO_0008667,288,44
+rhizomelic chondrodysplasia punctata,http://purl.obolibrary.org/obo/MONDO_0015776,33,1
+prostate cancer,http://purl.obolibrary.org/obo/MONDO_0008315,29,1218
+plasma cell myeloma,http://purl.obolibrary.org/obo/MONDO_0009693,29,853
+chronic primary adrenal insufficiency,http://purl.obolibrary.org/obo/MONDO_0015129,27,1
+porphyria cutanea tarda,http://purl.obolibrary.org/obo/MONDO_0015104,21,6
+congenital adrenal hyperplasia,http://purl.obolibrary.org/obo/MONDO_0018479,19,142
+acute myeloid leukemia,http://purl.obolibrary.org/obo/MONDO_0018874,18,1486
+dermatitis herpetiformis,http://purl.obolibrary.org/obo/MONDO_0015614,14,464
+maple syrup urine disease,http://purl.obolibrary.org/obo/MONDO_0009563,13,40

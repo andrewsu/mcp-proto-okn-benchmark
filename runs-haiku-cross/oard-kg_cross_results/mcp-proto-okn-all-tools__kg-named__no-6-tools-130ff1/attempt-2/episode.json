@@ -1,0 +1,11 @@
+{
+  "id": "oard-kg_cross",
+  "wall_s": 900.07,
+  "exit_code": -1,
+  "error": "agent timed out after 900.0s",
+  "model_resolved": null,
+  "result_text": "",
+  "timed_out": true,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

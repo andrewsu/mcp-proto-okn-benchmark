@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 429.87,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The result joins spoke-okn's compound–location detection edges (compounds keyed by PubChem InChIKey IRIs) with prokn's curated ChEMBL compound catalogue (matched on InChIKey, molecular weight from ChEMBL).",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

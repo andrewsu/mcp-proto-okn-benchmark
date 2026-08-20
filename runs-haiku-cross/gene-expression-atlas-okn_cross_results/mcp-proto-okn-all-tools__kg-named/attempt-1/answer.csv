@@ -1,0 +1,11 @@
+gene_symbol,gene_iri_from_atlas,log2_fold_change,adjusted_p_value,beta_cell_t1d_regulation
+JADE1,http://identifiers.org/ensembl/ENSG00000077684,3.4,3.31651e-57,Upregulated in T1D
+ZNF608,http://identifiers.org/ensembl/ENSG00000168916,3.4,8.22151e-65,Upregulated in T1D
+HIVEP1,http://identifiers.org/ensembl/ENSG00000095951,3.3,5.98667e-32,Upregulated in T1D
+PNN,http://identifiers.org/ensembl/ENSG00000100941,3.3,7.64673e-24,Upregulated in T1D
+RNF6,http://identifiers.org/ensembl/ENSG00000127870,3.3,5.42567e-27,Upregulated in T1D
+CTTNBP2NL,http://identifiers.org/ensembl/ENSG00000143079,3.2,1.89717e-40,Upregulated in T1D
+MAML2,http://identifiers.org/ensembl/ENSG00000184384,3.2,3.26593e-37,Upregulated in T1D
+ONECUT2,http://identifiers.org/ensembl/ENSG00000119547,3.1,7.83287e-30,Upregulated in T1D
+ZBTB34,http://identifiers.org/ensembl/ENSG00000177125,2.7,8.97765e-36,Upregulated in T1D
+SERTAD4,http://identifiers.org/ensembl/ENSG00000082497,2.7,2.8056e-37,Upregulated in T1D

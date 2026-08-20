@@ -1,0 +1,11 @@
+{
+  "id": "pankgraph_cross",
+  "wall_s": 71.06,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted: the top 10 GCK-annotated biological processes (PanKgraph functional annotations for ENSG00000106633), each with the count of distinct UniProt proteins recorded in ProKN as involved in that process.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

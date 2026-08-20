@@ -1,0 +1,11 @@
+gene_symbol,protein_accession,pathway_count
+TNF,http://purl.uniprot.org/uniprot/TNFA_HUMAN,56
+IL6,http://purl.uniprot.org/uniprot/IL6_HUMAN,52
+TP53,http://purl.uniprot.org/uniprot/P53_HUMAN,45
+ALB,http://purl.uniprot.org/uniprot/ALBU_HUMAN,36
+VEGFA,http://purl.uniprot.org/uniprot/VEGFA_HUMAN,34
+TPO,http://purl.uniprot.org/uniprot/PERT_HUMAN,33
+IL4,http://purl.uniprot.org/uniprot/IL4_HUMAN,32
+AGT,http://purl.uniprot.org/uniprot/ANGT_HUMAN,28
+TG,http://purl.uniprot.org/uniprot/THYG_HUMAN,23
+IL2,http://purl.uniprot.org/uniprot/IL2_HUMAN,21

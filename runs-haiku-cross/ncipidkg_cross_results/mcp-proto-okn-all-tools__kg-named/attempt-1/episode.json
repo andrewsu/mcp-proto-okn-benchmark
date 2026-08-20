@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 313.74,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've identified and returned the 10 proteins that:\n\n1. **Participate in curated protein-to-protein ubiquitination signaling relationships** (from ncipidkg, filtered to GO:0016567 - protein ubiquitination)\n2. **Carry the most distinct annotated natural sequence variants** (from prokn)\n\nThe results are ordered by descending variant count, with ties broken alphabetically by protein symbol, then by protein IRI.\n\n**Key findings:**\n- **TP53** (P53) dominates with 1,363 distinct natural variants\n- **INSR** follows distantly with 82 variants  \n- Three proteins tie at 31 variants (MTOR, PCARE, WASP), ordered alphabetically\n- All 10 proteins appear in both the ubiquitination signaling network and the sequence variant databases",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

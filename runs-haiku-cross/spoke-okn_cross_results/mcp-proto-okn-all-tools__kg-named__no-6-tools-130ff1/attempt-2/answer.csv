@@ -1,0 +1,11 @@
+Gene Symbol,Gene IRI,Trait Name,Trait IRI,Weight
+DMD,http://www.ncbi.nlm.nih.gov/gene/1756,Genetic neuromuscular disease,http://www.orpha.net/ORDO/Orphanet_183497,13.8
+DES,http://www.ncbi.nlm.nih.gov/gene/1674,Genetic neuromuscular disease,http://www.orpha.net/ORDO/Orphanet_183497,13.7
+DES,http://www.ncbi.nlm.nih.gov/gene/1674,Neuromuscular disease,http://www.orpha.net/ORDO/Orphanet_68381,13.1
+DMD,http://www.ncbi.nlm.nih.gov/gene/1756,Neuromuscular disease,http://www.orpha.net/ORDO/Orphanet_68381,12.9
+DES,http://www.ncbi.nlm.nih.gov/gene/1674,Qualitative or quantitative protein defects in neuromuscular diseases,http://www.orpha.net/ORDO/Orphanet_207049,12.8
+DMD,http://www.ncbi.nlm.nih.gov/gene/1756,Qualitative or quantitative protein defects in neuromuscular diseases,http://www.orpha.net/ORDO/Orphanet_207049,12.7
+DES,http://www.ncbi.nlm.nih.gov/gene/1674,Genetic skeletal muscle disease,http://www.orpha.net/ORDO/Orphanet_206634,12.5
+NDUFS7,http://www.ncbi.nlm.nih.gov/gene/374291,Disorder of energy metabolism,http://www.orpha.net/ORDO/Orphanet_79200,12.5
+DES,http://www.ncbi.nlm.nih.gov/gene/1674,Skeletal muscle disease,http://www.orpha.net/ORDO/Orphanet_98472,12.4
+IFT172,http://www.ncbi.nlm.nih.gov/gene/26160,Renal ciliopathy,http://www.orpha.net/ORDO/Orphanet_156162,12.4

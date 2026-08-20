@@ -1,0 +1,11 @@
+gene_symbol,gene_iri,weight,disease_count
+IFT172,http://www.ncbi.nlm.nih.gov/gene/26160,9.16,1
+PRPF8,http://www.ncbi.nlm.nih.gov/gene/10594,9.14,1
+IFT140,http://www.ncbi.nlm.nih.gov/gene/9742,8.82,1
+ZNF408,http://www.ncbi.nlm.nih.gov/gene/79797,5.01,1
+GUCA1A,http://www.ncbi.nlm.nih.gov/gene/2978,4.48,1
+IFT80,http://www.ncbi.nlm.nih.gov/gene/57560,3.01,1
+GNAT2,http://www.ncbi.nlm.nih.gov/gene/2780,2.81,1
+DYNC2I2,http://www.ncbi.nlm.nih.gov/gene/89891,2.43,1
+CLN8,http://www.ncbi.nlm.nih.gov/gene/2055,2.39,1
+DYNC2I1,http://www.ncbi.nlm.nih.gov/gene/55112,2.39,1

@@ -1,0 +1,11 @@
+{
+  "id": "gene-expression-atlas-okn_cross",
+  "wall_s": 425.13,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've successfully identified and submitted the top 10 genes from the E-MTAB-5477 study that are also recorded as up- or down-regulated in type 1 diabetes in pancreatic beta cells (according to pankgraph).\n\nThe results include:\n- **Gene Symbol**: Official gene name\n- **Gene IRI**: Full NCBI gene URL identifiers\n- **Log2 Fold Change**: From the E-MTAB-5477 study (sorted descending)\n- **Adjusted P-Value**: From E-MTAB-5477 (all ≤ 0.05)\n- **T1D Beta Cell Direction**: Whether the gene is upregulated or downregulated in type 1 diabetes pancreatic beta cells (from pankgraph)\n\nThe genes are ranked by log2 fold change with ties broken alphabetically by gene symbol, as requested.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "pankgraph_cross",
+  "wall_s": 155.27,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've queried the biohealth knowledge graph and identified the top 10 biological processes that GCK (glucokinase) is functionally annotated with, along with the count of distinct proteins each separate source records as involved in those same processes. The results are sorted by descending protein count and formatted as requested in CSV format with complete IRIs.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

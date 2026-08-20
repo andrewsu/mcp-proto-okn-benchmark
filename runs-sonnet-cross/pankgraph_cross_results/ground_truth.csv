@@ -1,0 +1,11 @@
+processName,process,proteinCount
+carbohydrate metabolic process,http://purl.obolibrary.org/obo/GO_0005975,173
+glucose homeostasis,http://purl.obolibrary.org/obo/GO_0042593,92
+cellular response to insulin stimulus,http://purl.obolibrary.org/obo/GO_0032869,86
+response to glucose,http://purl.obolibrary.org/obo/GO_0009749,46
+positive regulation of insulin secretion,http://purl.obolibrary.org/obo/GO_0032024,45
+glucose metabolic process,http://purl.obolibrary.org/obo/GO_0006006,44
+regulation of insulin secretion,http://purl.obolibrary.org/obo/GO_0050796,42
+glycolytic process,http://purl.obolibrary.org/obo/GO_0006096,41
+intracellular glucose homeostasis,http://purl.obolibrary.org/obo/GO_0001678,26
+carbohydrate phosphorylation,http://purl.obolibrary.org/obo/GO_0046835,25

@@ -1,0 +1,59 @@
+# Named-graph shortnames served by the OKN federation endpoint.
+#
+# Two things depend on this list, and both are why it is a harness asset rather
+# than something read from the server under test:
+#
+#   1. Tag validation. A `#+ tags:` value that isn't here is a typo, and should
+#      fail loudly at corpus load rather than reaching a server as a silently
+#      empty result.
+#   2. The level-A preamble. The neutral floor must be byte-identical no matter
+#      which server is being measured, so its shortname list cannot come from
+#      any server's own `list_kgs` / `list_graphs`.
+#
+# Refresh with:  okn-benchmark graphs refresh
+# (mirrors mcp-okn's src/mcp_okn/data/kgs.json, itself refreshed from the
+# okn-registry). Changing this list changes the level-A floor, so a refresh
+# invalidates comparisons against earlier level-A runs — conditions/<name>.json
+# records a hash of it for exactly that reason.
+bio101
+biobricks-aopwiki
+biobricks-ice
+biobricks-mesh
+biobricks-pubchem-annotations
+biobricks-tox21
+biobricks-toxcast
+biohealth
+biomarkerkg
+climatemodelskg
+digcfdekg
+dreamkg
+evoweb
+fiokg
+gene-expression-atlas-okn
+geoconnex
+hydrologykg
+identifier-mappings
+medical-device-kg
+nasa-gesdisc-kg
+ncipidkg
+nde
+nikg
+oard-kg
+okn-void
+pankgraph
+phaseskg
+prokn
+rdkg
+ruralkg
+sawgraph
+scales
+securechainkg
+sockg
+spatialkg
+spoke-genelab
+spoke-okn
+sudokn
+ubergraph
+ufokn
+wikidata
+wildlifekn

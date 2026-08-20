@@ -1,0 +1,72 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX bl:   <https://w3id.org/biolink/vocab/>\nPREFIX obo:  <http://purl.obolibrary.org/obo/>\n\nSELECT ?processName ?process (COUNT(DISTINCT ?protein) AS ?proteinCount)\nWHERE {\n  # Anchor on the single gene. Its functional annotations are reified statements, so the\n  # gene is reached through rdf:subject rather than a direct predicate.\n  GRAPH <https://purl.org/okn/frink/kg/pankgraph> {\n    ?gene rdfs:label \"GCK\" .\n    ?statement rdf:subject   ?gene ;\n               rdf:predicate bl:functional_association ;\n               rdf:object    ?process .\n  }\n\n  # Both graphs use the raw Gene Ontology IRI here, so this is a direct join with no rewrite.\n  # RO_0002331 = involved in.\n  GRAPH <https://purl.org/okn/frink/kg/prokn> {\n    ?process rdfs:label ?processName .\n    ?protein obo:RO_0002331 ?process .\n  }\n}\nGROUP BY ?process ?processName\nORDER BY DESC(?proteinCount) ASC(?processName) ASC(?process)\nLIMIT 10",
+  "answer_key_digest": "987e919f125e6a96",
+  "tags": [
+    "pankgraph",
+    "prokn"
+  ],
+  "id": "pankgraph_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 0.48,
+  "error": null,
+  "vars": [
+    "processName",
+    "process",
+    "proteinCount"
+  ],
+  "rows": [
+    {
+      "processName": "carbohydrate metabolic process",
+      "process": "http://purl.obolibrary.org/obo/GO_0005975",
+      "proteinCount": 173
+    },
+    {
+      "processName": "glucose homeostasis",
+      "process": "http://purl.obolibrary.org/obo/GO_0042593",
+      "proteinCount": 92
+    },
+    {
+      "processName": "cellular response to insulin stimulus",
+      "process": "http://purl.obolibrary.org/obo/GO_0032869",
+      "proteinCount": 86
+    },
+    {
+      "processName": "response to glucose",
+      "process": "http://purl.obolibrary.org/obo/GO_0009749",
+      "proteinCount": 46
+    },
+    {
+      "processName": "positive regulation of insulin secretion",
+      "process": "http://purl.obolibrary.org/obo/GO_0032024",
+      "proteinCount": 45
+    },
+    {
+      "processName": "glucose metabolic process",
+      "process": "http://purl.obolibrary.org/obo/GO_0006006",
+      "proteinCount": 44
+    },
+    {
+      "processName": "regulation of insulin secretion",
+      "process": "http://purl.obolibrary.org/obo/GO_0050796",
+      "proteinCount": 42
+    },
+    {
+      "processName": "glycolytic process",
+      "process": "http://purl.obolibrary.org/obo/GO_0006096",
+      "proteinCount": 41
+    },
+    {
+      "processName": "intracellular glucose homeostasis",
+      "process": "http://purl.obolibrary.org/obo/GO_0001678",
+      "proteinCount": 26
+    },
+    {
+      "processName": "carbohydrate phosphorylation",
+      "process": "http://purl.obolibrary.org/obo/GO_0046835",
+      "proteinCount": 25
+    }
+  ]
+}

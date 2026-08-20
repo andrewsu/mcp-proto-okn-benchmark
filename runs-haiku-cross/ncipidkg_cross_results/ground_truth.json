@@ -1,0 +1,72 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX obo:  <http://purl.obolibrary.org/obo/>\nPREFIX okn:  <http://example.org/okn/>\nPREFIX bl:   <https://biolink.github.io/biolink-model/>\n\nSELECT ?symbol ?protein (COUNT(DISTINCT ?variant) AS ?variantCount)\nWHERE {\n  # GO_0016567 = protein ubiquitination. Anchor on the process type first: it pins the\n  # signaling graph to ~800 statements before anything else is touched.\n  #\n  # BOTH endpoints count. Taking only one side is a different question with a different\n  # answer, and \"the protein that gets ubiquitinated\" is not a distinction the prose can\n  # make reliably -- so the benchmark asks for participants on either side.\n  GRAPH <https://purl.org/okn/frink/kg/ncipidkg> {\n    ?statement okn:processType obo:GO_0016567 .\n    { ?statement rdf:subject ?protein }\n    UNION\n    { ?statement rdf:object  ?protein }\n    ?protein rdfs:label ?symbol .\n\n    # The participant IRI IS the UniProt entity -- 462 of the 467 participants are already\n    # purl.uniprot.org IRIs. Do NOT hop through owl:sameAs to reach UniProt: in this graph\n    # owl:sameAs maps a canonical accession to its SECONDARY / obsolete accessions\n    # (P04637 TP53 -> Q15086, Q15087, Q15088, ...), so that hop lands on merged-away entries\n    # and silently answers a different question. The prefix FILTER drops the 5 participants\n    # that are not UniProt entities and evaluates locally.\n    FILTER(STRSTARTS(STR(?protein), \"http://purl.uniprot.org/uniprot/\"))\n  }\n\n  # No IRI rewrite: both graphs mint UniProt as purl.uniprot.org/uniprot/{acc}. The\n  # federation's catalogued recipe for this pair prescribes an identifiers.org rewrite that\n  # returns 0 rows today. bl:has_sequence_variant resolves exclusively to\n  # up:Natural_Variant_Annotation, so no extra type guard is needed.\n  GRAPH <https://purl.org/okn/frink/kg/prokn> {\n    ?protein bl:has_sequence_variant ?variant .\n  }\n}\nGROUP BY ?symbol ?protein\nORDER BY DESC(?variantCount) ASC(?symbol) ASC(?protein)\nLIMIT 10",
+  "answer_key_digest": "9cad6079f11f7e4f",
+  "tags": [
+    "ncipidkg",
+    "prokn"
+  ],
+  "id": "ncipidkg_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 0.6,
+  "error": null,
+  "vars": [
+    "symbol",
+    "protein",
+    "variantCount"
+  ],
+  "rows": [
+    {
+      "symbol": "TP53",
+      "protein": "http://purl.uniprot.org/uniprot/P04637",
+      "variantCount": 1363
+    },
+    {
+      "symbol": "INSR",
+      "protein": "http://purl.uniprot.org/uniprot/P06213",
+      "variantCount": 82
+    },
+    {
+      "symbol": "PIK3CA",
+      "protein": "http://purl.uniprot.org/uniprot/P42336",
+      "variantCount": 51
+    },
+    {
+      "symbol": "IL2RG",
+      "protein": "http://purl.uniprot.org/uniprot/P31785",
+      "variantCount": 36
+    },
+    {
+      "symbol": "TERT",
+      "protein": "http://purl.uniprot.org/uniprot/O14746",
+      "variantCount": 36
+    },
+    {
+      "symbol": "CD40LG",
+      "protein": "http://purl.uniprot.org/uniprot/P29965",
+      "variantCount": 35
+    },
+    {
+      "symbol": "MTOR",
+      "protein": "http://purl.uniprot.org/uniprot/P42345",
+      "variantCount": 31
+    },
+    {
+      "symbol": "WAS",
+      "protein": "http://purl.uniprot.org/uniprot/P42768",
+      "variantCount": 31
+    },
+    {
+      "symbol": "INS",
+      "protein": "http://purl.uniprot.org/uniprot/P01308",
+      "variantCount": 27
+    },
+    {
+      "symbol": "ATR",
+      "protein": "http://purl.uniprot.org/uniprot/Q13535",
+      "variantCount": 21
+    }
+  ]
+}

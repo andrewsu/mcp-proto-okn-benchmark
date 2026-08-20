@@ -1,0 +1,11 @@
+{
+  "id": "biomarkerkg_cross",
+  "wall_s": 167.38,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've identified the 10 proteins that appear in the most distinct adverse outcome pathways among those recorded as clinical diagnostic biomarkers (not risk, prognosis, or ongoing status markers). \n\nThe results show:\n- **CAT** (Catalase) leads with 69 distinct adverse outcome pathways\n- **BCL2** and **TP53** follow with 46 and 45 pathways respectively\n- **FGFR1** appears in 29 pathways\n- The remaining top 10 range from 23 down to 5 pathways\n\nThe CSV has been submitted with gene symbols, full UniProt IRIs for protein accessions, and pathway counts ordered as requested.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

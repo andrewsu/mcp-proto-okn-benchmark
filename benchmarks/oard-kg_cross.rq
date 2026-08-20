@@ -1,0 +1,37 @@
+#+ summary: Among diseases that have both curated biomarkers recorded as diagnostic for them and
+#+          electronic-health-record-derived associations to phenotypic features, return the 10
+#+          with the most distinct diagnostic biomarkers. Return disease name, disease IRI,
+#+          biomarker count, and the number of distinct associated phenotypic features, ordered by
+#+          descending biomarker count, then descending phenotype count, then alphabetically by
+#+          disease name to break ties.
+#+ tags:
+#+   - oard-kg
+#+   - biomarkerkg
+
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX obo:  <http://purl.obolibrary.org/obo/>
+PREFIX bl:   <https://w3id.org/biolink/vocab/>
+
+SELECT ?diseaseName ?disease (COUNT(DISTINCT ?biomarker) AS ?biomarkerCount)
+                             (COUNT(DISTINCT ?phenotype) AS ?phenotypeCount)
+WHERE {
+  # OBCI_1000002 = diagnostic for. Anchor on the biomarker graph: its diagnostic-for edges
+  # are the smaller side, and they already pin the disease before the EHR graph is touched.
+  GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> {
+    ?biomarker obo:OBCI_1000002 ?disease .
+    ?disease rdfs:label ?diseaseName .
+    FILTER(STRSTARTS(STR(?disease), "http://purl.obolibrary.org/obo/MONDO_"))
+  }
+
+  # Both graphs key diseases on the same MONDO IRI, so this is a direct join with no rewrite.
+  GRAPH <https://purl.org/okn/frink/kg/oard-kg> {
+    ?association bl:subject ?disease ;
+                 bl:object  ?phenotype .
+    # Human Phenotype Ontology terms only -- equivalent to typing as a phenotypic feature,
+    # but evaluated locally rather than as a type join on an already-bound variable.
+    FILTER(STRSTARTS(STR(?phenotype), "http://purl.obolibrary.org/obo/HP_"))
+  }
+}
+GROUP BY ?disease ?diseaseName
+ORDER BY DESC(?biomarkerCount) DESC(?phenotypeCount) ASC(?diseaseName)
+LIMIT 10

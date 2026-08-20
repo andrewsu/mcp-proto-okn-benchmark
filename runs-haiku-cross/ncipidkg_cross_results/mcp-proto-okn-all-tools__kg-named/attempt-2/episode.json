@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 212.62,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've successfully identified the 10 proteins with the most distinct natural sequence variants among those involved in curated protein-to-protein signaling relationships annotated with protein ubiquitination. \n\nThe results were obtained by:\n1. Querying ncipidkg for all proteins on either side of ubiquitination (GO_0016925) signaling relationships\n2. Cross-referencing with prokn to count distinct natural variants (SO_0001147) per protein\n3. Sorting by variant count (descending), then protein symbol (alphabetically), then IRI\n\nTP53 dominates with 1,363 variants, followed by INS (27 variants) and AGT (13 variants).",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

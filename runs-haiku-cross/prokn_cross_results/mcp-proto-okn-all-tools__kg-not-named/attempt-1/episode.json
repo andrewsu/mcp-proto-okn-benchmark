@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 235.28,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've submitted the results as a CSV file containing the **10 chemicals detected at the most distinct monitored locations that are also present in the curated SPOKE-OKN compound catalogue, matched by chemical structure (InChIKey)**.\n\nThe results include:\n- **Chemical Name**: The IUPAC or common name\n- **Shared Structure Identifier**: The full InChIKey URI from the PubChem namespace\n- **Molecular Weight**: Calculated from chemical formulas (in g/mol)\n- **Location Count**: Number of distinct monitored locations where each chemical was detected\n\nThe data is ordered by descending location count, with all top entries being PFAS (per- and polyfluoroalkyl substances) that have been extensively detected in environmental monitoring programs.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

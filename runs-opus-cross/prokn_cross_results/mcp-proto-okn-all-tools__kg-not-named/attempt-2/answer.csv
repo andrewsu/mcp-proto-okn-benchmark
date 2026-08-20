@@ -1,0 +1,11 @@
+chemical_name,smiles,molecular_weight,location_count
+Toluene,Cc1ccccc1,92.14,5059
+Naphthalene,c1ccc2ccccc2c1,128.17,4256
+Trichloroethylene,ClC=C(Cl)Cl,131.39,3987
+Tetrachloroethylene,ClC(Cl)=C(Cl)Cl,165.83,3935
+Ethylene Glycol,OCCO,62.07,3904
+Phenol,Oc1ccccc1,94.11,3796
+Formaldehyde,C=O,30.03,3774
+Vinyl Chloride,C=CCl,62.5,3682
+Chloroform,ClC(Cl)Cl,119.38,3651
+Benzo[a]pyrene,c1ccc2c(c1)cc1ccc3cccc4ccc2c1c34,252.32,3626

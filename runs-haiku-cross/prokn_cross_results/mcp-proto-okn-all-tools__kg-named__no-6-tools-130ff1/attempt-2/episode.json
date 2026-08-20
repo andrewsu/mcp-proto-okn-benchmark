@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 263.6,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've successfully queried the prokn and spoke-okn knowledge graphs to identify the 10 chemicals detected at the most distinct monitored locations that are also present in the curated compound catalogue (prokn) with confirmed chemical structure matching via InChI keys.\n\nThe results show:\n- **Toluene** leads with detection at 5,059 distinct locations\n- **Ammonia** follows with 4,763 locations\n- **Naphthalene** is third with 4,256 locations\n- The remaining 7 chemicals range from 3,987 to 3,682 locations\n\nEach chemical includes:\n- Its common name\n- The full PubChem InChI key IRI (the shared structure identifier)\n- Molecular weight from the prokn compound catalogue\n- Count of distinct monitored locations",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

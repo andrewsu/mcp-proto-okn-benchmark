@@ -1,0 +1,11 @@
+{
+  "id": "biobricks-aopwiki_cross",
+  "wall_s": 527.29,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the top 10 genes (by descending assay count, tied ranks broken alphabetically by symbol/IRI) targeted by the \"Epithelial Mesenchymal Transition\" key event, based on assays where the first experimental group is spaceflight and the second is ground control, with adjusted p-value ≤ 0.05.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

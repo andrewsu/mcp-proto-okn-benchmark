@@ -1,0 +1,11 @@
+{
+  "id": "biomarkerkg_cross",
+  "wall_s": 110.42,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "The CSV has been submitted with the 10 proteins recorded both as diagnostic clinical biomarkers and as targets of key events in adverse outcome pathways, ranked by the number of distinct AOPs they appear in.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

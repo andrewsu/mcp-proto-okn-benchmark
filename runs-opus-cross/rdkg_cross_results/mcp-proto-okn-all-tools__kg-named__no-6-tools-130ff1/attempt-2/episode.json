@@ -1,0 +1,11 @@
+{
+  "id": "rdkg_cross",
+  "wall_s": 95.79,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — 10 rows saved as CSV.",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

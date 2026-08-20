@@ -1,0 +1,11 @@
+{
+  "id": "spoke-okn_cross",
+  "wall_s": 235.38,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "CSV submitted with the top 10 gene-to-trait associations (gene symbol, trait name, weight) for genes associated with cardiomyopathy in spoke-okn, joined with weighted gene-to-trait associations from digcfdekg, ordered by descending weight, then gene symbol, then trait name.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

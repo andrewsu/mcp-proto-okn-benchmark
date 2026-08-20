@@ -1,0 +1,83 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX bl:   <https://w3id.org/biolink/vocab/>\n\nSELECT DISTINCT ?phenotypeName ?phenotype ?totalSampleSize ?logOddsRatio\nWHERE {\n  # Anchor on the single curated disease and its phenotype list (~100 terms) before\n  # crossing to the much larger EHR association graph.\n  GRAPH <https://purl.org/okn/frink/kg/rdkg> {\n    ?disease rdfs:label      \"Fabry disease\" ;\n             bl:has_phenotype ?phenotype .\n    FILTER(STRSTARTS(STR(?disease), \"http://purl.obolibrary.org/obo/MONDO_\"))\n  }\n\n  # Both graphs key the disease on the same MONDO IRI and the phenotype on the same HP IRI,\n  # so this is a direct two-ended join with no rewrite.\n  GRAPH <https://purl.org/okn/frink/kg/oard-kg> {\n    ?association bl:subject               ?disease ;\n                 bl:object                ?phenotype ;\n                 bl:has_supporting_studies ?study .\n    ?study  bl:has_study_results ?result .\n    ?result bl:total_sample_size ?totalSampleSize ;\n            bl:log_odds_ratio    ?logOddsRatio .\n    ?phenotype rdfs:label ?phenotypeName .\n  }\n}\nORDER BY DESC(?totalSampleSize) ASC(?phenotypeName) ASC(?phenotype)\nLIMIT 10",
+  "answer_key_digest": "37a23b15771fee8d",
+  "tags": [
+    "rdkg",
+    "oard-kg"
+  ],
+  "id": "rdkg_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 5.12,
+  "error": null,
+  "vars": [
+    "phenotypeName",
+    "phenotype",
+    "totalSampleSize",
+    "logOddsRatio"
+  ],
+  "rows": [
+    {
+      "phenotypeName": "Seizure",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0001250",
+      "totalSampleSize": 459,
+      "logOddsRatio": "INF"
+    },
+    {
+      "phenotypeName": "Angiokeratoma corporis diffusum",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0001071",
+      "totalSampleSize": 427,
+      "logOddsRatio": "INF"
+    },
+    {
+      "phenotypeName": "Fatigue",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0012378",
+      "totalSampleSize": 328,
+      "logOddsRatio": 1.73496
+    },
+    {
+      "phenotypeName": "Hypertension",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0000822",
+      "totalSampleSize": 328,
+      "logOddsRatio": 2.00853
+    },
+    {
+      "phenotypeName": "Vertigo",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0002321",
+      "totalSampleSize": 298,
+      "logOddsRatio": 1.62189
+    },
+    {
+      "phenotypeName": "Arrhythmia",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0011675",
+      "totalSampleSize": 297,
+      "logOddsRatio": 2.92615
+    },
+    {
+      "phenotypeName": "Hyperhidrosis",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0000975",
+      "totalSampleSize": 295,
+      "logOddsRatio": 2.9345
+    },
+    {
+      "phenotypeName": "Anxiety",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0000739",
+      "totalSampleSize": 283,
+      "logOddsRatio": 1.76205
+    },
+    {
+      "phenotypeName": "Nausea",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0002018",
+      "totalSampleSize": 266,
+      "logOddsRatio": 1.31002
+    },
+    {
+      "phenotypeName": "Hearing impairment",
+      "phenotype": "http://purl.obolibrary.org/obo/HP_0000365",
+      "totalSampleSize": 222,
+      "logOddsRatio": 2.02718
+    }
+  ]
+}

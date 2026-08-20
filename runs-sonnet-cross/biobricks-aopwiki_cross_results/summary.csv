@@ -1,0 +1,10 @@
+question,tier,condition,server,tools,kg_hint,attempt,attempts_total,blocked,exact,ordered,f1,queries,tools_called,wall_s,server_s,notes
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,1,3,false,true,true,1.0,7,queryx7 get_schemax2 get_join_strategyx1 submit_csvx1,155.51,96.482,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,2,3,false,true,true,1.0,8,queryx8 get_schemax2 get_join_strategyx1 submit_csvx1,143.71,86.87,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,3,3,false,true,true,1.0,2,get_schemax2 queryx2 get_join_strategyx1 submit_csvx1,45.52,8.954,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,1,3,false,true,true,1.0,11,queryx11 get_schemax3 list_graphsx2 get_query_templatex1 submit_csvx1,106.88,18.045,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,2,3,false,true,true,1.0,4,queryx4 get_schemax2 list_graphsx1 route_queryx1 submit_csvx1,54.37,5.046,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,3,3,false,true,true,1.0,5,queryx5 get_schemax2 list_graphsx1 get_join_strategyx1 submit_csvx1,74.3,11.962,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,1,3,false,true,true,1.0,24,queryx24 get_join_strategyx1 submit_csvx1,527.29,383.939,
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,2,3,false,false,false,0.9,11,queryx11 get_join_strategyx1 submit_csvx1,154.83,78.35,"0/3 columns align; no counterpart for symbol, gene, assayCount; rows still differ on the remaining 0"
+biobricks-aopwiki_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,3,3,false,true,true,1.0,18,queryx18 get_join_strategyx1 lookup_urix1 submit_csvx1,377.36,280.753,

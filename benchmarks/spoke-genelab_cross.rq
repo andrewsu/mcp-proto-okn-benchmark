@@ -1,0 +1,58 @@
+#+ summary: Two sources record which anatomical structures — organs and tissues, not cell types —
+#+          their experiments examined: a spaceflight research repository, and a separate
+#+          collection of expression assays that records the structure as a sample attribute. For
+#+          the structures both sources record, return the 10 appearing in the most distinct
+#+          assays of the separate collection. Count assays on both sides, and count them as
+#+          follows. In the spaceflight repository, count every assay recorded against the
+#+          structure, including the ground, vivarium and basal control assays it runs alongside
+#+          the flown ones — do not restrict to assays flagged as flown. In the separate
+#+          collection, count only its assays: that collection records the same sample attribute
+#+          on its studies as well as on its assays, and the studies must not be counted. Return
+#+          structure IRI, repository assay count, and separate-collection assay count, ordered by
+#+          descending separate-collection assay count, then by structure IRI to break ties.
+#+ tags:
+#+   - spoke-genelab
+#+   - gene-expression-atlas-okn
+
+PREFIX bl: <https://w3id.org/biolink/vocab/>
+PREFIX gl: <https://purl.org/okn/frink/kg/spoke-genelab/schema/>
+
+SELECT ?structure
+       (COUNT(DISTINCT ?spaceflightAssay) AS ?spaceflightAssayCount)
+       (COUNT(DISTINCT ?otherAssay) AS ?otherAssayCount)
+WHERE {
+  # EVERY assay in this graph counts, controls included -- which is why the prose now says so
+  # outright. The graph is not uniformly flight data: project_type splits 118 Spaceflight Study
+  # against 82 Ground Study, and factor_space_1 splits 2215 "Space Flight" against 1339 "Ground
+  # Control", 335 "Vivarium Control" and 302 "Basal Control". Reading "spaceflight assays" as
+  # "assays flagged as flown" is the more natural reading of the old wording, and it is wrong
+  # here: filtering on factor_space cuts 7106 assays to 2022 and 42 structures to 34, filtering
+  # on project_type cuts them to 3042 and 35.
+  #
+  # That filter changes the ANSWER, not just the counts, even though the ordering key is the
+  # expression-atlas count and no filter touches it. The join is inner, so a structure survives
+  # only while it keeps at least one assay here. Lung (UBERON_0002048) and embryo
+  # (UBERON_0000922) have zero flown-flagged assays and drop out under either filter, promoting
+  # UBERON_0002106 and UBERON_0000966 into the top 10; the factor_space filter also drops blood
+  # (UBERON_0000178) outright, freeing a third slot.
+  GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> {
+    ?spaceflightAssay gl:INVESTIGATED_ASiA ?structure .
+  }
+
+  # ASSAYS ONLY, and the prose now says so outright rather than leaving it here. bl:has_attribute
+  # is asserted on biolink:Study as well as biolink:Assay -- 11313 Assay subjects against 2472
+  # Study subjects -- so dropping the type restriction silently counts studies too. Embryo
+  # (UBERON_0000922) is the term it moves: 144 assays, but 218 subjects of any type, which lifts
+  # it from rank 9 to rank 7 and makes the answer wrong in ORDER while every membership is still
+  # right. That is the whole failure -- an F1 of 0.97, not a visibly broken query.
+  #
+  # The type pattern is in ANCHOR position -- it is the first pattern binding ?otherAssay -- not
+  # a type join applied to a variable earlier patterns already bound.
+  GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> {
+    ?otherAssay a bl:Assay ;
+                bl:has_attribute ?structure .
+  }
+}
+GROUP BY ?structure
+ORDER BY DESC(?otherAssayCount) ASC(?structure)
+LIMIT 10

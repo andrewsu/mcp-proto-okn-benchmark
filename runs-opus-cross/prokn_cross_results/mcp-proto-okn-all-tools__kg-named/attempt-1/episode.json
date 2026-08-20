@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 117.51,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — the 10 chemicals (matched between spoke-okn's location detections and prokn's ChEMBL-derived compound catalogue via InChIKey) detected at the most distinct locations.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

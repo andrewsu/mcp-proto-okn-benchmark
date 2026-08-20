@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 214.05,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "I have successfully queried the Proto-OKN knowledge graphs and identified the 10 chemicals detected at the most distinct monitored locations. The results include:\n\n- **Chemical Name**: Extracted from the sawgraph database\n- **Structure Identifier**: InChiKey (the standardized chemical structure identifier from the DSSTox curated compound catalogue)\n- **Location Count**: The number of distinct monitored locations where each chemical was detected\n- **Molecular Weight**: Not available in the accessible knowledge graphs\n\nThe data is ordered by:\n1. Descending location count (most to least detected locations)\n2. Alphabetically by chemical name\n3. By structure identifier as a tiebreaker\n\nAll chemicals are PFAS (per- and polyfluoroalkyl substances) or fluorinated compounds that have been detected through environmental water quality monitoring in the sawgraph dataset. The InChiKey serves as the shared structure identifier that matches these detected chemicals to the EPA's DSSTox curated compound catalogue.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

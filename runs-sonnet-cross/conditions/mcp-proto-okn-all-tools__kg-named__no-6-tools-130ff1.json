@@ -1,0 +1,4809 @@
+{
+  "meta": {
+    "condition": "mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1",
+    "corpus": {
+      "source": "benchmarks",
+      "root": "/Users/peter/GitRepositories/mcp-proto-okn-benchmark/benchmarks",
+      "ref": null
+    },
+    "tier": "cross",
+    "excluded": [],
+    "repeat": 3,
+    "level": "C",
+    "disabled_tools": [
+      "get_description",
+      "get_query_template",
+      "get_schema",
+      "list_graphs",
+      "route_query",
+      "visualize_schema"
+    ],
+    "leak_guard": {
+      "active": true,
+      "exempt": []
+    },
+    "kg_hint": "tags",
+    "server": "mcp-proto-okn",
+    "profile": {
+      "name": "mcp-proto-okn",
+      "transport": "stdio",
+      "path": "/Users/peter/GitRepositories/mcp-proto-okn-benchmark/profiles/mcp-proto-okn.local.toml",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/peter/GitRepositories/mcp-proto-okn",
+        "mcp-proto-okn-unified"
+      ],
+      "cwd": null
+    },
+    "model": "claude-sonnet-5",
+    "effort": "medium",
+    "model_resolved": "claude-sonnet-5",
+    "claude_version": "2.1.234 (Claude Code)",
+    "reference": {
+      "endpoint": "https://apps.okn.us/federation/sparql",
+      "engine": "QLever"
+    },
+    "scoring": {
+      "precision_digits": 6,
+      "numeric_rel_tol": 0.0005
+    },
+    "level_a_preamble": null,
+    "graphs_digest": "1d5b7c638b80",
+    "serial": true
+  },
+  "summary": {
+    "n": 12,
+    "runs_per_question": 3,
+    "exact": 6,
+    "ever_exact": 11,
+    "flaky": 5,
+    "blocked_episodes": 0,
+    "blocked_out": 0,
+    "exact_rate": 0.6944,
+    "ordered_exact": 6,
+    "mean_f1": 0.7944,
+    "submitted": 10,
+    "strict_exact": 5,
+    "right_rows_wrong_field": 0,
+    "queries_run": 249.7,
+    "queries_errored": 0.0,
+    "queries_introspective": 90.7,
+    "tool_calls": {
+      "get_descendants": 48.3,
+      "get_join_strategy": 20.3,
+      "lookup_uri": 4.7,
+      "query": 249.7,
+      "submit_csv": 11.0
+    },
+    "distinct_tools": [
+      "get_descendants",
+      "get_join_strategy",
+      "lookup_uri",
+      "query",
+      "submit_csv"
+    ],
+    "withheld_attempts": {},
+    "leaks_blocked": {},
+    "wall_s": 4200.1,
+    "server_s": 1521.3,
+    "agent_s": 2678.8
+  },
+  "questions": [
+    {
+      "id": "biobricks-aopwiki_cross",
+      "tier": "cross",
+      "tags": [
+        "biobricks-aopwiki",
+        "spoke-genelab"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": "0/3 columns align; no counterpart for symbol, gene, assayCount; rows still differ on the remaining 0",
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 2,
+      "exact_rate": 0.6667,
+      "flaky": true,
+      "f1": 0.9667,
+      "ordered_exact": false,
+      "mean_queries": 17.7,
+      "mean_tool_calls": {
+        "get_join_strategy": 1.0,
+        "lookup_uri": 0.3,
+        "query": 17.7,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "query": 24,
+          "get_join_strategy": 1,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "query",
+          "query",
+          "query",
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 26,
+        "queries_run": 24,
+        "queries_ok": 24,
+        "queries_errored": 0,
+        "queries_introspective": 8,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 383.939,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 353.16,
+        "server_s": 247.68,
+        "agent_s": 105.48,
+        "reference_s": 3.76
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "query": 24,
+              "get_join_strategy": 1,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "query",
+              "query",
+              "query",
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 26,
+            "queries_run": 24,
+            "queries_ok": 24,
+            "queries_errored": 0,
+            "queries_introspective": 8,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 383.939,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 527.29,
+            "server_s": 383.939,
+            "agent_s": 143.35
+          }
+        },
+        {
+          "index": 2,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.9,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": "0/3 columns align; no counterpart for symbol, gene, assayCount; rows still differ on the remaining 0",
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.8182,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            "normalized": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.8182,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": {
+              "reference_columns": 3,
+              "candidate_columns": 3,
+              "aligned": 0,
+              "unaligned": [
+                "symbol",
+                "gene",
+                "assayCount"
+              ],
+              "named_in_candidate": [],
+              "exact_on_aligned": false,
+              "summary": "0/3 columns align; no counterpart for symbol, gene, assayCount; rows still differ on the remaining 0"
+            }
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "query": 11,
+              "get_join_strategy": 1,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "query",
+              "query",
+              "query",
+              "query",
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 13,
+            "queries_run": 11,
+            "queries_ok": 11,
+            "queries_errored": 0,
+            "queries_introspective": 5,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 78.35,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 154.83,
+            "server_s": 78.35,
+            "agent_s": 76.48
+          }
+        },
+        {
+          "index": 3,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "lookup_uri",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 18,
+              "lookup_uri": 1,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "lookup_uri",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 21,
+            "queries_run": 18,
+            "queries_ok": 18,
+            "queries_errored": 0,
+            "queries_introspective": 10,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 280.753,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 377.36,
+            "server_s": 280.753,
+            "agent_s": 96.61
+          }
+        }
+      ]
+    },
+    {
+      "id": "biomarkerkg_cross",
+      "tier": "cross",
+      "tags": [
+        "biomarkerkg",
+        "biobricks-aopwiki"
+      ],
+      "skipped": false,
+      "error": "agent timed out after 900.0s",
+      "diagnosis": "0/3 columns align; no counterpart for geneSymbol, accession, pathwayCount; rows still differ on the remaining 0",
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 0,
+      "exact_rate": 0.0,
+      "flaky": false,
+      "f1": 0.0,
+      "ordered_exact": false,
+      "mean_queries": 22.3,
+      "mean_tool_calls": {
+        "get_descendants": 48.3,
+        "get_join_strategy": 1.0,
+        "lookup_uri": 1.0,
+        "query": 22.3,
+        "submit_csv": 0.3
+      },
+      "comparison": null,
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "query"
+        ],
+        "tool_calls": {
+          "get_join_strategy": 1,
+          "query": 17
+        },
+        "tool_sequence": [
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query"
+        ],
+        "total_calls": 18,
+        "queries_run": 17,
+        "queries_ok": 17,
+        "queries_errored": 0,
+        "queries_introspective": 13,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 87.786,
+        "submitted": false,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 652.95,
+        "server_s": 226.87,
+        "agent_s": 426.08,
+        "reference_s": 0.45
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": "agent timed out after 900.0s",
+          "diagnosis": null,
+          "comparison": null,
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 17
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query"
+            ],
+            "total_calls": 18,
+            "queries_run": 17,
+            "queries_ok": 17,
+            "queries_errored": 0,
+            "queries_introspective": 13,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 87.786,
+            "submitted": false,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 900.05,
+            "server_s": 87.786,
+            "agent_s": 812.26
+          }
+        },
+        {
+          "index": 2,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": "0/3 columns align; no counterpart for geneSymbol, accession, pathwayCount; rows still differ on the remaining 0",
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "normalized": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": {
+              "reference_columns": 3,
+              "candidate_columns": 3,
+              "aligned": 0,
+              "unaligned": [
+                "geneSymbol",
+                "accession",
+                "pathwayCount"
+              ],
+              "named_in_candidate": [],
+              "exact_on_aligned": false,
+              "summary": "0/3 columns align; no counterpart for geneSymbol, accession, pathwayCount; rows still differ on the remaining 0"
+            }
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 23,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 25,
+            "queries_run": 23,
+            "queries_ok": 23,
+            "queries_errored": 0,
+            "queries_introspective": 9,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 37.442,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 158.75,
+            "server_s": 37.442,
+            "agent_s": 121.31
+          }
+        },
+        {
+          "index": 3,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": "agent timed out after 900.0s",
+          "diagnosis": null,
+          "comparison": null,
+          "metrics": {
+            "tools_used": [
+              "get_descendants",
+              "get_join_strategy",
+              "lookup_uri",
+              "query"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 27,
+              "lookup_uri": 3,
+              "get_descendants": 145
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "lookup_uri",
+              "get_descendants",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "lookup_uri",
+              "query",
+              "lookup_uri",
+              "get_descendants",
+              "query",
+              "query",
+              "get_descendants",
+              "query",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants",
+              "get_descendants"
+            ],
+            "total_calls": 176,
+            "queries_run": 27,
+            "queries_ok": 27,
+            "queries_errored": 0,
+            "queries_introspective": 11,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 555.377,
+            "submitted": false,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 900.06,
+            "server_s": 555.377,
+            "agent_s": 344.68
+          }
+        }
+      ]
+    },
+    {
+      "id": "digcfdekg_cross",
+      "tier": "cross",
+      "tags": [
+        "digcfdekg",
+        "rdkg"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": "0/4 columns align; no counterpart for geneSymbol, gene, diseaseEntryCount; values differ in weight; rows still differ on the remaining 0",
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 1,
+      "exact_rate": 0.3333,
+      "flaky": true,
+      "f1": 0.3333,
+      "ordered_exact": false,
+      "mean_queries": 26.7,
+      "mean_tool_calls": {
+        "get_join_strategy": 1.0,
+        "lookup_uri": 0.3,
+        "query": 26.7,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "get_join_strategy": 1,
+          "query": 20,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 22,
+        "queries_run": 20,
+        "queries_ok": 20,
+        "queries_errored": 0,
+        "queries_introspective": 4,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 63.674,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 292.22,
+        "server_s": 44.98,
+        "agent_s": 247.24,
+        "reference_s": 0.35
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 20,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 22,
+            "queries_run": 20,
+            "queries_ok": 20,
+            "queries_errored": 0,
+            "queries_introspective": 4,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 63.674,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 156.79,
+            "server_s": 63.674,
+            "agent_s": 93.12
+          }
+        },
+        {
+          "index": 2,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": "0/4 columns align; no counterpart for geneSymbol, gene, diseaseEntryCount; values differ in weight; rows still differ on the remaining 0",
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "normalized": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": {
+              "reference_columns": 4,
+              "candidate_columns": 4,
+              "aligned": 0,
+              "unaligned": [
+                "geneSymbol",
+                "gene",
+                "weight",
+                "diseaseEntryCount"
+              ],
+              "named_in_candidate": [
+                "weight"
+              ],
+              "exact_on_aligned": false,
+              "summary": "0/4 columns align; no counterpart for geneSymbol, gene, diseaseEntryCount; values differ in weight; rows still differ on the remaining 0"
+            }
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "lookup_uri",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 34,
+              "lookup_uri": 1,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "lookup_uri",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 37,
+            "queries_run": 34,
+            "queries_ok": 34,
+            "queries_errored": 0,
+            "queries_introspective": 3,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 43.516,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 531.14,
+            "server_s": 43.516,
+            "agent_s": 487.62
+          }
+        },
+        {
+          "index": 3,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": "0/4 columns align; no counterpart for geneSymbol, gene, diseaseEntryCount; values differ in weight; rows still differ on the remaining 0",
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "normalized": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": {
+              "reference_columns": 4,
+              "candidate_columns": 4,
+              "aligned": 0,
+              "unaligned": [
+                "geneSymbol",
+                "gene",
+                "weight",
+                "diseaseEntryCount"
+              ],
+              "named_in_candidate": [
+                "weight"
+              ],
+              "exact_on_aligned": false,
+              "summary": "0/4 columns align; no counterpart for geneSymbol, gene, diseaseEntryCount; values differ in weight; rows still differ on the remaining 0"
+            }
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 26,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 28,
+            "queries_run": 26,
+            "queries_ok": 26,
+            "queries_errored": 0,
+            "queries_introspective": 7,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 27.751,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 188.74,
+            "server_s": 27.751,
+            "agent_s": 160.99
+          }
+        }
+      ]
+    },
+    {
+      "id": "gene-expression-atlas-okn_cross",
+      "tier": "cross",
+      "tags": [
+        "gene-expression-atlas-okn",
+        "pankgraph"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": "0/5 columns align; no counterpart for symbol, atlasGene, log2fc, adjPValue, isletDirection; rows still differ on the remaining 0",
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 1,
+      "exact_rate": 0.3333,
+      "flaky": true,
+      "f1": 0.6333,
+      "ordered_exact": false,
+      "mean_queries": 29.7,
+      "mean_tool_calls": {
+        "get_join_strategy": 1.0,
+        "lookup_uri": 0.3,
+        "query": 29.7,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "lookup_uri",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "get_join_strategy": 1,
+          "query": 34,
+          "lookup_uri": 1,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "lookup_uri",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 37,
+        "queries_run": 34,
+        "queries_ok": 34,
+        "queries_errored": 0,
+        "queries_introspective": 7,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 118.711,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 452.43,
+        "server_s": 91.25,
+        "agent_s": 361.18,
+        "reference_s": 4.93
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "lookup_uri",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 34,
+              "lookup_uri": 1,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "lookup_uri",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 37,
+            "queries_run": 34,
+            "queries_ok": 34,
+            "queries_errored": 0,
+            "queries_introspective": 7,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 118.711,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 651.19,
+            "server_s": 118.711,
+            "agent_s": 532.48
+          }
+        },
+        {
+          "index": 2,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": "0/5 columns align; no counterpart for symbol, atlasGene, log2fc, adjPValue, isletDirection; rows still differ on the remaining 0",
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "normalized": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": {
+              "reference_columns": 5,
+              "candidate_columns": 5,
+              "aligned": 0,
+              "unaligned": [
+                "symbol",
+                "atlasGene",
+                "log2fc",
+                "adjPValue",
+                "isletDirection"
+              ],
+              "named_in_candidate": [],
+              "exact_on_aligned": false,
+              "summary": "0/5 columns align; no counterpart for symbol, atlasGene, log2fc, adjPValue, isletDirection; rows still differ on the remaining 0"
+            }
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 19,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 21,
+            "queries_run": 19,
+            "queries_ok": 19,
+            "queries_errored": 0,
+            "queries_introspective": 4,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 45.036,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 180.01,
+            "server_s": 45.036,
+            "agent_s": 134.97
+          }
+        },
+        {
+          "index": 3,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.9,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": "1/5 columns align; no counterpart for symbol, atlasGene, adjPValue; values differ in log2fc; rows match on the remaining 1",
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.8182,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            "normalized": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.8182,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": {
+              "reference_columns": 5,
+              "candidate_columns": 5,
+              "aligned": 1,
+              "unaligned": [
+                "symbol",
+                "atlasGene",
+                "log2fc",
+                "adjPValue"
+              ],
+              "named_in_candidate": [
+                "log2fc"
+              ],
+              "exact_on_aligned": true,
+              "summary": "1/5 columns align; no counterpart for symbol, atlasGene, adjPValue; values differ in log2fc; rows match on the remaining 1"
+            }
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 36,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 38,
+            "queries_run": 36,
+            "queries_ok": 36,
+            "queries_errored": 0,
+            "queries_introspective": 12,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 110.004,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 526.1,
+            "server_s": 110.004,
+            "agent_s": 416.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "ncipidkg_cross",
+      "tier": "cross",
+      "tags": [
+        "ncipidkg",
+        "prokn"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": null,
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 3,
+      "exact_rate": 1.0,
+      "flaky": false,
+      "f1": 1.0,
+      "ordered_exact": true,
+      "mean_queries": 26.7,
+      "mean_tool_calls": {
+        "get_join_strategy": 0.7,
+        "query": 26.7,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "query": 27,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 28,
+        "queries_run": 27,
+        "queries_ok": 27,
+        "queries_errored": 0,
+        "queries_introspective": 5,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 84.069,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 385.36,
+        "server_s": 90.3,
+        "agent_s": 295.06,
+        "reference_s": 0.27
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "query": 27,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 28,
+            "queries_run": 27,
+            "queries_ok": 27,
+            "queries_errored": 0,
+            "queries_introspective": 5,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 84.069,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 372.93,
+            "server_s": 84.069,
+            "agent_s": 288.86
+          }
+        },
+        {
+          "index": 2,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 26,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 28,
+            "queries_run": 26,
+            "queries_ok": 26,
+            "queries_errored": 0,
+            "queries_introspective": 6,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 41.125,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 332.85,
+            "server_s": 41.125,
+            "agent_s": 291.73
+          }
+        },
+        {
+          "index": 3,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 27,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 29,
+            "queries_run": 27,
+            "queries_ok": 27,
+            "queries_errored": 0,
+            "queries_introspective": 8,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 145.714,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 450.29,
+            "server_s": 145.714,
+            "agent_s": 304.58
+          }
+        }
+      ]
+    },
+    {
+      "id": "nde_cross",
+      "tier": "cross",
+      "tags": [
+        "nde",
+        "spoke-okn"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": null,
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 3,
+      "exact_rate": 1.0,
+      "flaky": false,
+      "f1": 1.0,
+      "ordered_exact": true,
+      "mean_queries": 12.3,
+      "mean_tool_calls": {
+        "get_join_strategy": 1.0,
+        "query": 12.3,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 8,
+        "candidate_rows": 8,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "get_join_strategy": 1,
+          "query": 10,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 12,
+        "queries_run": 10,
+        "queries_ok": 10,
+        "queries_errored": 0,
+        "queries_introspective": 4,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 92.631,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 137.62,
+        "server_s": 68.92,
+        "agent_s": 68.7,
+        "reference_s": 0.25
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 8,
+            "candidate_rows": 8,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 10,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 12,
+            "queries_run": 10,
+            "queries_ok": 10,
+            "queries_errored": 0,
+            "queries_introspective": 4,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 92.631,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 147.71,
+            "server_s": 92.631,
+            "agent_s": 55.08
+          }
+        },
+        {
+          "index": 2,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 8,
+            "candidate_rows": 8,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 13,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 15,
+            "queries_run": 13,
+            "queries_ok": 13,
+            "queries_errored": 0,
+            "queries_introspective": 3,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 59.852,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 148.62,
+            "server_s": 59.852,
+            "agent_s": 88.77
+          }
+        },
+        {
+          "index": 3,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 8,
+            "candidate_rows": 8,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 14,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 16,
+            "queries_run": 14,
+            "queries_ok": 14,
+            "queries_errored": 0,
+            "queries_introspective": 6,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 54.282,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 116.52,
+            "server_s": 54.282,
+            "agent_s": 62.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "oard-kg_cross",
+      "tier": "cross",
+      "tags": [
+        "oard-kg",
+        "biomarkerkg"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": null,
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 3,
+      "exact_rate": 1.0,
+      "flaky": false,
+      "f1": 1.0,
+      "ordered_exact": true,
+      "mean_queries": 19.7,
+      "mean_tool_calls": {
+        "get_join_strategy": 0.7,
+        "query": 19.7,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "get_join_strategy": 1,
+          "query": 19,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 21,
+        "queries_run": 19,
+        "queries_ok": 19,
+        "queries_errored": 0,
+        "queries_introspective": 6,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 79.222,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 192.2,
+        "server_s": 39.52,
+        "agent_s": 152.68,
+        "reference_s": 4.62
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 19,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 21,
+            "queries_run": 19,
+            "queries_ok": 19,
+            "queries_errored": 0,
+            "queries_introspective": 6,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 79.222,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 193.04,
+            "server_s": 79.222,
+            "agent_s": 113.82
+          }
+        },
+        {
+          "index": 2,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "query": 20,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 21,
+            "queries_run": 20,
+            "queries_ok": 20,
+            "queries_errored": 0,
+            "queries_introspective": 9,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 24.787,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 130.05,
+            "server_s": 24.787,
+            "agent_s": 105.26
+          }
+        },
+        {
+          "index": 3,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 20,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 22,
+            "queries_run": 20,
+            "queries_ok": 20,
+            "queries_errored": 0,
+            "queries_introspective": 5,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 14.55,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 253.52,
+            "server_s": 14.55,
+            "agent_s": 238.97
+          }
+        }
+      ]
+    },
+    {
+      "id": "pankgraph_cross",
+      "tier": "cross",
+      "tags": [
+        "pankgraph",
+        "prokn"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": null,
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 3,
+      "exact_rate": 1.0,
+      "flaky": false,
+      "f1": 1.0,
+      "ordered_exact": true,
+      "mean_queries": 11.3,
+      "mean_tool_calls": {
+        "get_join_strategy": 1.0,
+        "lookup_uri": 0.3,
+        "query": 11.3,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "lookup_uri",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "get_join_strategy": 1,
+          "query": 11,
+          "lookup_uri": 1,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "lookup_uri",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 14,
+        "queries_run": 11,
+        "queries_ok": 11,
+        "queries_errored": 0,
+        "queries_introspective": 5,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 149.902,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 113.51,
+        "server_s": 55.25,
+        "agent_s": 58.25,
+        "reference_s": 0.31
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "lookup_uri",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 11,
+              "lookup_uri": 1,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "lookup_uri",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 14,
+            "queries_run": 11,
+            "queries_ok": 11,
+            "queries_errored": 0,
+            "queries_introspective": 5,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 149.902,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 209.02,
+            "server_s": 149.902,
+            "agent_s": 59.12
+          }
+        },
+        {
+          "index": 2,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 10,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 12,
+            "queries_run": 10,
+            "queries_ok": 10,
+            "queries_errored": 0,
+            "queries_introspective": 3,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 5.976,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 62.76,
+            "server_s": 5.976,
+            "agent_s": 56.78
+          }
+        },
+        {
+          "index": 3,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 13,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 15,
+            "queries_run": 13,
+            "queries_ok": 13,
+            "queries_errored": 0,
+            "queries_introspective": 7,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 9.882,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 68.74,
+            "server_s": 9.882,
+            "agent_s": 58.86
+          }
+        }
+      ]
+    },
+    {
+      "id": "prokn_cross",
+      "tier": "cross",
+      "tags": [
+        "prokn",
+        "spoke-okn"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": null,
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 3,
+      "exact_rate": 1.0,
+      "flaky": false,
+      "f1": 1.0,
+      "ordered_exact": true,
+      "mean_queries": 37.0,
+      "mean_tool_calls": {
+        "get_join_strategy": 10.7,
+        "lookup_uri": 0.7,
+        "query": 37.0,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "lookup_uri",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "get_join_strategy": 30,
+          "query": 44,
+          "lookup_uri": 2,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "lookup_uri",
+          "query",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "query",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "query",
+          "query",
+          "lookup_uri",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 77,
+        "queries_run": 44,
+        "queries_ok": 44,
+        "queries_errored": 0,
+        "queries_introspective": 28,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 545.02,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 591.28,
+        "server_s": 330.48,
+        "agent_s": 260.8,
+        "reference_s": 2.07
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "lookup_uri",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 30,
+              "query": 44,
+              "lookup_uri": 2,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "lookup_uri",
+              "query",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "query",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "query",
+              "query",
+              "lookup_uri",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 77,
+            "queries_run": 44,
+            "queries_ok": 44,
+            "queries_errored": 0,
+            "queries_introspective": 28,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 545.02,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 898.02,
+            "server_s": 545.02,
+            "agent_s": 353.0
+          }
+        },
+        {
+          "index": 2,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 24,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 26,
+            "queries_run": 24,
+            "queries_ok": 24,
+            "queries_errored": 0,
+            "queries_introspective": 10,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 73.535,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 214.46,
+            "server_s": 73.535,
+            "agent_s": 140.93
+          }
+        },
+        {
+          "index": 3,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 43,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 45,
+            "queries_run": 43,
+            "queries_ok": 43,
+            "queries_errored": 0,
+            "queries_introspective": 27,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 372.9,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 661.37,
+            "server_s": 372.9,
+            "agent_s": 288.47
+          }
+        }
+      ]
+    },
+    {
+      "id": "rdkg_cross",
+      "tier": "cross",
+      "tags": [
+        "rdkg",
+        "oard-kg"
+      ],
+      "skipped": false,
+      "error": "agent timed out after 900.0s",
+      "diagnosis": null,
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 2,
+      "exact_rate": 0.6667,
+      "flaky": true,
+      "f1": 0.6667,
+      "ordered_exact": false,
+      "mean_queries": 15.0,
+      "mean_tool_calls": {
+        "get_join_strategy": 0.3,
+        "lookup_uri": 0.7,
+        "query": 15.0,
+        "submit_csv": 0.7
+      },
+      "comparison": null,
+      "metrics": {
+        "tools_used": [
+          "lookup_uri",
+          "query"
+        ],
+        "tool_calls": {
+          "lookup_uri": 1,
+          "query": 17
+        },
+        "tool_sequence": [
+          "lookup_uri",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query"
+        ],
+        "total_calls": 18,
+        "queries_run": 17,
+        "queries_ok": 17,
+        "queries_errored": 0,
+        "queries_introspective": 2,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 97.803,
+        "submitted": false,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 404.98,
+        "server_s": 64.83,
+        "agent_s": 340.15,
+        "reference_s": 3.56
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": "agent timed out after 900.0s",
+          "diagnosis": null,
+          "comparison": null,
+          "metrics": {
+            "tools_used": [
+              "lookup_uri",
+              "query"
+            ],
+            "tool_calls": {
+              "lookup_uri": 1,
+              "query": 17
+            },
+            "tool_sequence": [
+              "lookup_uri",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query"
+            ],
+            "total_calls": 18,
+            "queries_run": 17,
+            "queries_ok": 17,
+            "queries_errored": 0,
+            "queries_introspective": 2,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 97.803,
+            "submitted": false,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 900.03,
+            "server_s": 97.803,
+            "agent_s": 802.23
+          }
+        },
+        {
+          "index": 2,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "lookup_uri",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "lookup_uri": 1,
+              "query": 14,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "lookup_uri",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 16,
+            "queries_run": 14,
+            "queries_ok": 14,
+            "queries_errored": 0,
+            "queries_introspective": 2,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 38.994,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 140.64,
+            "server_s": 38.994,
+            "agent_s": 101.65
+          }
+        },
+        {
+          "index": 3,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 14,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 16,
+            "queries_run": 14,
+            "queries_ok": 14,
+            "queries_errored": 0,
+            "queries_introspective": 2,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 57.695,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 174.26,
+            "server_s": 57.695,
+            "agent_s": 116.56
+          }
+        }
+      ]
+    },
+    {
+      "id": "spoke-genelab_cross",
+      "tier": "cross",
+      "tags": [
+        "spoke-genelab",
+        "gene-expression-atlas-okn"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": null,
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 3,
+      "exact_rate": 1.0,
+      "flaky": false,
+      "f1": 1.0,
+      "ordered_exact": true,
+      "mean_queries": 17.0,
+      "mean_tool_calls": {
+        "get_join_strategy": 1.0,
+        "lookup_uri": 0.3,
+        "query": 17.0,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "get_join_strategy": 1,
+          "query": 13,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 15,
+        "queries_run": 13,
+        "queries_ok": 13,
+        "queries_errored": 0,
+        "queries_introspective": 10,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 236.041,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 282.0,
+        "server_s": 190.26,
+        "agent_s": 91.73,
+        "reference_s": 0.61
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 13,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 15,
+            "queries_run": 13,
+            "queries_ok": 13,
+            "queries_errored": 0,
+            "queries_introspective": 10,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 236.041,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 319.56,
+            "server_s": 236.041,
+            "agent_s": 83.52
+          }
+        },
+        {
+          "index": 2,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "lookup_uri",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "query": 23,
+              "get_join_strategy": 1,
+              "lookup_uri": 1,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "query",
+              "query",
+              "query",
+              "query",
+              "get_join_strategy",
+              "query",
+              "lookup_uri",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 26,
+            "queries_run": 23,
+            "queries_ok": 23,
+            "queries_errored": 0,
+            "queries_introspective": 10,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 282.55,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 399.7,
+            "server_s": 282.55,
+            "agent_s": 117.15
+          }
+        },
+        {
+          "index": 3,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 15,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 17,
+            "queries_run": 15,
+            "queries_ok": 15,
+            "queries_errored": 0,
+            "queries_introspective": 6,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 52.203,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 126.73,
+            "server_s": 52.203,
+            "agent_s": 74.53
+          }
+        }
+      ]
+    },
+    {
+      "id": "spoke-okn_cross",
+      "tier": "cross",
+      "tags": [
+        "spoke-okn",
+        "digcfdekg"
+      ],
+      "skipped": false,
+      "error": null,
+      "diagnosis": "0/3 columns align; no counterpart for geneSymbol, traitName; values differ in weight; rows still differ on the remaining 0",
+      "runs": 3,
+      "attempted": 3,
+      "blocked": 0,
+      "blocked_reason": null,
+      "exact_count": 1,
+      "exact_rate": 0.3333,
+      "flaky": true,
+      "f1": 0.9333,
+      "ordered_exact": false,
+      "mean_queries": 14.3,
+      "mean_tool_calls": {
+        "get_join_strategy": 1.0,
+        "lookup_uri": 0.7,
+        "query": 14.3,
+        "submit_csv": 1.0
+      },
+      "comparison": {
+        "strict": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "normalized": {
+          "exact": true,
+          "ordered_exact": true,
+          "jaccard": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iri_normalized": true,
+        "reference_rows": 10,
+        "candidate_rows": 10,
+        "precision_digits": 6,
+        "numeric_rel_tol": 0.0005,
+        "numeric_snapped": true,
+        "cells_snapped": 0,
+        "columns": null
+      },
+      "metrics": {
+        "tools_used": [
+          "get_join_strategy",
+          "lookup_uri",
+          "query",
+          "submit_csv"
+        ],
+        "tool_calls": {
+          "get_join_strategy": 1,
+          "query": 17,
+          "lookup_uri": 1,
+          "submit_csv": 1
+        },
+        "tool_sequence": [
+          "get_join_strategy",
+          "query",
+          "query",
+          "query",
+          "query",
+          "lookup_uri",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "query",
+          "submit_csv"
+        ],
+        "total_calls": 20,
+        "queries_run": 17,
+        "queries_ok": 17,
+        "queries_errored": 0,
+        "queries_introspective": 5,
+        "withheld_attempts": {},
+        "leaks_blocked": {},
+        "server_time_s": 138.073,
+        "submitted": true,
+        "blocked": false,
+        "startup_error": null
+      },
+      "timing": {
+        "wall_s": 342.36,
+        "server_s": 70.95,
+        "agent_s": 271.41,
+        "reference_s": 13.66
+      },
+      "attempts": [
+        {
+          "index": 1,
+          "exact": true,
+          "ordered_exact": true,
+          "f1": 1.0,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": null,
+          "comparison": {
+            "strict": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "normalized": {
+              "exact": true,
+              "ordered_exact": true,
+              "jaccard": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": null
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "lookup_uri",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 17,
+              "lookup_uri": 1,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "lookup_uri",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 20,
+            "queries_run": 17,
+            "queries_ok": 17,
+            "queries_errored": 0,
+            "queries_introspective": 5,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 138.073,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 487.54,
+            "server_s": 138.073,
+            "agent_s": 349.47
+          }
+        },
+        {
+          "index": 2,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.9,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": "0/3 columns align; no counterpart for geneSymbol, traitName; values differ in weight; rows still differ on the remaining 0",
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.8182,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            "normalized": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.8182,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": {
+              "reference_columns": 3,
+              "candidate_columns": 3,
+              "aligned": 0,
+              "unaligned": [
+                "geneSymbol",
+                "traitName",
+                "weight"
+              ],
+              "named_in_candidate": [
+                "weight"
+              ],
+              "exact_on_aligned": false,
+              "summary": "0/3 columns align; no counterpart for geneSymbol, traitName; values differ in weight; rows still differ on the remaining 0"
+            }
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "lookup_uri",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 14,
+              "lookup_uri": 1,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "lookup_uri",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 17,
+            "queries_run": 14,
+            "queries_ok": 14,
+            "queries_errored": 0,
+            "queries_introspective": 3,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 38.702,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 304.17,
+            "server_s": 38.702,
+            "agent_s": 265.47
+          }
+        },
+        {
+          "index": 3,
+          "exact": false,
+          "ordered_exact": false,
+          "f1": 0.9,
+          "blocked": false,
+          "blocked_reason": null,
+          "error": null,
+          "diagnosis": "0/3 columns align; no counterpart for geneSymbol, traitName; values differ in weight; rows still differ on the remaining 0",
+          "comparison": {
+            "strict": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.8182,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            "normalized": {
+              "exact": false,
+              "ordered_exact": false,
+              "jaccard": 0.8182,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            "iri_normalized": true,
+            "reference_rows": 10,
+            "candidate_rows": 10,
+            "precision_digits": 6,
+            "numeric_rel_tol": 0.0005,
+            "numeric_snapped": true,
+            "cells_snapped": 0,
+            "columns": {
+              "reference_columns": 3,
+              "candidate_columns": 3,
+              "aligned": 0,
+              "unaligned": [
+                "geneSymbol",
+                "traitName",
+                "weight"
+              ],
+              "named_in_candidate": [
+                "weight"
+              ],
+              "exact_on_aligned": false,
+              "summary": "0/3 columns align; no counterpart for geneSymbol, traitName; values differ in weight; rows still differ on the remaining 0"
+            }
+          },
+          "metrics": {
+            "tools_used": [
+              "get_join_strategy",
+              "query",
+              "submit_csv"
+            ],
+            "tool_calls": {
+              "get_join_strategy": 1,
+              "query": 12,
+              "submit_csv": 1
+            },
+            "tool_sequence": [
+              "get_join_strategy",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "query",
+              "submit_csv"
+            ],
+            "total_calls": 14,
+            "queries_run": 12,
+            "queries_ok": 12,
+            "queries_errored": 0,
+            "queries_introspective": 7,
+            "withheld_attempts": {},
+            "leaks_blocked": {},
+            "server_time_s": 36.082,
+            "submitted": true,
+            "blocked": false,
+            "startup_error": null
+          },
+          "timing": {
+            "wall_s": 235.38,
+            "server_s": 36.082,
+            "agent_s": 199.3
+          }
+        }
+      ]
+    }
+  ]
+}

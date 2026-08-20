@@ -1,0 +1,11 @@
+{
+  "id": "rdkg_cross",
+  "wall_s": 102.31,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted — 10 rows from the RDKG-curated Fabry disease phenotypes joined to OARD-KG Fabry-specific EHR associations with study results reporting both total sample size and log odds ratio.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

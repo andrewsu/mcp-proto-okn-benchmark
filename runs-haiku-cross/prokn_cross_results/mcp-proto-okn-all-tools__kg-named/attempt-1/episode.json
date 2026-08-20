@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 269.58,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Complete! I have successfully identified the 10 chemicals detected at the most distinct locations that are also present in the prokn curated compound catalogue, matched by chemical structure (InChIKey). \n\nThe results show:\n- **Top chemical**: Toluene detected at 5,059 distinct locations\n- **Structure matching**: Based on InChIKeys (the shared chemical structure identifier between graphs)\n- **Molecular weights**: Retrieved from prokn\n- **Proper ordering**: By descending location count, then alphabetically by name\n\nThe CSV has been saved with all required information including full IRIs for structure identifiers.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

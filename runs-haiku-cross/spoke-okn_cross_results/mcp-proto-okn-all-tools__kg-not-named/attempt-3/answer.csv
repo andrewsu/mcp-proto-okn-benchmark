@@ -1,0 +1,11 @@
+gene_symbol,trait_name,weight
+DES,Dilated cardiomyopathy,12.3
+DES,Familial dilated cardiomyopathy,12.3
+MYH6,Familial isolated dilated cardiomyopathy,12.3
+MYBPC3,Rare cardiomyopathy,12.1
+MYH6,Dilated cardiomyopathy,12.0
+MYH6,Familial dilated cardiomyopathy,12.0
+RYR2,Rare cardiomyopathy,11.8
+DES,Familial isolated dilated cardiomyopathy,11.7
+MYBPC3,Familial isolated dilated cardiomyopathy,11.7
+MYH6,Rare cardiomyopathy,11.7

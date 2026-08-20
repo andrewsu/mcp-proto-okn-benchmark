@@ -1,0 +1,11 @@
+phenotype_name,phenotype_iri,total_sample_size,log_odds_ratio
+Respiratory distress,http://purl.obolibrary.org/obo/HP_0002098,472,INF
+Seizure,http://purl.obolibrary.org/obo/HP_0001250,459,INF
+Neoplasm,http://purl.obolibrary.org/obo/HP_0002664,438,INF
+Angiokeratoma corporis diffusum,http://purl.obolibrary.org/obo/HP_0001071,427,INF
+Erythema,http://purl.obolibrary.org/obo/HP_0010783,424,4.98447
+Pain,http://purl.obolibrary.org/obo/HP_0012531,416,1.60041
+Severe,http://purl.obolibrary.org/obo/HP_0012828,370,1.88537
+Fatigue,http://purl.obolibrary.org/obo/HP_0012378,328,1.73496
+Hypertension,http://purl.obolibrary.org/obo/HP_0000822,328,2.00853
+Spastic diplegia,http://purl.obolibrary.org/obo/HP_0001264,299,1.30755

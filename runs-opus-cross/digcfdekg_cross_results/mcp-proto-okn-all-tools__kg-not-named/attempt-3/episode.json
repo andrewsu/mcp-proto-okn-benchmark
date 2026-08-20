@@ -1,0 +1,11 @@
+{
+  "id": "digcfdekg_cross",
+  "wall_s": 103.23,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted: top 10 genes for Retinitis pigmentosa (Orphanet_791) from the CFDE REVEAL graph's weighted Gene_to_Trait edges, each also linked to ≥1 rare-disease entry in RDKG, with their distinct RDKG disease counts.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rdkg_cross",
+  "wall_s": 332.11,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've submitted the CSV results showing the 10 Fabry disease phenotypes (curated in rdkg and with EHR co-occurrence data in oard-kg) that have the largest total sample sizes, along with all their supporting study results. The data is sorted by sample size descending, with ties broken alphabetically by phenotype name and then by phenotype IRI. One row appears per supporting study result, giving 16 total rows for the 10 phenotypes.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

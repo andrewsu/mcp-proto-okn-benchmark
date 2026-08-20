@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 416.73,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted.\n\n- Source of participants: `ncipidkg` reified statements with `okn:processType = GO_0016567` (protein ubiquitination), taking both `rdf:subject` and `rdf:object` proteins.\n- Variant counts: `prokn`, `biolink:has_sequence_variant` → `up:Natural_Variant_Annotation`, counted distinctly per UniProt protein IRI (the shared join key between the two graphs).",
+  "timed_out": false,
+  "agent_timeout_s": 1800.0,
+  "source": "measured"
+}

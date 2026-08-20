@@ -1,0 +1,11 @@
+symbol,atlasGene,log2fc,adjPValue,isletDirection
+INHBA,https://www.ncbi.nlm.nih.gov/gene/3624,4.9,4.19287e-14,Upregulated in T1D
+JADE1,https://www.ncbi.nlm.nih.gov/gene/79960,3.4,3.31651e-57,Upregulated in T1D
+ZNF608,https://www.ncbi.nlm.nih.gov/gene/57507,3.4,8.22151e-65,Upregulated in T1D
+HIVEP1,https://www.ncbi.nlm.nih.gov/gene/3096,3.3,5.98667e-32,Upregulated in T1D
+PNN,https://www.ncbi.nlm.nih.gov/gene/5411,3.3,7.64673e-24,Downregulated in T1D
+RNF6,https://www.ncbi.nlm.nih.gov/gene/6049,3.3,5.42567e-27,Downregulated in T1D
+CTTNBP2NL,https://www.ncbi.nlm.nih.gov/gene/55917,3.2,1.89717e-40,Upregulated in T1D
+MAML2,https://www.ncbi.nlm.nih.gov/gene/84441,3.2,3.26593e-37,Downregulated in T1D
+ONECUT2,https://www.ncbi.nlm.nih.gov/gene/9480,3.1,7.83287e-30,Upregulated in T1D
+ZC3H12C,https://www.ncbi.nlm.nih.gov/gene/85463,3.1,9.09257e-47,Upregulated in T1D

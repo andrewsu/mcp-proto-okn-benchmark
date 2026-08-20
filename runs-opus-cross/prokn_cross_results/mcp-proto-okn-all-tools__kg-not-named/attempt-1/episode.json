@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 362.1,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The result joins spoke-okn compound–location detections (PubChem InChIKey-identified chemicals) with the ProKN/ChEMBL compound catalogue via InChIKey, reporting molecular weight and distinct location counts.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

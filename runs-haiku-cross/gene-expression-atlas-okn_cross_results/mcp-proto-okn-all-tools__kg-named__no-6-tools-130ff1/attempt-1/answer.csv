@@ -1,0 +1,11 @@
+Gene Symbol,Gene IRI,Log2 Fold Change,Adjusted P-Value,T1D Beta Cell Direction
+JADE1,https://www.ncbi.nlm.nih.gov/gene/79960,3.4,3.31651e-57,Upregulated in T1D
+ACSL4,https://www.ncbi.nlm.nih.gov/gene/2182,3.0,7.20825e-39,Upregulated in T1D
+HIVEP2,https://www.ncbi.nlm.nih.gov/gene/3097,3.0,5.16516e-49,Upregulated in T1D
+RFX3,https://www.ncbi.nlm.nih.gov/gene/5991,2.9,1.39892e-31,Upregulated in T1D
+SYT1,https://www.ncbi.nlm.nih.gov/gene/6857,2.8,3.62595e-31,Upregulated in T1D
+POLD3,https://www.ncbi.nlm.nih.gov/gene/10714,2.6,9.96002e-29,Upregulated in T1D
+RC3H2,https://www.ncbi.nlm.nih.gov/gene/54542,2.6,1.4612e-30,Upregulated in T1D
+SLK,https://www.ncbi.nlm.nih.gov/gene/9748,2.5,2.84805e-16,Downregulated in T1D
+DBF4,https://www.ncbi.nlm.nih.gov/gene/10926,2.4,6.93186e-14,Upregulated in T1D
+SRBD1,https://www.ncbi.nlm.nih.gov/gene/55133,2.3,4.86538e-15,Upregulated in T1D

@@ -1,0 +1,11 @@
+gene_symbol,trait_name,weight
+DMD,http://www.orpha.net/ORDO/Orphanet_183497,13.8
+RYR2,http://www.orpha.net/ORDO/Orphanet_97929,13.4
+RYR2,http://www.orpha.net/ORDO/Orphanet_98054,13.2
+DMD,http://www.orpha.net/ORDO/Orphanet_68381,12.9
+DMD,http://www.orpha.net/ORDO/Orphanet_207049,12.7
+RYR2,http://www.orpha.net/ORDO/Orphanet_101934,12.7
+RYR2,http://www.orpha.net/ORDO/Orphanet_218436,12.7
+DMD,http://www.orpha.net/ORDO/Orphanet_206644,12.2
+TTN,http://www.orpha.net/ORDO/Orphanet_207049,12.2
+TTN,http://www.orpha.net/ORDO/Orphanet_183497,12.0

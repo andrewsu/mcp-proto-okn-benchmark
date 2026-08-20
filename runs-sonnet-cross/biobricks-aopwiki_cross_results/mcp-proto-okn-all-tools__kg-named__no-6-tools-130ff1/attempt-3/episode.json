@@ -1,0 +1,11 @@
+{
+  "id": "biobricks-aopwiki_cross",
+  "wall_s": 377.36,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the top 10 human genes targeted by the \"Epithelial Mesenchymal Transition\" key event, ranked by distinct assay counts (spaceflight vs. ground control, adjusted p ≤ 0.05).",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

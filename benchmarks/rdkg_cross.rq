@@ -1,0 +1,39 @@
+#+ summary: For Fabry disease, take the phenotypes curated as features of the disease and keep
+#+          those that also appear in an electronic-health-record co-occurrence association
+#+          between Fabry disease itself and that phenotype — not an association between the
+#+          phenotype and some other disease — whose supporting study reports both a total
+#+          sample size and a log odds ratio. Return
+#+          phenotype name, phenotype IRI, total sample size, and log odds ratio for the 10 with
+#+          the largest total sample size, one row per supporting study result, breaking ties
+#+          alphabetically by phenotype name and then by phenotype IRI.
+#+ tags:
+#+   - rdkg
+#+   - oard-kg
+
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX bl:   <https://w3id.org/biolink/vocab/>
+
+SELECT DISTINCT ?phenotypeName ?phenotype ?totalSampleSize ?logOddsRatio
+WHERE {
+  # Anchor on the single curated disease and its phenotype list (~100 terms) before
+  # crossing to the much larger EHR association graph.
+  GRAPH <https://purl.org/okn/frink/kg/rdkg> {
+    ?disease rdfs:label      "Fabry disease" ;
+             bl:has_phenotype ?phenotype .
+    FILTER(STRSTARTS(STR(?disease), "http://purl.obolibrary.org/obo/MONDO_"))
+  }
+
+  # Both graphs key the disease on the same MONDO IRI and the phenotype on the same HP IRI,
+  # so this is a direct two-ended join with no rewrite.
+  GRAPH <https://purl.org/okn/frink/kg/oard-kg> {
+    ?association bl:subject               ?disease ;
+                 bl:object                ?phenotype ;
+                 bl:has_supporting_studies ?study .
+    ?study  bl:has_study_results ?result .
+    ?result bl:total_sample_size ?totalSampleSize ;
+            bl:log_odds_ratio    ?logOddsRatio .
+    ?phenotype rdfs:label ?phenotypeName .
+  }
+}
+ORDER BY DESC(?totalSampleSize) ASC(?phenotypeName) ASC(?phenotype)
+LIMIT 10

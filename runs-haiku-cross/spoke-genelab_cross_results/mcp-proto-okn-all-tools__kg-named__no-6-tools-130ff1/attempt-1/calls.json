@@ -1,0 +1,231 @@
+{
+  "calls": [
+    {
+      "name": "query",
+      "args": "{\"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT ?subject ?predicate ?object WHERE { ?subject ?predicate ?object } LIMIT 5\"}",
+      "duration_s": 0.793,
+      "ok": true,
+      "error": null,
+      "row_count": 5,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"columns\": [\n    \"subject\",\n    \"predicate\",\n    \"object\"\n  ],\n  \"data\": [\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/chromosome/1/105958315-105958315\",\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/in_exon\",\n      \"true\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/chromosome/1/118249001-118250000\",\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/in_exon\",\n      \"true\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/chromosome/1/118387001-118388000\",\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/in_exon\",\n      \"true\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/chromosome/1/119345001-119346000\",\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/in_exon\",\n      \"true\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/chromosome/1/120192001-120193000\",\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/in_exon\",\n      \"true\"\n    ]\n  ],\n  \"count\": 5,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 5 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?predicate)\",\n    \"suggested_order\": \"ORDER BY DESC(?predicate)\",\n    \"limit_value\": 5,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 1554,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"graph_name\": \"gene-expression-atlas-okn\", \"query_string\": \"SELECT ?subject ?predicate ?object WHERE { ?subject ?predicate ?object } LIMIT 5\"}",
+      "duration_s": 1.121,
+      "ok": true,
+      "error": null,
+      "row_count": 5,
+      "result": "{\n  \"graph_name\": \"gene-expression-atlas-okn\",\n  \"columns\": [\n    \"subject\",\n    \"predicate\",\n    \"object\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.org/okn/wobd/Association/0000e71d214b\",\n      \"http://purl.org/okn/wobd/adj_p_value\",\n      \"0.0\"\n    ],\n    [\n      \"http://purl.org/okn/wobd/Association/00062c47e279\",\n      \"http://purl.org/okn/wobd/adj_p_value\",\n      \"0.0\"\n    ],\n    [\n      \"http://purl.org/okn/wobd/Association/000a08c34d4a\",\n      \"http://purl.org/okn/wobd/adj_p_value\",\n      \"0.0\"\n    ],\n    [\n      \"http://purl.org/okn/wobd/Association/0011758d1b7e\",\n      \"http://purl.org/okn/wobd/adj_p_value\",\n      \"0.0\"\n    ],\n    [\n      \"http://purl.org/okn/wobd/Association/0013fce77e86\",\n      \"http://purl.org/okn/wobd/adj_p_value\",\n      \"0.0\"\n    ]\n  ],\n  \"count\": 5,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 5 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?predicate)\",\n    \"suggested_order\": \"ORDER BY DESC(?predicate)\",\n    \"limit_value\": 5,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 1281,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT DISTINCT ?type WHERE { ?s a ?type } LIMIT 20\"}",
+      "duration_s": 5.295,
+      "ok": true,
+      "error": null,
+      "row_count": 10,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"columns\": [\n    \"type\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.obolibrary.org/obo/OBI_0000070\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/MetaNode\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/MethylationRegion\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/Mission\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/Organism\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/AnatomicalEntity\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Cell\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Gene\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Study\"\n    ]\n  ],\n  \"count\": 10,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 20 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: \",\n    \"suggested_order\": \"\",\n    \"limit_value\": 20,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 1249,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"gene-expression-atlas-okn\", \"query_string\": \"SELECT DISTINCT ?type WHERE { ?s a ?type } LIMIT 20\"}",
+      "duration_s": 5.147,
+      "ok": true,
+      "error": null,
+      "row_count": 16,
+      "result": "{\n  \"graph_name\": \"gene-expression-atlas-okn\",\n  \"columns\": [\n    \"type\"\n  ],\n  \"data\": [\n    [\n      \"https://w3id.org/biolink/vocab/AnatomicalEntity\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Assay\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Association\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Attribute\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/BiologicalSex\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Cell\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Disease\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Gene\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/GeneExpressionMixin\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/LifeStage\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/OntologyClass\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/OrganismTaxon\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Pathway\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/PopulationOfIndividualOrganisms\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/ProteinDomain\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Study\"\n    ]\n  ],\n  \"count\": 16,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 20 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: \",\n    \"suggested_order\": \"\",\n    \"limit_value\": 20,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 1577,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT ?predicate (COUNT(DISTINCT ?subject) AS ?count) WHERE {\\n  ?subject ?predicate ?object .\\n  ?subject a <https://w3id.org/biolink/vocab/AnatomicalEntity> .\\n} GROUP BY ?predicate ORDER BY DESC(?count) LIMIT 20\"}",
+      "duration_s": 0.237,
+      "ok": true,
+      "error": null,
+      "row_count": 20,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"columns\": [\n    \"predicate\",\n    \"count\"\n  ],\n  \"data\": [\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"42\"\n    ],\n    [\n      \"http://reasoner.renci.org/vocab/normalizedSubClassInformationContent\",\n      \"42\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/RO_0002131\",\n      \"42\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\n      \"42\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#label\",\n      \"42\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/RO_0002323\",\n      \"42\"\n    ],\n    [\n      \"http://reasoner.renci.org/vocab/referenceCount\",\n      \"42\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/RO_0002320\",\n      \"42\"\n    ],\n    [\n      \"http://www.geneontology.org/formats/oboInOwl#id\",\n      \"42\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/RO_0002162\",\n      \"42\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#isDefinedBy\",\n      \"42\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/category\",\n      \"42\"\n    ],\n    [\n      \"http://reasoner.renci.org/vocab/normalizedInformationContent\",\n      \"42\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/RO_0002487\",\n      \"41\"\n    ],\n    [\n      \"http://www.geneontology.org/formats/oboInOwl#hasDbXref\",\n      \"41\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/IAO_0000115\",\n      \"41\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/RO_0020105\",\n      \"41\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/RO_0002497\",\n      \"41\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/BFO_0000051\",\n      \"41\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/RO_0000086\",\n      \"40\"\n    ]\n  ],\n  \"count\": 20,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 1931,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"gene-expression-atlas-okn\", \"query_string\": \"SELECT ?predicate (COUNT(DISTINCT ?object) AS ?count) WHERE {\\n  ?subject ?predicate ?object .\\n  ?subject a <https://w3id.org/biolink/vocab/Assay> .\\n} GROUP BY ?predicate ORDER BY DESC(?count) LIMIT 20\"}",
+      "duration_s": 0.406,
+      "ok": true,
+      "error": null,
+      "row_count": 6,
+      "result": "{\n  \"graph_name\": \"gene-expression-atlas-okn\",\n  \"columns\": [\n    \"predicate\",\n    \"count\"\n  ],\n  \"data\": [\n    [\n      \"https://w3id.org/biolink/vocab/name\",\n      \"14445\"\n    ],\n    [\n      \"http://purl.org/okn/wobd/contrast_id\",\n      \"2394\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/has_attribute\",\n      \"1737\"\n    ],\n    [\n      \"http://purl.org/okn/wobd/array_design\",\n      \"70\"\n    ],\n    [\n      \"http://purl.org/okn/wobd/technology\",\n      \"3\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"1\"\n    ]\n  ],\n  \"count\": 6,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 795,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT ?predicate (COUNT(DISTINCT ?object) AS ?count) WHERE {\\n  ?subject ?predicate ?object .\\n  ?object a <https://w3id.org/biolink/vocab/AnatomicalEntity> .\\n} GROUP BY ?predicate ORDER BY DESC(?count) LIMIT 20\"}",
+      "duration_s": 0.398,
+      "ok": true,
+      "error": null,
+      "row_count": 3,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"columns\": [\n    \"predicate\",\n    \"count\"\n  ],\n  \"data\": [\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/INVESTIGATED_ASiA\",\n      \"42\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/material_id_1\",\n      \"42\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/material_id_2\",\n      \"42\"\n    ]\n  ],\n  \"count\": 3,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 638,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"gene-expression-atlas-okn\", \"query_string\": \"SELECT ?predicate (COUNT(DISTINCT ?subject) AS ?count) WHERE {\\n  ?subject ?predicate ?object .\\n  ?object a <https://w3id.org/biolink/vocab/AnatomicalEntity> .\\n} GROUP BY ?predicate ORDER BY DESC(?count) LIMIT 20\"}",
+      "duration_s": 0.432,
+      "ok": true,
+      "error": null,
+      "row_count": 2,
+      "result": "{\n  \"graph_name\": \"gene-expression-atlas-okn\",\n  \"columns\": [\n    \"predicate\",\n    \"count\"\n  ],\n  \"data\": [\n    [\n      \"https://w3id.org/biolink/vocab/has_attribute\",\n      \"10361\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/studies\",\n      \"129\"\n    ]\n  ],\n  \"count\": 2,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 506,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT DISTINCT ?subject_type FROM <urn:x-arq:DefaultGraph> {\\n  ?subject <https://purl.org/okn/frink/kg/spoke-genelab/schema/INVESTIGATED_ASiA> ?object .\\n  ?subject a ?subject_type .\\n  ?object a <https://w3id.org/biolink/vocab/AnatomicalEntity> .\\n} LIMIT 10\"}",
+      "duration_s": 0.412,
+      "ok": true,
+      "error": null,
+      "row_count": 0,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"columns\": [\n    \"subject_type\"\n  ],\n  \"data\": [],\n  \"count\": 0,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 10 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: \",\n    \"suggested_order\": \"\",\n    \"limit_value\": 10,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 543,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"gene-expression-atlas-okn\", \"query_string\": \"SELECT DISTINCT ?subject_type (COUNT(DISTINCT ?subject) AS ?subject_count) WHERE {\\n  ?subject <https://w3id.org/biolink/vocab/has_attribute> ?attr .\\n  ?attr a <https://w3id.org/biolink/vocab/AnatomicalEntity> .\\n  ?subject a ?subject_type .\\n} GROUP BY ?subject_type ORDER BY DESC(?subject_count)\"}",
+      "duration_s": 0.616,
+      "ok": true,
+      "error": null,
+      "row_count": 2,
+      "result": "{\n  \"graph_name\": \"gene-expression-atlas-okn\",\n  \"columns\": [\n    \"subject_type\",\n    \"subject_count\"\n  ],\n  \"data\": [\n    [\n      \"https://w3id.org/biolink/vocab/Assay\",\n      \"10226\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/Study\",\n      \"135\"\n    ]\n  ],\n  \"count\": 2,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 507,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT DISTINCT ?predicate WHERE {\\n  ?subject a <https://w3id.org/biolink/vocab/Study> .\\n  ?subject ?predicate ?object .\\n} LIMIT 30\"}",
+      "duration_s": 17.292,
+      "ok": true,
+      "error": null,
+      "row_count": 11,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"columns\": [\n    \"predicate\"\n  ],\n  \"data\": [\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#comment\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#label\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/host_organism\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/host_strain\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/host_taxonomy\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/organism\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/PERFORMED_SpAS\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/project_title\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/project_type\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/taxonomy\"\n    ]\n  ],\n  \"count\": 11,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 30 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: \",\n    \"suggested_order\": \"\",\n    \"limit_value\": 30,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 1418,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT DISTINCT ?type (COUNT(DISTINCT ?subject) AS ?count) WHERE {\\n  ?subject ?predicate ?object .\\n  ?subject a ?type .\\n} GROUP BY ?type ORDER BY DESC(?count) LIMIT 30\"}",
+      "duration_s": 116.224,
+      "ok": true,
+      "error": null,
+      "row_count": null,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"error\": \"Query execution failed: HTTP Error 429: Too Many Requests\",\n  \"query\": \"SELECT DISTINCT ?type (COUNT(DISTINCT ?subject) AS ?count) FROM <https://purl.org/okn/frink/kg/spoke-genelab>\\nWHERE {\\n  ?subject ?predicate ?object .\\n  ?subject a ?type .\\n} GROUP BY ?type ORDER BY DESC(?count) LIMIT 30\"\n}",
+      "result_chars": 344,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT DISTINCT ?object_type (COUNT(DISTINCT ?object) AS ?count) WHERE {\\n  ?subject a <https://w3id.org/biolink/vocab/Study> .\\n  ?subject <https://purl.org/okn/frink/kg/spoke-genelab/schema/PERFORMED_SpAS> ?object .\\n  ?object a ?object_type .\\n} GROUP BY ?object_type ORDER BY DESC(?count)\"}",
+      "duration_s": 0.459,
+      "ok": true,
+      "error": null,
+      "row_count": 1,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"columns\": [\n    \"object_type\",\n    \"count\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.obolibrary.org/obo/OBI_0000070\",\n      \"13146\"\n    ]\n  ],\n  \"count\": 1,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 421,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT DISTINCT ?predicate (COUNT(DISTINCT ?object) AS ?count) WHERE {\\n  ?subject a <http://purl.obolibrary.org/obo/OBI_0000070> .\\n  ?subject ?predicate ?object .\\n  ?object a <https://w3id.org/biolink/vocab/AnatomicalEntity> .\\n} GROUP BY ?predicate ORDER BY DESC(?count)\"}",
+      "duration_s": 0.467,
+      "ok": true,
+      "error": null,
+      "row_count": 3,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"columns\": [\n    \"predicate\",\n    \"count\"\n  ],\n  \"data\": [\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/INVESTIGATED_ASiA\",\n      \"42\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/material_id_1\",\n      \"42\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/spoke-genelab/schema/material_id_2\",\n      \"42\"\n    ]\n  ],\n  \"count\": 3,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 638,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"spoke-genelab\", \"query_string\": \"SELECT ?anatomy (COUNT(DISTINCT ?assay) AS ?assay_count) WHERE {\\n  ?assay a <http://purl.obolibrary.org/obo/OBI_0000070> .\\n  {\\n    ?assay <https://purl.org/okn/frink/kg/spoke-genelab/schema/INVESTIGATED_ASiA> ?anatomy .\\n  } UNION {\\n    ?assay <https://purl.org/okn/frink/kg/spoke-genelab/schema/material_id_1> ?anatomy .\\n  } UNION {\\n    ?assay <https://purl.org/okn/frink/kg/spoke-genelab/schema/material_id_2> ?anatomy .\\n  }\\n  ?anatomy a <https://w3id.org/biolink/vocab/AnatomicalEntity> .\\n} GROUP BY ?anatomy\"}",
+      "duration_s": 0.374,
+      "ok": true,
+      "error": null,
+      "row_count": 42,
+      "result": "{\n  \"graph_name\": \"spoke-genelab\",\n  \"columns\": [\n    \"anatomy\",\n    \"assay_count\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000033\",\n      \"86\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000178\",\n      \"1216\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000468\",\n      \"1242\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000479\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000922\",\n      \"12\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000948\",\n      \"16\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000955\",\n      \"58\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000966\",\n      \"162\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000970\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001003\",\n      \"340\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001115\",\n      \"380\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001133\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001155\",\n      \"56\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001158\",\n      \"30\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001377\",\n      \"170\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001379\",\n      \"40\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001385\",\n      \"12\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001386\",\n      \"8\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001388\",\n      \"8\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001389\",\n      \"94\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001439\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001911\",\n      \"194\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002037\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002048\",\n      \"72\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002080\",\n      \"330\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002106\",\n      \"356\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002107\",\n      \"494\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002168\",\n      \"36\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002369\",\n      \"26\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002370\",\n      \"72\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002371\",\n      \"68\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002548\",\n      \"228\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002812\",\n      \"14\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0002961\",\n      \"44\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0004538\",\n      \"548\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0004539\",\n      \"90\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0004548\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0004904\",\n      \"20\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0006727\",\n      \"518\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0007023\",\n      \"118\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0014890\",\n      \"22\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_8000002\",\n      \"10\"\n    ]\n  ],\n  \"count\": 42,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 3671,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"gene-expression-atlas-okn\", \"query_string\": \"SELECT ?anatomy (COUNT(DISTINCT ?assay) AS ?assay_count) WHERE {\\n  ?assay a <https://w3id.org/biolink/vocab/Assay> .\\n  ?assay <https://w3id.org/biolink/vocab/has_attribute> ?anatomy .\\n  ?anatomy a <https://w3id.org/biolink/vocab/AnatomicalEntity> .\\n} GROUP BY ?anatomy\"}",
+      "duration_s": 0.381,
+      "ok": true,
+      "error": null,
+      "row_count": 703,
+      "result": "{\n  \"graph_name\": \"gene-expression-atlas-okn\",\n  \"columns\": [\n    \"anatomy\",\n    \"assay_count\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.obolibrary.org/obo/BTO_0000214\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/BTO_0001202\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000023\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000056\",\n      \"24\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000057\",\n      \"205\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000084\",\n      \"83\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000100\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000218\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000233\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000235\",\n      \"136\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000236\",\n      \"49\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000292\",\n      \"11\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000365\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000371\",\n      \"25\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000451\",\n      \"77\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000540\",\n      \"35\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000576\",\n      \"77\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000586\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000623\",\n      \"17\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000738\",\n      \"15\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0000746\",\n      \"50\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_0002372\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/CL_2000001\",\n      \"88\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/FBbt_00001768\",\n      \"11\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/FBbt_00004514\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/FBbt_00004784\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/FMA_66762\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/HP_0012219\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/MONDO_0024292\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/NCIT_C48660\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000004\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000012\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000014\",\n      \"138\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000016\",\n      \"17\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000017\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000025\",\n      \"20\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000026\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000030\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000037\",\n      \"34\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000043\",\n      \"7\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000056\",\n      \"14\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000256\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0000258\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0003015\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0004709\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0005052\",\n      \"11\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0005059\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0005352\",\n      \"8\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0005360\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0005417\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0006081\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0006085\",\n      \"28\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0006203\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0006220\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0006346\",\n      \"8\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0006488\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0008039\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009001\",\n      \"27\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009005\",\n      \"356\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009006\",\n      \"160\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009009\",\n      \"29\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009010\",\n      \"56\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009025\",\n      \"24\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009029\",\n      \"7\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009030\",\n      \"16\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009037\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009046\",\n      \"7\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009047\",\n      \"33\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009049\",\n      \"23\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009051\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009062\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009064\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009066\",\n      \"9\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009072\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009082\",\n      \"10\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009084\",\n      \"14\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009085\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009088\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009089\",\n      \"21\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0009106\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020030\",\n      \"14\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020033\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020037\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020038\",\n      \"25\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020039\",\n      \"24\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020040\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020100\",\n      \"20\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020103\",\n      \"13\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020104\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020124\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020126\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020127\",\n      \"9\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020130\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020135\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020136\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020137\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020139\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020142\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020144\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020147\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0020148\",\n      \"7\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025034\",\n      \"739\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025142\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025181\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025197\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025230\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025257\",\n      \"25\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025281\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025522\",\n      \"7\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025597\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0025615\",\n      \"89\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0030003\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0030026\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0030046\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0030106\",\n      \"8\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0030108\",\n      \"9\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/PO_0030123\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000002\",\n      \"27\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000004\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000006\",\n      \"49\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000007\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000013\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000014\",\n      \"238\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000016\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000029\",\n      \"37\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000030\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000033\",\n      \"26\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000043\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000044\",\n      \"8\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000056\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000059\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000065\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000074\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000087\",\n      \"73\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000115\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000160\",\n      \"16\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000167\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000173\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000175\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000178\",\n      \"674\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000204\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000305\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000310\",\n      \"91\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000317\",\n      \"15\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000323\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000331\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000344\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000358\",\n      \"23\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000369\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000397\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000399\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000400\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000451\",\n      \"11\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000468\",\n      \"640\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000473\",\n      \"49\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000915\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000916\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000922\",\n      \"144\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000939\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000945\",\n      \"15\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000947\",\n      \"10\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000948\",\n      \"147\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000955\",\n      \"234\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000956\",\n      \"69\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000958\",\n      \"10\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000964\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000965\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000966\",\n      \"50\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000970\",\n      \"7\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000972\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000976\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000981\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000989\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000992\",\n      \"48\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000993\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000995\",\n      \"20\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000996\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0000997\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001003\",\n      \"12\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001005\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001007\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001013\",\n      \"43\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001015\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001016\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001040\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001043\",\n      \"21\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001044\",\n      \"5\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001045\",\n      \"8\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001049\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001052\",\n      \"26\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001058\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001066\",\n      \"2\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001068\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001090\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001103\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001107\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001133\",\n      \"4\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001134\",\n      \"79\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001137\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001153\",\n      \"9\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001155\",\n      \"183\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001156\",\n      \"21\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001157\",\n      \"13\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001158\",\n      \"12\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001159\",\n      \"20\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001161\",\n      \"1\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001179\",\n      \"3\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/UBERON_0001225\",\n      \"2\"\n    ],\n    [\n      \"http://purl.o...",
+      "result_chars": 56672,
+      "redacted": []
+    },
+    {
+      "name": "submit_csv",
+      "args": "605 chars of CSV",
+      "duration_s": 0.001,
+      "ok": true,
+      "error": null,
+      "row_count": null,
+      "result": null,
+      "result_chars": null,
+      "redacted": []
+    }
+  ],
+  "metrics": {
+    "tools_used": [
+      "query",
+      "submit_csv"
+    ],
+    "tool_calls": {
+      "query": 16,
+      "submit_csv": 1
+    },
+    "tool_sequence": [
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "submit_csv"
+    ],
+    "total_calls": 17,
+    "queries_run": 16,
+    "queries_ok": 16,
+    "queries_errored": 0,
+    "queries_introspective": 6,
+    "withheld_attempts": {},
+    "leaks_blocked": {},
+    "server_time_s": 150.055,
+    "submitted": true,
+    "blocked": false,
+    "startup_error": null
+  }
+}

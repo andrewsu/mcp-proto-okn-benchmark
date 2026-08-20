@@ -1,0 +1,11 @@
+protein_symbol,protein_IRI,variant_count
+BRCA2,http://purl.uniprot.org/uniprot/O00183,1898
+BRCA1,http://purl.uniprot.org/uniprot/E9PFZ0,1637
+MLH1,http://purl.uniprot.org/uniprot/B4DI13,499
+MSH2,http://purl.uniprot.org/uniprot/B4E2Z2,462
+RUNX1,http://purl.uniprot.org/uniprot/A8MV94,44
+PTEN,http://purl.uniprot.org/uniprot/B2R904,23
+TP53,http://purl.uniprot.org/uniprot/P04637,14
+ATM,http://purl.uniprot.org/uniprot/B2RNX5,11
+APC,http://purl.uniprot.org/uniprot/D3DT03,10
+CDH1,http://purl.uniprot.org/uniprot/A8K1U7,9

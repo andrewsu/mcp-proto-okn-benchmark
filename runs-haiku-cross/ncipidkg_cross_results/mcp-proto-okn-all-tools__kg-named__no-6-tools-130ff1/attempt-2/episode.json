@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 544.47,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've successfully identified and returned the top 10 proteins involved in curated protein-to-protein ubiquitination signaling relationships that carry the most distinct natural sequence variants on record.\n\n**Key findings:**\n- **TP53** dominates with 1,363 variants, far exceeding all others\n- **INSR** (insulin receptor) and **PIK3CA** follow with 82 and 51 variants respectively\n- Several proteins tie at 36 and 31 variants, with alphabetical ordering applied as specified\n- The top 10 proteins range from 27 to 1,363 variants\n\nThe results are ordered by descending variant count, with alphabetical ordering by protein symbol for ties, and full IRIs provided as requested.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

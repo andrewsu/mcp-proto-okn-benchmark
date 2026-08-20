@@ -1,0 +1,72 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX dc:   <http://purl.org/dc/elements/1.1/>\nPREFIX edam: <http://edamontology.org/>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX gl:   <https://purl.org/okn/frink/kg/spoke-genelab/schema/>\n\nSELECT ?symbol ?gene (COUNT(DISTINCT ?assay) AS ?assayCount)\nWHERE {\n  GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> {\n    ?keyEvent dc:title \"Epithelial Mesenchymal Transition\" ;\n              edam:data_1025 ?target .\n    ?target skos:exactMatch ?entrez .\n    FILTER(STRSTARTS(STR(?entrez), \"https://identifiers.org/ncbigene/\"))\n  }\n\n  BIND(IRI(CONCAT(\"http://www.ncbi.nlm.nih.gov/gene/\",\n                  REPLACE(STR(?entrez), \"^.*/ncbigene/\", \"\"))) AS ?gene)\n\n  GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> {\n    ?assay gl:factor_space_1 \"Space Flight\" ;\n           gl:factor_space_2 \"Ground Control\" .\n    ?stmt rdf:subject    ?assay ;\n          rdf:object     ?gene ;\n          gl:adj_p_value ?adjPValue .\n    ?gene gl:symbol ?symbol .\n    FILTER(?adjPValue <= 0.05)\n  }\n}\nGROUP BY ?gene ?symbol\nORDER BY DESC(?assayCount) ASC(?symbol) ASC(?gene)\nLIMIT 10",
+  "answer_key_digest": "fa3cacb874667a5b",
+  "tags": [
+    "biobricks-aopwiki",
+    "spoke-genelab"
+  ],
+  "id": "biobricks-aopwiki_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 7.77,
+  "error": null,
+  "vars": [
+    "symbol",
+    "gene",
+    "assayCount"
+  ],
+  "rows": [
+    {
+      "symbol": "VIM",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/7431",
+      "assayCount": 37
+    },
+    {
+      "symbol": "ZEB1",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/6935",
+      "assayCount": 35
+    },
+    {
+      "symbol": "SNAI1",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/6615",
+      "assayCount": 34
+    },
+    {
+      "symbol": "TWIST1",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/7291",
+      "assayCount": 34
+    },
+    {
+      "symbol": "CYP1B1",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/1545",
+      "assayCount": 33
+    },
+    {
+      "symbol": "FGFR1",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/2260",
+      "assayCount": 33
+    },
+    {
+      "symbol": "S100A4",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/6275",
+      "assayCount": 31
+    },
+    {
+      "symbol": "MET",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/4233",
+      "assayCount": 28
+    },
+    {
+      "symbol": "RHOB",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/388",
+      "assayCount": 28
+    },
+    {
+      "symbol": "SLC22A3",
+      "gene": "http://www.ncbi.nlm.nih.gov/gene/6581",
+      "assayCount": 26
+    }
+  ]
+}

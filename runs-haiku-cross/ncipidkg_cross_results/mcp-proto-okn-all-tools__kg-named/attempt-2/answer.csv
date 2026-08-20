@@ -1,0 +1,11 @@
+protein_symbol,protein_IRI,variant_count
+TP53,http://purl.uniprot.org/uniprot/P04637,1363
+INS,http://purl.uniprot.org/uniprot/P01308,27
+AGT,http://purl.uniprot.org/uniprot/P01019,13
+RANBP2,http://purl.uniprot.org/uniprot/P49792,11
+ESR1,http://purl.uniprot.org/uniprot/P03372,8
+NRIP1,http://purl.uniprot.org/uniprot/P48552,8
+AXIN1,http://purl.uniprot.org/uniprot/O15169,7
+E2F1,http://purl.uniprot.org/uniprot/Q01094,5
+EGR1,http://purl.uniprot.org/uniprot/P18146,4
+CDKN1B,http://purl.uniprot.org/uniprot/P46527,3

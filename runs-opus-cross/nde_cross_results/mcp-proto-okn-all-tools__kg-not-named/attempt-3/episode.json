@@ -1,0 +1,11 @@
+{
+  "id": "nde_cross",
+  "wall_s": 222.08,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted: 8 diseases found by joining NDE dataset health conditions (DOID-identified) with SPOKE compound–treats–disease edges.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 450.29,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the top 10 proteins (by distinct natural variant count) that participate in curated protein-to-protein signaling relationships annotated with \"protein ubiquitination\" (GO_0016567), ordered by variant count descending, then symbol, then IRI.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

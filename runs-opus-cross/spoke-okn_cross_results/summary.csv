@@ -1,0 +1,10 @@
+question,tier,condition,server,tools,kg_hint,attempt,attempts_total,blocked,exact,ordered,f1,queries,tools_called,wall_s,server_s,notes
+spoke-okn_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,1,3,false,true,true,1.0,7,queryx7 get_schemax2 submit_csvx1,145.89,6.18,
+spoke-okn_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,2,3,false,true,true,1.0,7,queryx7 get_schemax2 submit_csvx1,146.23,6.385,
+spoke-okn_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,3,3,false,true,true,1.0,12,queryx12 get_schemax2 submit_csvx1,294.17,8.797,
+spoke-okn_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,1,3,false,true,true,1.0,10,queryx10 get_schemax2 route_queryx1 list_graphsx1 submit_csvx1,162.37,4.631,
+spoke-okn_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,2,3,false,true,true,1.0,10,queryx10 get_schemax3 route_queryx1 list_graphsx1 get_join_strategyx1 submit_csvx1,145.81,7.005,
+spoke-okn_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,3,3,false,true,true,1.0,11,queryx11 route_queryx2 get_schemax2 list_graphsx1 submit_csvx1,311.11,7.484,
+spoke-okn_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,1,3,false,true,true,1.0,17,queryx17 submit_csvx1,383.17,58.176,
+spoke-okn_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,2,3,false,true,true,1.0,12,queryx12 get_join_strategyx1 submit_csvx1,120.23,7.023,
+spoke-okn_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,3,3,false,true,true,1.0,23,queryx16 multi_graph_queryx7 get_join_strategyx1 submit_csvx1,291.27,40.874,

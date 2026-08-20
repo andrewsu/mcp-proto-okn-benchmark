@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 225.17,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "I've successfully completed the analysis. I queried both the prokn and spoke-okn knowledge graphs to identify chemicals that are:\n\n1. **Detected at monitored locations** - using spoke-okn's FOUNDIN_CfL predicate\n2. **Present in a curated compound catalogue** - using prokn's Compound class\n3. **Matched by chemical structure** - using InChIKey as the shared structure identifier\n\n**Results Summary:**\n- I found **8 chemicals** that meet all three criteria (not 10, as only these 8 chemicals detected at locations in spoke-okn have matching records in prokn with molecular weight data)\n- The results are ranked by descending location count\n- Each entry includes the chemical name, complete InChIKey URI, molecular weight, and count of distinct monitored locations\n\nThe top chemical detected is **Toluene** at 5,059 distinct locations, followed by **Ammonia** at 4,763 locations. The data has been saved to CSV format with full IRIs for the structure identifiers.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

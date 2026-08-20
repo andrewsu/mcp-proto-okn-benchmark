@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The twelve questions, across three models</title>
+<style>
+:root { --ink:#0b0b0b; --muted:#52514e; --rule:#e1e0d9; --surface:#fcfcfb; }
+* { box-sizing: border-box; }
+body { margin:0 auto; padding:40px 24px 80px; max-width:1080px; background:#fff;
+  color:var(--ink); font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif; }
+h1 { font-size:2rem; line-height:1.2; margin:0 0 1rem; text-wrap:balance; }
+h2 { font-size:1.4rem; margin:3rem 0 .75rem; padding-top:.5rem; }
+h3 { font-size:1.1rem; margin:2rem 0 .5rem; }
+p { margin:0 0 1rem; }
+hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+a { color:#1c5cab; }
+code { font:0.9em ui-monospace,Menlo,monospace; background:#f4f3ef;
+  padding:.1em .35em; border-radius:3px; }
+pre { background:#f7f6f2; border:1px solid var(--rule); border-radius:4px;
+  padding:.9rem 1rem; overflow-x:auto; margin:0 0 1.25rem; }
+pre code { background:none; padding:0; font-size:.82rem; line-height:1.5;
+  white-space:pre; }
+figure { margin:1.5rem 0 2rem; }
+figure svg { display:block; border:1px solid var(--rule); border-radius:4px;
+  background:var(--surface); }
+figcaption { color:var(--muted); font-size:.875rem; line-height:1.55; margin-top:.7rem; }
+figcaption p { margin:0 0 .55rem; }
+figcaption p:last-child { margin-bottom:0; }
+table { border-collapse:collapse; margin:0 0 1.5rem; font-size:.9rem;
+  font-variant-numeric:tabular-nums; display:block; overflow-x:auto; }
+th,td { border-bottom:1px solid var(--rule); padding:.45rem .8rem; text-align:left;
+  white-space:nowrap; }
+th { font-weight:600; border-bottom:1.5px solid #c3c2b7; }
+ul { margin:0 0 1rem; padding-left:1.3rem; }
+li { margin:0 0 .4rem; }
+@media print { body { max-width:none; padding:0; } figure { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<h1>The twelve questions, across three models</h1>
+<p><a href="SUMMARY.html"><code>SUMMARY.md</code></a> reads the study by arm. This reads it by <strong>question</strong> — which questions discriminate between models, which defeat all of them, and which are carrying the aggregate differences.</p>
+<p>Every figure here is derived from <code>runs-*-cross/conditions/*.json</code> and can be recomputed from <code>summary.csv</code> in the same directories.</p>
+<h2>The matrix</h2>
+<p>Attempts answered exactly, out of 3, as <code>KG named / KG not named / −6 tools</code>:</p>
+<table><thead><tr>
+<th>Question (graph pair)</th>
+<th>Opus 5</th>
+<th>Sonnet 5</th>
+<th>Haiku 4.5</th>
+<th>Total</th>
+</tr></thead><tbody>
+<tr><td><code>spoke-genelab</code> × <code>gene-expression-atlas-okn</code></td><td>3/3/3</td><td>3/2/3</td><td>3/2/1</td><td><strong>23/27</strong></td></tr>
+<tr><td><code>biobricks-aopwiki</code> × <code>spoke-genelab</code></td><td>3/3/3</td><td>3/3/2</td><td>2/2/1</td><td>22/27</td></tr>
+<tr><td><code>nde</code> × <code>spoke-okn</code></td><td>3/3/3</td><td>2/2/3</td><td>2/2/2</td><td>22/27</td></tr>
+<tr><td><code>digcfdekg</code> × <code>rdkg</code></td><td>3/3/3</td><td>3/2/1</td><td>2/1/1</td><td>19/27</td></tr>
+<tr><td><code>oard-kg</code> × <code>biomarkerkg</code></td><td>3/3/3</td><td>3/1/3</td><td>1/0/0</td><td>17/27</td></tr>
+<tr><td><code>pankgraph</code> × <code>prokn</code></td><td>3/3/3</td><td>1/2/3</td><td>1/1/0</td><td>17/27</td></tr>
+<tr><td><code>rdkg</code> × <code>oard-kg</code></td><td>3/3/3</td><td>3/0/2</td><td>1/0/1</td><td>16/27</td></tr>
+<tr><td><code>spoke-okn</code> × <code>digcfdekg</code></td><td>3/3/3</td><td>3/3/1</td><td>0/0/0</td><td>16/27</td></tr>
+<tr><td><code>gene-expression-atlas-okn</code> × <code>pankgraph</code></td><td>3/3/3</td><td>3/2/1</td><td>0/0/0</td><td>15/27</td></tr>
+<tr><td><code>ncipidkg</code> × <code>prokn</code></td><td>3/1/2</td><td>2/1/3</td><td>0/0/1</td><td>13/27</td></tr>
+<tr><td><code>prokn</code> × <code>spoke-okn</code></td><td>3/2/1</td><td>2/1/3</td><td>1/0/0</td><td>13/27</td></tr>
+<tr><td><code>biomarkerkg</code> × <code>biobricks-aopwiki</code></td><td>1/3/2</td><td>1/2/0</td><td>0/0/0</td><td><strong>9/27</strong></td></tr>
+</tbody></table>
+<p>Row totals are out of 27 — three arms × three attempts × three models.</p>
+<h2>What the rows say</h2>
+<p><strong>Opus answers nine of the twelve perfectly, in every arm.</strong> Its entire deficit sits in three questions: <code>ncipidkg</code>, <code>prokn</code> and <code>biomarkerkg</code>. The aggregate figure of 99/108 is not a model that is slightly unreliable everywhere; it is a model that is completely reliable on 75% of the corpus and inconsistent on three questions.</p>
+<p><strong>Haiku scores zero on three questions across all nine of their attempts</strong> — <code>spoke-okn</code>, <code>gene-expression-atlas-okn</code> and <code>biomarkerkg</code>. It is not that these are marginal for Haiku; they are simply out of reach in every condition, which is why the tooling axis has so little to say about it.</p>
+<p><strong><code>biomarkerkg</code> is the corpus's hardest question by a wide margin</strong> — 9/27 against the next worst at 13/27, and the only question Opus fails in its best-equipped arm.</p>
+<h2>What is wrong with <code>biomarkerkg</code></h2>
+<p>Eight of the nine model-arm cells record a diagnosis, and all eight are the same one:</p>
+<pre><code>0/3 columns align; no counterpart for geneSymbol, accession, pathwayCount</code></pre>
+<p><strong>That line is a red herring.</strong> Scoring is denotational: column names are ignored, and the arm that scored 3/3 — Opus with the graph unnamed — submitted the same <code>gene_symbol, protein_accession, pathway_count</code> header as every failing attempt. The message appears whenever an answer names its columns differently, correct or not. The failures are in the values.</p>
+<h3>A polymorphic predicate, and a missing type restriction</h3>
+<p>The question asks for proteins that are "the target of a <strong>key event</strong> in an adverse outcome pathway". The property linking an event to its biological target, <code>edam:data_1025</code>, is asserted on two types — and only one of them is a key event:</p>
+<table><thead><tr>
+<th>Type</th>
+<th><code>data_1025</code> links for IL6</th>
+</tr></thead><tbody>
+<tr><td><code>aop:KeyEvent</code></td><td>18</td></tr>
+<tr><td><code>aop:KeyEventRelationship</code></td><td><strong>43</strong></td></tr>
+</tbody></table>
+<p>A key event relationship is an edge <em>between</em> two key events, not a key event. An agent that anchors on <code>data_1025</code> without restricting the type picks up both, and then reaches AOPs the protein's key events do not belong to.</p>
+<p>That is the entire divergence. Counting distinct AOPs for IL6:</p>
+<table><thead><tr>
+<th>Path</th>
+<th>AOPs</th>
+</tr></thead><tbody>
+<tr><td><code>?aop aop:has_key_event ?ke</code> — what the answer key uses</td><td><strong>52</strong></td></tr>
+<tr><td><code>?ke dcterms:isPartOf ?aop</code> — untyped</td><td>56</td></tr>
+</tbody></table>
+<p>The four extra AOPs are reached <strong>entirely through key event relationships</strong>. <code>has_key_event</code> is self-protecting — all 1,469 of its subjects are of type <code>KeyEvent</code> — whereas <code>dcterms:isPartOf</code> is generic containment and holds for key events, key event relationships and stressors alike.</p>
+<p>The two Opus attempts differ by exactly one line: the passing query has <code>?ke a aop:KeyEvent</code>, the failing one does not.</p>
+<p><strong>The answer key is correct and the prose is already specific.</strong> This is not an ambiguous question; it is a trap in the data modelling, and the benchmark caught three models falling into it. Refining the prose to warn about the predicate would mean describing the schema in the prompt, which is the exploration the benchmark exists to measure.</p>
+<h3>The agent's error compounded it</h3>
+<p>Opus's failing attempt ranked candidates with the untyped <code>isPartOf</code> path (IL6 = 56), pruned to the top 13 on that ranking, then re-ran with <code>has_*</code> and got IL6 = 52 — the key's number. But <code>CTSB</code> and <code>SREBF1</code>, which place 9th and 10th under the correct relation, had already been eliminated by the wrong-metric prune. It then submitted the earlier table anyway.</p>
+<p>So the recorded failure is a type-restriction error, followed by filter-then-verify on the wrong metric, followed by submitting a superseded result. All three are agent failures, and all three are the kind this benchmark is meant to surface.</p>
+<h2>What the columns do not say</h2>
+<p><strong>Per-question cells are three attempts.</strong> A single cell moving from 3/3 to 1/3 is one or two episodes. Individual flips should not be read as effects; only the row and column patterns are worth much.</p>
+<p>The clearest example is Opus on <code>biomarkerkg</code>: 1/3 with the graph named against 3/3 without it, which looks like an inversion — naming the graph making things worse. The per-attempt F1 values are all-or-nothing (<code>1.0, 0.0, 0.0</code> against <code>1.0, 1.0, 1.0</code>), so this is a binary flip on a question that is unstable for everyone, not evidence that the hint hurts.</p>
+<p><strong>Difficulty is only loosely shared across models.</strong> Ranking the twelve questions by total score within each model and correlating the rankings gives Spearman ρ of 0.43 (Opus~Sonnet), 0.31 (Opus~Haiku) and 0.46 (Sonnet~Haiku). Those are positive but weak, and at n = 12 the confidence interval is wide enough that they should be read as "the models do not obviously agree on what is hard" rather than as a measured degree of agreement.</p>
+<p>The one thing all three agree on is the bottom: <code>biomarkerkg</code> is each model's worst question. The top is less clean — <code>biobricks-aopwiki</code> is in every model's best three, but Opus ties nine questions at a perfect 9/9, so it has no meaningful ranking at the top to compare.</p>
+<h2>Reproducing this table</h2>
+<pre><code>from pathlib import Path
+from okn_benchmark.report import load_conditions
+
+for label, root in (
+    ("Opus", "runs-opus-cross"),
+    ("Sonnet", "runs-sonnet-cross"),
+    ("Haiku", "runs-haiku-cross"),
+):
+    for c in load_conditions(Path(root)):
+        for q in c["questions"]:
+            n = sum(1 for a in q["attempts"] if a.get("ordered_exact"))
+            print(label, c["_dir"], q["id"], f"{n}/3")</code></pre>
+<p><code>ordered_exact</code> is the stricter of the two match criteria — right rows <em>and</em> right order. Across this study it differs from <code>exact</code> on 3 of 324 attempts — one Sonnet, two Haiku — each a case where the right rows came back in the wrong order.</p>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "id": "biobricks-aopwiki_cross",
+  "wall_s": 345.97,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've successfully analyzed the data and submitted the results. \n\nTo summarize what I found:\n1. Located the \"Epithelial Mesenchymal Transition\" key event (KE 1457) in the biobricks-aopwiki graph\n2. Identified its 27 target human genes\n3. Queried the spoke-genelab graph for spaceflight vs. ground control assays where these genes showed differential expression (adjusted p-value ≤ 0.05)\n4. Counted distinct assays for each gene and ranked them\n\nThe top 10 genes by number of spaceflight-vs-ground-control assays reporting differential expression are:\n- **VIM** (37 assays) - Vimentin, a key mesenchymal marker\n- **ZEB1** (35 assays) - A critical EMT transcription factor\n- **SNAI1** (34 assays) - Snail family transcription factor \n- **TWIST1** (34 assays) - Another important EMT transcription factor\n- **CYP1B1** (33 assays)\n- **FGFR1** (33 assays)\n- **S100A4** (31 assays)\n- **MET** (28 assays)\n- **RHOB** (28 assays)\n- **SLC22A3** (26 assays)\n\nResults saved with full NCBI gene IRIs as requested.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

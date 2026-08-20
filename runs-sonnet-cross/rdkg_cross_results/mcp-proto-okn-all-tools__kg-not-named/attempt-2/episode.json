@@ -1,0 +1,11 @@
+{
+  "id": "rdkg_cross",
+  "wall_s": 158.33,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the top 10 Fabry disease phenotypes ranked by total sample size, each with their phenotype IRI, total sample size, and log odds ratio from the supporting EHR co-occurrence study.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

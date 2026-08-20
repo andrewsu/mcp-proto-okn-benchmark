@@ -1,0 +1,11 @@
+{
+  "id": "spoke-okn_cross",
+  "wall_s": 162.37,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-opus-5",
+  "result_text": "Submitted. The 10 highest-weighted gene→trait associations (digcfdekg) for genes linked to cardiomyopathy (spoke-okn, DOID:0050700), joined on NCBI Gene IRIs.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

@@ -1,0 +1,11 @@
+gene_symbol,gene_iri,log2_fold_change,adjusted_p_value,direction_in_beta_cells
+EREG,https://www.ncbi.nlm.nih.gov/gene/2069,3.8,1.66262e-07,Upregulated in T1D
+DAAM1,https://www.ncbi.nlm.nih.gov/gene/23002,3.7,3.91812e-54,Upregulated in T1D
+BIRC3,https://www.ncbi.nlm.nih.gov/gene/330,3.6,1.13689e-21,Upregulated in T1D
+LEO1,https://www.ncbi.nlm.nih.gov/gene/123169,3.5,5.90997e-32,Upregulated in T1D
+PDCD4,https://www.ncbi.nlm.nih.gov/gene/27250,3.5,2.26589e-53,Upregulated in T1D
+PIK3R1,https://www.ncbi.nlm.nih.gov/gene/5295,3.5,1.72355e-48,Upregulated in T1D
+ARL13B,https://www.ncbi.nlm.nih.gov/gene/200894,3.2,2.80125e-27,Upregulated in T1D
+ACSL4,https://www.ncbi.nlm.nih.gov/gene/2182,3.0,7.20825e-39,Upregulated in T1D
+GBP1,https://www.ncbi.nlm.nih.gov/gene/2633,2.0,3.08032e-09,Upregulated in T1D
+STAT1,https://www.ncbi.nlm.nih.gov/gene/6772,1.2,1.38822e-07,Upregulated in T1D

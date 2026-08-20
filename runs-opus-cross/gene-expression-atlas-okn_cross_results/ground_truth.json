@@ -1,0 +1,94 @@
+{
+  "endpoint": "https://apps.okn.us/federation/sparql",
+  "engine": "QLever",
+  "answer_key": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX bl:   <https://w3id.org/biolink/vocab/>\nPREFIX obo:  <http://purl.obolibrary.org/obo/>\nPREFIX pk:   <https://purl.org/okn/frink/kg/pankgraph/schema/>\nPREFIX wobd: <http://purl.org/okn/wobd/>\n\nSELECT DISTINCT ?symbol ?atlasGene ?log2fc ?adjPValue ?isletDirection\nWHERE {\n  # Anchor on the single study. It has exactly one assay, so there is one differential-expression\n  # result per gene and the row grain is unambiguous without any aggregation.\n  #\n  # This item deliberately carries NO cross-graph count. Two earlier versions ranked by a\n  # \"count of things in the other graph\" and both failed blind runs on the counted unit\n  # (association records vs assays). The ranking key here is the study's own log2 fold change,\n  # and the partner graph contributes a categorical label instead of a number.\n  GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> {\n    ?study bl:name \"E-MTAB-5477\" ;\n           bl:has_output ?assay .\n    ?assoc bl:subject       ?assay ;\n           bl:object        ?atlasGene ;\n           wobd:log2fc      ?log2fc ;\n           wobd:adj_p_value ?adjPValue .\n    ?atlasGene bl:id ?ensembl .\n    FILTER(?adjPValue <= 0.05)\n  }\n\n  # Read the bare accession off bl:id rather than matching gene node IRIs. This graph mints gene\n  # nodes under two IRI forms and hangs its fold-change statements off the NCBI-form node, so a\n  # node-IRI join reaches the gene catalogue and almost none of the expression data.\n  BIND(IRI(CONCAT(\"http://identifiers.org/ensembl/\", ?ensembl)) AS ?gene)\n\n  # CL_0000169 = type B pancreatic cell (beta cell). The direction label is the partner graph's\n  # entire contribution and it varies across the answer (both up and down appear in the top 10),\n  # so the second graph is a real join and not a constant lookup.\n  #\n  # The symbol comes from the partner graph, which carries exactly one label per gene node. The\n  # atlas side has alias symbols (23 of this study's 600 genes carry two), which would split a\n  # gene across two rows.\n  #\n  # The RETURNED IRI is the atlas's own gene node (?atlasGene), not the accession IRI built for\n  # the join. The gene exists as a node in both graphs under different IRIs, so \"gene IRI\" alone\n  # was ambiguous -- two independent solvers on two different clients both flagged it and both\n  # returned the atlas node. The prose now says \"the gene IRI that the study's own results point\n  # at\". Grain is unaffected: 600 results, 600 atlas nodes, 600 accessions, 600 symbols.\n  GRAPH <https://purl.org/okn/frink/kg/pankgraph> {\n    ?stmt rdf:subject ?gene ;\n          rdf:object  obo:CL_0000169 ;\n          pk:UpOrDownRegulation ?isletDirection .\n    ?gene rdfs:label ?symbol .\n  }\n}\nORDER BY DESC(?log2fc) ASC(?symbol) ASC(?atlasGene)\nLIMIT 10",
+  "answer_key_digest": "cdfa8d23892a50c7",
+  "tags": [
+    "gene-expression-atlas-okn",
+    "pankgraph"
+  ],
+  "id": "gene-expression-atlas-okn_cross",
+  "ok": true,
+  "row_count": 10,
+  "elapsed_s": 9.69,
+  "error": null,
+  "vars": [
+    "symbol",
+    "atlasGene",
+    "log2fc",
+    "adjPValue",
+    "isletDirection"
+  ],
+  "rows": [
+    {
+      "symbol": "INHBA",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/3624",
+      "log2fc": 4.9,
+      "adjPValue": 4.19287e-14,
+      "isletDirection": "Upregulated in T1D"
+    },
+    {
+      "symbol": "JADE1",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/79960",
+      "log2fc": 3.4,
+      "adjPValue": 3.31651e-57,
+      "isletDirection": "Upregulated in T1D"
+    },
+    {
+      "symbol": "ZNF608",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/57507",
+      "log2fc": 3.4,
+      "adjPValue": 8.22151e-65,
+      "isletDirection": "Upregulated in T1D"
+    },
+    {
+      "symbol": "HIVEP1",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/3096",
+      "log2fc": 3.3,
+      "adjPValue": 5.98667e-32,
+      "isletDirection": "Upregulated in T1D"
+    },
+    {
+      "symbol": "PNN",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/5411",
+      "log2fc": 3.3,
+      "adjPValue": 7.64673e-24,
+      "isletDirection": "Downregulated in T1D"
+    },
+    {
+      "symbol": "RNF6",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/6049",
+      "log2fc": 3.3,
+      "adjPValue": 5.42567e-27,
+      "isletDirection": "Downregulated in T1D"
+    },
+    {
+      "symbol": "CTTNBP2NL",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/55917",
+      "log2fc": 3.2,
+      "adjPValue": 1.89717e-40,
+      "isletDirection": "Upregulated in T1D"
+    },
+    {
+      "symbol": "MAML2",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/84441",
+      "log2fc": 3.2,
+      "adjPValue": 3.26593e-37,
+      "isletDirection": "Downregulated in T1D"
+    },
+    {
+      "symbol": "ONECUT2",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/9480",
+      "log2fc": 3.1,
+      "adjPValue": 7.83287e-30,
+      "isletDirection": "Upregulated in T1D"
+    },
+    {
+      "symbol": "ZC3H12C",
+      "atlasGene": "https://www.ncbi.nlm.nih.gov/gene/85463",
+      "log2fc": 3.1,
+      "adjPValue": 9.09257e-47,
+      "isletDirection": "Upregulated in T1D"
+    }
+  ]
+}

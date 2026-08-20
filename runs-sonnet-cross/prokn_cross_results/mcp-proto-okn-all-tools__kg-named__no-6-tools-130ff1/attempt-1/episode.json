@@ -1,0 +1,11 @@
+{
+  "id": "prokn_cross",
+  "wall_s": 898.02,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the 10 chemicals detected at the most distinct monitored locations (from spoke-okn's ChemicalEntity/FOUNDIN_CfL location data) that also have matching InChIKey structure identifiers in prokn's curated ChEMBL compound catalogue (providing molecular weight via MI_2025).",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

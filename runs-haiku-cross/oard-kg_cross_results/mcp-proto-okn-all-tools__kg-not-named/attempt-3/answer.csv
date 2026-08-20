@@ -1,0 +1,11 @@
+disease_name,disease_iri,biomarker_count,phenotypic_feature_count
+Obesity,https://biohealthkg.proto-okn.net/kg/node/C0028754,595,67
+COVID-19,https://biohealthkg.proto-okn.net/kg/node/C5203670,570,81
+Malignant neoplasm of breast,https://biohealthkg.proto-okn.net/kg/node/C0006142,558,67
+Alzheimer's Disease,https://biohealthkg.proto-okn.net/kg/node/C0002395,541,96
+Diabetes,https://biohealthkg.proto-okn.net/kg/node/C0011847,541,65
+Tuberculosis,https://biohealthkg.proto-okn.net/kg/node/C0041296,513,69
+Hypertensive disease,https://biohealthkg.proto-okn.net/kg/node/C0020538,493,92
+Rheumatoid Arthritis,https://biohealthkg.proto-okn.net/kg/node/C0003873,485,48
+Diabetes Mellitus, Non-Insulin-Dependent,https://biohealthkg.proto-okn.net/kg/node/C0011860,468,34
+Malignant neoplasm of lung,https://biohealthkg.proto-okn.net/kg/node/C0242379,467,37

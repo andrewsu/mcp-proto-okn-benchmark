@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 390.66,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "Submitted the CSV with the 10 proteins participating in curated protein-to-protein signaling relationships annotated with protein ubiquitination (GO_0016567) in ncipidkg, ranked by their distinct natural sequence variant counts from prokn:\n\n1. **TP53** (P04637) – 1363 variants\n2. **INSR** (P06213) – 82 variants\n3. **PIK3CA** (P42336) – 51 variants\n4. **TERT** (O14746) – 37 variants\n5. **IL2RG** (P31785) – 36 variants\n6. **CD40LG** (P29965) – 35 variants\n7. **MTOR** (P42345) – 31 variants\n8. **WAS** (P42768) – 31 variants\n9. **ATR** (Q13535) – 21 variants\n10. **TGFBR1** (P36897) – 21 variants",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

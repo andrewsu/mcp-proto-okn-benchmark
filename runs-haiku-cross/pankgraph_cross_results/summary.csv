@@ -1,0 +1,10 @@
+question,tier,condition,server,tools,kg_hint,attempt,attempts_total,blocked,exact,ordered,f1,queries,tools_called,wall_s,server_s,notes
+pankgraph_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,1,3,false,false,false,0.0,11,queryx11 get_schemax2,900.04,6.349,agent timed out after 900.0s
+pankgraph_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,2,3,false,true,true,1.0,26,queryx26 get_schemax2 submit_csvx1,128.15,12.797,
+pankgraph_cross,cross,mcp-proto-okn-all-tools__kg-named,mcp-proto-okn,all,tags,3,3,false,false,false,0.0,7,queryx7 get_schemax2,900.02,2.626,agent timed out after 900.0s
+pankgraph_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,1,3,false,false,false,0.0,27,queryx26 get_schemax4 list_graphsx2 route_queryx1 multi_graph_queryx1 submit_csvx1,239.44,78.778,"0/3 columns align; no counterpart for processName, process, proteinCount; rows still differ on the remaining 0"
+pankgraph_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,2,3,false,true,true,1.0,16,queryx16 get_schemax8 list_graphsx1 submit_csvx1,120.11,10.217,
+pankgraph_cross,cross,mcp-proto-okn-all-tools__kg-not-named,mcp-proto-okn,all,none,3,3,false,false,false,0.0,9,queryx9 get_schemax5 list_graphsx2 submit_csvx1,155.27,28.158,"0/3 columns align; no counterpart for processName, process, proteinCount; rows still differ on the remaining 0"
+pankgraph_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,1,3,false,false,false,0.0,34,multi_graph_queryx34,900.02,218.805,agent timed out after 900.0s
+pankgraph_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,2,3,false,false,false,0.0,4,queryx4,900.04,14.137,agent timed out after 900.0s
+pankgraph_cross,cross,mcp-proto-okn-all-tools__kg-named__no-6-tools-130ff1,mcp-proto-okn,all -6,tags,3,3,false,false,false,0.0,4,queryx4,900.02,12.221,agent timed out after 900.0s

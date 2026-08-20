@@ -1,0 +1,11 @@
+{
+  "id": "biobricks-aopwiki_cross",
+  "wall_s": 159.02,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Completed! I have identified the key event \"Epithelial Mesenchymal Transition\" from the biobricks-aopwiki graph and extracted its 27 human gene targets. Then I queried the spoke-genelab graph to count distinct assays where:\n- First experimental group = \"Space Flight\"\n- Second experimental group = \"Ground Control\"  \n- Adjusted p-value ≤ 0.05\n\nThe top 10 genes by assay count have been submitted as a CSV with full IRIs.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

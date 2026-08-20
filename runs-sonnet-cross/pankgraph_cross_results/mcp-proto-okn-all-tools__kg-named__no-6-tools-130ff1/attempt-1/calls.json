@@ -1,0 +1,199 @@
+{
+  "calls": [
+    {
+      "name": "get_join_strategy",
+      "args": "{\"graph_a\": \"pankgraph\", \"graph_b\": \"prokn\"}",
+      "duration_s": 0.007,
+      "ok": true,
+      "error": null,
+      "row_count": null,
+      "result": "{\n  \"can_join\": false,\n  \"common_identifiers\": [],\n  \"strategy\": \"No shared identifier namespaces found between pankgraph and prokn.\",\n  \"graph_a\": \"pankgraph\",\n  \"graph_b\": \"prokn\"\n}",
+      "result_chars": 183,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"graph_name\": \"pankgraph\", \"query_string\": \"SELECT ?s ?p ?o WHERE { ?s ?p ?o . FILTER(CONTAINS(LCASE(STR(?o)), \\\"gck\\\")) } LIMIT 20\"}",
+      "duration_s": 30.239,
+      "ok": true,
+      "error": null,
+      "row_count": null,
+      "result": "{\n  \"graph_name\": \"pankgraph\",\n  \"error\": \"Query execution failed: HTTP Error 429: Too Many Requests\\n\\n⚠️  Query uses LIMIT 20 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?p)\",\n  \"query\": \"SELECT ?s ?p ?o FROM <https://purl.org/okn/frink/kg/pankgraph>\\nWHERE { ?s ?p ?o . FILTER(CONTAINS(LCASE(STR(?o)), \\\"gck\\\")) } LIMIT 20\"\n}",
+      "result_chars": 382,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"graph_name\": \"pankgraph\", \"query_string\": \"SELECT ?s ?p ?o WHERE { ?s ?p ?o . FILTER(CONTAINS(LCASE(STR(?o)), \\\"gck\\\")) } LIMIT 20\"}",
+      "duration_s": 30.417,
+      "ok": true,
+      "error": null,
+      "row_count": null,
+      "result": "{\n  \"graph_name\": \"pankgraph\",\n  \"error\": \"Query execution failed: HTTP Error 429: Too Many Requests\\n\\n⚠️  Query uses LIMIT 20 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?p)\",\n  \"query\": \"SELECT ?s ?p ?o FROM <https://purl.org/okn/frink/kg/pankgraph>\\nWHERE { ?s ?p ?o . FILTER(CONTAINS(LCASE(STR(?o)), \\\"gck\\\")) } LIMIT 20\"\n}",
+      "result_chars": 382,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"graph_name\": \"pankgraph\", \"query_string\": \"SELECT ?s ?p ?o WHERE { ?s ?p ?o . FILTER(CONTAINS(LCASE(STR(?o)), \\\"gck\\\")) } LIMIT 20\"}",
+      "duration_s": 30.42,
+      "ok": true,
+      "error": null,
+      "row_count": null,
+      "result": "{\n  \"graph_name\": \"pankgraph\",\n  \"error\": \"Query execution failed: HTTP Error 429: Too Many Requests\\n\\n⚠️  Query uses LIMIT 20 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?p)\",\n  \"query\": \"SELECT ?s ?p ?o FROM <https://purl.org/okn/frink/kg/pankgraph>\\nWHERE { ?s ?p ?o . FILTER(CONTAINS(LCASE(STR(?o)), \\\"gck\\\")) } LIMIT 20\"\n}",
+      "result_chars": 382,
+      "redacted": []
+    },
+    {
+      "name": "lookup_uri",
+      "args": "{\"label\": \"glucokinase\"}",
+      "duration_s": 30.366,
+      "ok": true,
+      "error": null,
+      "row_count": null,
+      "result": "{\n  \"query_label\": \"glucokinase\",\n  \"match_count\": 0,\n  \"matches\": [],\n  \"error\": \"Lookup failed: HTTP Error 429: Too Many Requests\"\n}",
+      "result_chars": 134,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"graph_name\": \"pankgraph\", \"query_string\": \"SELECT ?s ?p ?o WHERE { ?s ?p ?o . FILTER(CONTAINS(LCASE(STR(?o)), \\\"gck\\\")) } LIMIT 20\"}",
+      "duration_s": 23.835,
+      "ok": true,
+      "error": null,
+      "row_count": 20,
+      "result": "{\n  \"graph_name\": \"pankgraph\",\n  \"columns\": [\n    \"s\",\n    \"p\",\n    \"o\"\n  ],\n  \"data\": [\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/node/78876\",\n      \"https://schema.org/abstract\",\n      \"AIMS/HYPOTHESIS: Acute hyperglycaemia stimulates pancreatic beta cell proliferation in the mouse whereas chronic hyperglycaemia appears to be toxic. We hypothesise that this toxic effect is mediated by increased beta cell workload, unrelated to hyperglycaemia per se. METHODS: To test this hypothesis, we developed a novel mouse model of cell-autonomous increased beta cell glycolytic flux caused by a conditional heterozygous beta cell-specific mutation that activates glucokinase (GCK), mimicking key aspects of the rare human genetic disease GCK-congenital hyperinsulinism. RESULTS: In the mutant mice, we observed random and fasting hypoglycaemia (random 4.5-5.4 mmol/l and fasting 3.6 mmol/l) that persisted for 15 months. GCK activation led to increased beta cell proliferation as measured by Ki67 expression (2.7% vs 1.5%, mutant and wild-type (WT), respectively, p < 0.01) that resulted in a 62% increase in beta cell mass in young mice. However, by 8 months of age, mutant mice developed impaired glucose tolerance, which was associated with decreased absolute beta cell mass from 2.9 mg at 1.5 months to 1.8 mg at 8 months of age, with preservation of individual beta cell function. Impaired glucose tolerance was further exacerbated by a high-fat/high-sucrose diet (AUC 1796 vs 966 mmol/l x min, mutant and WT, respectively, p < 0.05). Activation of GCK was associated with an increased DNA damage response and an elevated expression of Chop, suggesting metabolic stress as a contributor to beta cell death. CONCLUSIONS/INTERPRETATION: We propose that increased workload-driven biphasic beta cell dynamics contribute to decreased beta cell function observed in long-standing congenital hyperinsulinism and type 2 diabetes.\"\n    ],\n    [\n      \"http://identifiers.org/ensembl/ENSG00000106633\",\n      \"http://www.w3.org/2000/01/rdf-schema#label\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/1334061\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/1340896\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/429278\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/657412\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/670672\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/672925\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/675550\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/686695\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/776200\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/823187\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/824942\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/877790\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/480591\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_b\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/509565\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_b\",\n      \"GCK\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/824233\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_b\",\n      \"GCK\"\n    ],\n    [\n      \"http://identifiers.org/ensembl/ENSG00000084734\",\n      \"http://www.w3.org/2000/01/rdf-schema#label\",\n      \"GCKR\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/480591\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCKR\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/relationship/675551\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/official_symbol_interactor_a\",\n      \"GCKR\"\n    ]\n  ],\n  \"count\": 20,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 20 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?p)\",\n    \"suggested_order\": \"ORDER BY DESC(?p)\",\n    \"limit_value\": 20,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 5749,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"graph_name\": \"pankgraph\", \"query_string\": \"SELECT DISTINCT ?p WHERE { <http://identifiers.org/ensembl/ENSG00000106633> ?p ?o } LIMIT 100\"}",
+      "duration_s": 0.439,
+      "ok": true,
+      "error": null,
+      "row_count": 17,
+      "result": "{\n  \"graph_name\": \"pankgraph\",\n  \"columns\": [\n    \"p\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.org/dc/terms/source\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#comment\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#label\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#seeAlso\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/chr\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/data_version\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/end_loc\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/GC_percentage\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gencode_annotation\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/id_version\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/start_loc\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/strand\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/type\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/expressed_in\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/functional_association\"\n    ],\n    [\n      \"https://w3id.org/biolink/vocab/interacts_with\"\n    ]\n  ],\n  \"count\": 17,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 100 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: \",\n    \"suggested_order\": \"\",\n    \"limit_value\": 100,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 1761,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"graph_name\": \"pankgraph\", \"query_string\": \"SELECT ?o ?type ?label WHERE { <http://identifiers.org/ensembl/ENSG00000106633> <https://w3id.org/biolink/vocab/functional_association> ?o . OPTIONAL { ?o a ?type } OPTIONAL { ?o <http://www.w3.org/2000/01/rdf-schema#label> ?label } } LIMIT 50\"}",
+      "duration_s": 1.51,
+      "ok": true,
+      "error": null,
+      "row_count": 50,
+      "result": "{\n  \"graph_name\": \"pankgraph\",\n  \"columns\": [\n    \"o\",\n    \"type\",\n    \"label\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.obolibrary.org/obo/GO_0001678\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0001678\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0001678\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0004340\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0004340\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0004340\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0004396\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0004396\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0004396\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005515\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005515\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005515\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005524\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005524\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005524\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005536\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005536\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005536\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005634\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005634\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005634\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005654\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005654\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005654\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005737\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005737\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005737\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005739\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005739\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005739\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005829\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005829\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005829\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005975\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005975\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005975\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006006\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006006\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006006\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006007\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006007\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006007\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006096\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006096\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006096\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006110\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006110\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006110\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006739\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\",\n      \"\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006739\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\",\n      \"\"\n    ]\n  ],\n  \"count\": 50,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 50 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?type)\",\n    \"suggested_order\": \"ORDER BY DESC(?type)\",\n    \"limit_value\": 50,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 7303,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"graph_name\": \"pankgraph\", \"query_string\": \"SELECT ?p ?o WHERE { <http://purl.obolibrary.org/obo/GO_0006006> ?p ?o } LIMIT 50\"}",
+      "duration_s": 1.439,
+      "ok": true,
+      "error": null,
+      "row_count": 25,
+      "result": "{\n  \"graph_name\": \"pankgraph\",\n  \"columns\": [\n    \"p\",\n    \"o\"\n  ],\n  \"data\": [\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#seeAlso\",\n      \"https://www.ebi.ac.uk/QuickGO/term/GO:0006006\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/data_version\",\n      \"GRCh38.p14\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#seeAlso\",\n      \"https://www.ebi.ac.uk/QuickGO/term/GO:0006007\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/data_version\",\n      \"GRCh38.p14\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#seeAlso\",\n      \"https://www.ebi.ac.uk/QuickGO/term/GO:0006094\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/data_version\",\n      \"GRCh38.p14\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#seeAlso\",\n      \"https://www.ebi.ac.uk/QuickGO/term/GO:0019661\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/data_version\",\n      \"GRCh38.p14\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/gene_ontology\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/go\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://w3id.org/biolink/vocab/OntologyClass\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#seeAlso\",\n      \"https://www.ebi.ac.uk/QuickGO/term/GO:0061621\"\n    ],\n    [\n      \"https://purl.org/okn/frink/kg/pankgraph/schema/data_version\",\n      \"GRCh38.p14\"\n    ]\n  ],\n  \"count\": 25,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 50 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?o)\",\n    \"suggested_order\": \"ORDER BY DESC(?o)\",\n    \"limit_value\": 50,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  },\n  \"ontology_expansion\": {\n    \"expanded\": true,\n    \"original_uris\": [\n      \"http://purl.obolibrary.org/obo/GO_0006006\"\n    ],\n    \"expanded_uris\": {\n      \"http://purl.obolibrary.org/obo/GO_0006006\": 16\n    },\n    \"total_concepts\": 16,\n    \"batched\": false,\n    \"num_batches\": 1,\n    \"max_values_per_batch\": 20\n  }\n}",
+      "result_chars": 3952,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"pankgraph\", \"query_string\": \"SELECT DISTINCT ?o WHERE { <http://identifiers.org/ensembl/ENSG00000106633> <https://w3id.org/biolink/vocab/functional_association> ?o }\"}",
+      "duration_s": 0.194,
+      "ok": true,
+      "error": null,
+      "row_count": 37,
+      "result": "{\n  \"graph_name\": \"pankgraph\",\n  \"columns\": [\n    \"o\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.obolibrary.org/obo/GO_0001678\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0004340\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0004396\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005515\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005524\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005536\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005634\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005654\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005737\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005739\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005829\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005975\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006006\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006007\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006096\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006110\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006739\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0008865\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0009749\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0016301\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0016773\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0019158\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0019318\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0032024\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0032869\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0042593\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0043266\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0044320\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0045721\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0045725\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0046835\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0050796\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0051156\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0061621\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0070509\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0141089\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_1901135\"\n    ]\n  ],\n  \"count\": 37,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 2647,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"prokn\", \"query_string\": \"SELECT ?p ?o WHERE { <http://purl.obolibrary.org/obo/GO_0006006> ?p ?o } LIMIT 50\"}",
+      "duration_s": 0.415,
+      "ok": true,
+      "error": null,
+      "row_count": 6,
+      "result": "{\n  \"graph_name\": \"prokn\",\n  \"columns\": [\n    \"p\",\n    \"o\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.org/dc/terms/source\",\n      \"GO\"\n    ],\n    [\n      \"http://schema.org/identifier\",\n      \"http://purl.obolibrary.org/obo/GO_0006006\"\n    ],\n    [\n      \"http://www.geneontology.org/formats/oboInOwl#hasOBONamespace\",\n      \"Biological Process\"\n    ],\n    [\n      \"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\n      \"https://research.bioinformatics.udel.edu/ProKN/rdf/GOTerm\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#label\",\n      \"glucose metabolic process\"\n    ],\n    [\n      \"http://www.w3.org/2000/01/rdf-schema#subClassOf\",\n      \"http://purl.obolibrary.org/obo/GO_0019318\"\n    ]\n  ],\n  \"count\": 6,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 50 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?o)\",\n    \"suggested_order\": \"ORDER BY DESC(?o)\",\n    \"limit_value\": 50,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 1200,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"prokn\", \"query_string\": \"SELECT ?s ?p WHERE { ?s ?p <http://purl.obolibrary.org/obo/GO_0006006> } LIMIT 20\"}",
+      "duration_s": 0.272,
+      "ok": true,
+      "error": null,
+      "row_count": 20,
+      "result": "{\n  \"graph_name\": \"prokn\",\n  \"columns\": [\n    \"s\",\n    \"p\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006006\",\n      \"http://schema.org/identifier\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006007\",\n      \"http://www.w3.org/2000/01/rdf-schema#subClassOf\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006094\",\n      \"http://www.w3.org/2000/01/rdf-schema#subClassOf\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0019574\",\n      \"http://www.w3.org/2000/01/rdf-schema#subClassOf\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_1902924\",\n      \"http://www.w3.org/2000/01/rdf-schema#subClassOf\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/O14556\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/O43826\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/O95479\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P00973\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P01308\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P01344\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P04406\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P05090\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P08559\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P10253\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P10515\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P11177\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P11413\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P22415\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ],\n    [\n      \"http://purl.uniprot.org/uniprot/P29803\",\n      \"http://purl.obolibrary.org/obo/RO_0002331\"\n    ]\n  ],\n  \"count\": 20,\n  \"query_analysis\": {\n    \"warning\": \"⚠️  Query uses LIMIT 20 without ORDER BY. This returns arbitrary results, not the 'top N'. Consider adding: ORDER BY DESC(?p)\",\n    \"suggested_order\": \"ORDER BY DESC(?p)\",\n    \"limit_value\": 20,\n    \"schema_warnings\": [\n      {\n        \"type\": \"schema_not_fetched\",\n        \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n      }\n    ]\n  }\n}",
+      "result_chars": 2816,
+      "redacted": []
+    },
+    {
+      "name": "query",
+      "args": "{\"auto_expand_descendants\": false, \"graph_name\": \"prokn\", \"query_string\": \"SELECT ?go ?label (COUNT(DISTINCT ?protein) AS ?cnt) WHERE {\\n  VALUES ?go { <http://purl.obolibrary.org/obo/GO_0001678> <http://purl.obolibrary.org/obo/GO_0004340> <http://purl.obolibrary.org/obo/GO_0004396> <http://purl.obolibrary.org/obo/GO_0005515> <http://purl.obolibrary.org/obo/GO_0005524> <http://purl.obolibrary.org/obo/GO_0005536> <http://purl.obolibrary.org/obo/GO_0005634> <http://purl.obolibrary.org/obo/GO_0005654> <http://purl.obolibrary.org/obo/GO_0005737> <http://purl.obolibrary.org/obo/GO_0005739> <http://purl.obolibrary.org/obo/GO_0005829> <http://purl.obolibrary.org/obo/GO_0005975> <http://purl.obolibrary.org/obo/GO_0006006> <http://purl.obolibrary.org/obo/GO_0006007> <http://purl.obolibrary.org/obo/GO_0006096> <http://purl.obolibrary.org/obo/GO_0006110> <http://purl.obolibrary.org/obo/GO_0006739> <http://purl.obolibrary.org/obo/GO_0008865> <http://purl.obolibrary.org/obo/GO_0009749> <http://purl.obolibrary.org/obo/GO_0016301> <http://purl.obolibrary.org/obo/GO_0016773> <http://purl.obolibrary.org/obo/GO_0019158> <http://purl.obolibrary.org/obo/GO_0019318> <http://purl.obolibrary.org/obo/GO_0032024> <http://purl.obolibrary.org/obo/GO_0032869> <http://purl.obolibrary.org/obo/GO_0042593> <http://purl.obolibrary.org/obo/GO_0043266> <http://purl.obolibrary.org/obo/GO_0044320> <http://purl.obolibrary.org/obo/GO_0045721> <http://purl.obolibrary.org/obo/GO_0045725> <http://purl.obolibrary.org/obo/GO_0046835> <http://purl.obolibrary.org/obo/GO_0050796> <http://purl.obolibrary.org/obo/GO_0051156> <http://purl.obolibrary.org/obo/GO_0061621> <http://purl.obolibrary.org/obo/GO_0070509> <http://purl.obolibrary.org/obo/GO_0141089> <http://purl.obolibrary.org/obo/GO_1901135> }\\n  ?go <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> \\\"Biological Process\\\" .\\n  ?go <http://www.w3.org/2000/01/rdf-schema#label> ?label .\\n  ?protein <http://purl.obolibrary.org/obo/RO_0002331> ?go .\\n} GROUP BY ?go ?label ORDER BY DESC(?cnt) ?label ?go\"}",
+      "duration_s": 0.347,
+      "ok": true,
+      "error": null,
+      "row_count": 22,
+      "result": "{\n  \"graph_name\": \"prokn\",\n  \"columns\": [\n    \"go\",\n    \"label\",\n    \"cnt\"\n  ],\n  \"data\": [\n    [\n      \"http://purl.obolibrary.org/obo/GO_0005975\",\n      \"carbohydrate metabolic process\",\n      \"173\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0042593\",\n      \"glucose homeostasis\",\n      \"92\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0032869\",\n      \"cellular response to insulin stimulus\",\n      \"86\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0009749\",\n      \"response to glucose\",\n      \"46\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0032024\",\n      \"positive regulation of insulin secretion\",\n      \"45\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006006\",\n      \"glucose metabolic process\",\n      \"44\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0050796\",\n      \"regulation of insulin secretion\",\n      \"42\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006096\",\n      \"glycolytic process\",\n      \"41\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0001678\",\n      \"intracellular glucose homeostasis\",\n      \"26\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0046835\",\n      \"carbohydrate phosphorylation\",\n      \"25\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_1901135\",\n      \"carbohydrate derivative metabolic process\",\n      \"21\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0070509\",\n      \"calcium ion import\",\n      \"17\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0045721\",\n      \"negative regulation of gluconeogenesis\",\n      \"17\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0061621\",\n      \"canonical glycolysis\",\n      \"16\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0045725\",\n      \"positive regulation of glycogen biosynthetic process\",\n      \"14\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006110\",\n      \"regulation of glycolytic process\",\n      \"12\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0044320\",\n      \"cellular response to leptin stimulus\",\n      \"10\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0051156\",\n      \"glucose 6-phosphate metabolic process\",\n      \"9\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006739\",\n      \"NADP+ metabolic process\",\n      \"9\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0043266\",\n      \"regulation of potassium ion transport\",\n      \"9\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0019318\",\n      \"hexose metabolic process\",\n      \"6\"\n    ],\n    [\n      \"http://purl.obolibrary.org/obo/GO_0006007\",\n      \"glucose catabolic process\",\n      \"5\"\n    ]\n  ],\n  \"count\": 22,\n  \"schema_warnings\": [\n    {\n      \"type\": \"schema_not_fetched\",\n      \"message\": \"⚠️  RECOMMENDATION: Call get_schema() before querying to understand the knowledge graph structure, especially for edge properties.\"\n    }\n  ]\n}",
+      "result_chars": 2866,
+      "redacted": []
+    },
+    {
+      "name": "submit_csv",
+      "args": "780 chars of CSV",
+      "duration_s": 0.002,
+      "ok": true,
+      "error": null,
+      "row_count": null,
+      "result": null,
+      "result_chars": null,
+      "redacted": []
+    }
+  ],
+  "metrics": {
+    "tools_used": [
+      "get_join_strategy",
+      "lookup_uri",
+      "query",
+      "submit_csv"
+    ],
+    "tool_calls": {
+      "get_join_strategy": 1,
+      "query": 11,
+      "lookup_uri": 1,
+      "submit_csv": 1
+    },
+    "tool_sequence": [
+      "get_join_strategy",
+      "query",
+      "query",
+      "query",
+      "lookup_uri",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "query",
+      "submit_csv"
+    ],
+    "total_calls": 14,
+    "queries_run": 11,
+    "queries_ok": 11,
+    "queries_errored": 0,
+    "queries_introspective": 5,
+    "withheld_attempts": {},
+    "leaks_blocked": {},
+    "server_time_s": 149.902,
+    "submitted": true,
+    "blocked": false,
+    "startup_error": null
+  }
+}

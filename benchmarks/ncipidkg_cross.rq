@@ -1,0 +1,50 @@
+#+ summary: Among proteins that take part — on either side — in a curated protein-to-protein
+#+          signaling relationship annotated with the biological process protein ubiquitination,
+#+          return the 10 carrying the most distinct annotated natural sequence variants on record
+#+          elsewhere. Return protein symbol, protein IRI, and variant count, ordered by descending
+#+          variant count, then alphabetically by protein symbol, then by protein IRI to break ties.
+#+ tags:
+#+   - ncipidkg
+#+   - prokn
+
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX obo:  <http://purl.obolibrary.org/obo/>
+PREFIX okn:  <http://example.org/okn/>
+PREFIX bl:   <https://biolink.github.io/biolink-model/>
+
+SELECT ?symbol ?protein (COUNT(DISTINCT ?variant) AS ?variantCount)
+WHERE {
+  # GO_0016567 = protein ubiquitination. Anchor on the process type first: it pins the
+  # signaling graph to ~800 statements before anything else is touched.
+  #
+  # BOTH endpoints count. Taking only one side is a different question with a different
+  # answer, and "the protein that gets ubiquitinated" is not a distinction the prose can
+  # make reliably -- so the benchmark asks for participants on either side.
+  GRAPH <https://purl.org/okn/frink/kg/ncipidkg> {
+    ?statement okn:processType obo:GO_0016567 .
+    { ?statement rdf:subject ?protein }
+    UNION
+    { ?statement rdf:object  ?protein }
+    ?protein rdfs:label ?symbol .
+
+    # The participant IRI IS the UniProt entity -- 462 of the 467 participants are already
+    # purl.uniprot.org IRIs. Do NOT hop through owl:sameAs to reach UniProt: in this graph
+    # owl:sameAs maps a canonical accession to its SECONDARY / obsolete accessions
+    # (P04637 TP53 -> Q15086, Q15087, Q15088, ...), so that hop lands on merged-away entries
+    # and silently answers a different question. The prefix FILTER drops the 5 participants
+    # that are not UniProt entities and evaluates locally.
+    FILTER(STRSTARTS(STR(?protein), "http://purl.uniprot.org/uniprot/"))
+  }
+
+  # No IRI rewrite: both graphs mint UniProt as purl.uniprot.org/uniprot/{acc}. The
+  # federation's catalogued recipe for this pair prescribes an identifiers.org rewrite that
+  # returns 0 rows today. bl:has_sequence_variant resolves exclusively to
+  # up:Natural_Variant_Annotation, so no extra type guard is needed.
+  GRAPH <https://purl.org/okn/frink/kg/prokn> {
+    ?protein bl:has_sequence_variant ?variant .
+  }
+}
+GROUP BY ?symbol ?protein
+ORDER BY DESC(?variantCount) ASC(?symbol) ASC(?protein)
+LIMIT 10

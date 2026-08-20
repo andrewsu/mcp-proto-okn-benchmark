@@ -1,0 +1,11 @@
+gene_symbol,gene_iri,trait_name,trait_iri,weight
+DMD,http://www.ncbi.nlm.nih.gov/gene/1756,Genetic neuromuscular disease,http://www.orpha.net/ORDO/Orphanet_183497,13.8
+DES,http://www.ncbi.nlm.nih.gov/gene/1674,Genetic neuromuscular disease,http://www.orpha.net/ORDO/Orphanet_183497,13.7
+RYR2,http://www.ncbi.nlm.nih.gov/gene/6262,Rare cardiac disease,http://www.orpha.net/ORDO/Orphanet_97929,13.4
+RYR2,http://www.ncbi.nlm.nih.gov/gene/6262,Rare genetic cardiac disease,http://www.orpha.net/ORDO/Orphanet_98054,13.2
+DES,http://www.ncbi.nlm.nih.gov/gene/1674,Neuromuscular disease,http://www.orpha.net/ORDO/Orphanet_68381,13.1
+DMD,http://www.ncbi.nlm.nih.gov/gene/1756,Neuromuscular disease,http://www.orpha.net/ORDO/Orphanet_68381,12.9
+SCN5A,http://www.ncbi.nlm.nih.gov/gene/6331,Rare cardiac disease,http://www.orpha.net/ORDO/Orphanet_97929,12.9
+DES,http://www.ncbi.nlm.nih.gov/gene/1674,Qualitative or quantitative protein defects in neuromuscular diseases,http://www.orpha.net/ORDO/Orphanet_207049,12.8
+DMD,http://www.ncbi.nlm.nih.gov/gene/1756,Qualitative or quantitative protein defects in neuromuscular diseases,http://www.orpha.net/ORDO/Orphanet_207049,12.7
+RYR2,http://www.ncbi.nlm.nih.gov/gene/6262,Genetic cardiac rhythm disease,http://www.orpha.net/ORDO/Orphanet_101934,12.7

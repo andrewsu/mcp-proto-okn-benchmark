@@ -1,0 +1,11 @@
+{
+  "id": "rdkg_cross",
+  "wall_s": 348.83,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've submitted the CSV file with the 10 Fabry disease phenotypes that have the largest total sample size. These are phenotypes that are:\n\n1. **Curated as features of Fabry disease** (from the rdkg rare disease knowledge graph)\n2. **Also appear in electronic-health-record co-occurrence associations** with Fabry disease itself (from the oard-kg graph)\n3. **Have both total sample size and log odds ratio** data from supporting studies (excluding INF values)\n\nThe results are sorted by total sample size descending, with ties broken alphabetically by phenotype name and IRI. Each row represents one phenotype's association with its statistical metrics from the supporting EHR study.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

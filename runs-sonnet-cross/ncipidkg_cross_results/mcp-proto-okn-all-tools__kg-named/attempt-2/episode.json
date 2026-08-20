@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 413.9,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-sonnet-5",
+  "result_text": "CSV submitted with the top 10 proteins participating in NCI-PID curated protein-to-protein signaling relationships annotated with GO:0016567 (protein ubiquitination), ranked by their distinct natural sequence variant counts from ProKN, ordered by descending variant count, then alphabetically by symbol, then by IRI.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

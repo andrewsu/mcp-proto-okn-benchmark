@@ -1,0 +1,110 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          cache-suffix: lint
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Ruff lint
+        run: uv run ruff check .
+
+      - name: Ruff format check
+        run: uv run ruff format --check .
+
+      - name: mypy
+        run: uv run mypy
+
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          cache-suffix: test-${{ matrix.python-version }}
+
+      - name: Set up Python ${{ matrix.python-version }}
+        run: uv python install ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: uv sync --python ${{ matrix.python-version }}
+
+      # Every test is offline: no endpoint, no MCP server, no model. The live
+      # paths are exercised by `okn-benchmark probe` / `reference` / `selfcheck`,
+      # which need credentials CI does not have.
+      - name: Run tests
+        run: uv run python -m pytest -q
+
+  tiers-are-not-hardcoded:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      # A tier must be discoverable from a filename alone. If a tier name ever
+      # appears in code, a corpus that introduces a new one silently stops
+      # working -- so this is a build failure, not a style preference.
+      - name: No tier name may appear in code
+        run: |
+          uv run python - <<'PY'
+          import ast, pathlib, sys
+
+          # Every tier this corpus has used, plus plausible neighbours. A name
+          # here must never be written down in code.
+          RESERVED = {"simple", "hard", "cross", "medium", "easy"}
+
+          # Vocabularies that legitimately share a word with a tier. `--effort`
+          # takes "medium"; that is a reasoning level, not a tier, and the flag
+          # would be unusable if the guard forbade naming its own choices. Only
+          # the values of these keyword arguments are exempt -- a tier name
+          # anywhere else in the file is still a failure.
+          EXEMPT_KEYWORDS = {"choices"}
+
+          def exempt_nodes(tree):
+              """String constants inside an exempt keyword argument's value."""
+              out = set()
+              for node in ast.walk(tree):
+                  if isinstance(node, ast.keyword) and node.arg in EXEMPT_KEYWORDS:
+                      for child in ast.walk(node.value):
+                          if isinstance(child, ast.Constant):
+                              out.add(id(child))
+              return out
+
+          bad = []
+          for p in sorted(pathlib.Path("src").rglob("*.py")):
+              tree = ast.parse(p.read_text())
+              exempt = exempt_nodes(tree)
+              for node in ast.walk(tree):
+                  if isinstance(node, ast.Constant) and isinstance(node.value, str):
+                      if id(node) in exempt:
+                          continue
+                      if node.value.strip().lower() in RESERVED:
+                          bad.append(f"{p}:{node.lineno}: string {node.value!r}")
+                  elif isinstance(node, ast.Name) and node.id.lower() in RESERVED:
+                      bad.append(f"{p}:{node.lineno}: name {node.id}")
+          if bad:
+              print("Tier names must not appear in code:")
+              print("\n".join(f"  {b}" for b in bad))
+              sys.exit(1)
+          print("ok: tiers are discovered, not enumerated")
+          PY

@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 168.36,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've identified and submitted the 10 proteins carrying the most distinct annotated natural sequence variants among those participating in curated protein-to-protein signaling relationships annotated with protein ubiquitination.\n\n**Summary of analysis:**\n- Queried **ncipidkg** (NCI-PID knowledge graph) to find 252 proteins involved in ubiquitination signaling relationships\n- Queried **pankgraph** to count distinct SNPs and SNVs for each protein\n- Retrieved full UniProt IRIs from ncipidkg\n- Formatted results ordered by descending variant count\n\n**Top 10 results:**\n1. FANCG – 10 variants\n2. FANCA – 8 variants  \n3. SPP1 – 7 variants\n4. CASP8 – 5 variants\n5. RCHY1 – 5 variants\n6. CARD11 – 4 variants\n7. FANCF – 4 variants\n8. MSH2 – 4 variants\n9. SIRT3 – 4 variants\n10. BARD1 – 3 variants",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

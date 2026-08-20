@@ -1,0 +1,5 @@
+gene_symbol,gene_IRI,log2_fold_change,adjusted_p_value,T1D_beta_cell_direction
+CDKN1B,https://www.ncbi.nlm.nih.gov/gene/1027,2.1,5.25566e-23,Upregulated in T1D
+KIAA0825,https://www.ncbi.nlm.nih.gov/gene/285600,1.9,1.39474e-05,Upregulated in T1D
+RBMS3,https://www.ncbi.nlm.nih.gov/gene/27303,1.7,8.83799e-10,Upregulated in T1D
+STAT1,https://www.ncbi.nlm.nih.gov/gene/6772,1.2,1.38822e-07,Upregulated in T1D

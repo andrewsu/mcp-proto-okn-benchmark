@@ -1,0 +1,11 @@
+disease_name,disease_iri,biomarker_count,phenotypic_feature_count
+acute myeloid leukemia,http://purl.obolibrary.org/obo/MONDO_0018874,18,1563
+prostate cancer,http://purl.obolibrary.org/obo/MONDO_0008315,29,1350
+neuroblastoma,http://purl.obolibrary.org/obo/MONDO_0005072,11,1110
+plasma cell myeloma,http://purl.obolibrary.org/obo/MONDO_0009693,29,1010
+retinitis pigmentosa,http://purl.obolibrary.org/obo/MONDO_0019200,12,858
+systemic lupus erythematosus,http://purl.obolibrary.org/obo/MONDO_0007915,7,942
+sideroblastic anemia,http://purl.obolibrary.org/obo/MONDO_0015194,12,718
+propionic acidemia,http://purl.obolibrary.org/obo/MONDO_0011628,9,588
+sarcoidosis,http://purl.obolibrary.org/obo/MONDO_0019338,6,562
+dermatitis herpetiformis,http://purl.obolibrary.org/obo/MONDO_0015614,14,501

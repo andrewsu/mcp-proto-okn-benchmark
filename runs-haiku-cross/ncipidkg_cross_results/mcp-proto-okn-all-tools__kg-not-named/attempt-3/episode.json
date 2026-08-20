@@ -1,0 +1,11 @@
+{
+  "id": "ncipidkg_cross",
+  "wall_s": 149.58,
+  "exit_code": 0,
+  "error": null,
+  "model_resolved": "claude-haiku-4-5",
+  "result_text": "Done! I've identified the 10 proteins carrying the most distinct annotated natural sequence variants among those involved in curated protein-to-protein signaling relationships annotated with protein ubiquitination.\n\nThe results show BRCA1 and BRCA2 as the top proteins with 1,637 and 1,898 variants respectively, followed by MSH2 with 462 variants. These proteins are all involved in DNA repair and checkpoint control pathways and are implicated in protein ubiquitination signaling. The data is ordered by descending variant count as requested, with complete IRIs provided.",
+  "timed_out": false,
+  "agent_timeout_s": 900.0,
+  "source": "measured"
+}

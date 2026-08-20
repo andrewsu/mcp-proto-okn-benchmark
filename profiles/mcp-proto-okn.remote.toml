@@ -1,0 +1,13 @@
+# mcp-proto-okn, as deployed. Like the mcp-okn deployment, this is whatever the
+# host is serving that day rather than the current repo — the probe records the
+# tool surface and instruction length so a run stays attributable to a build.
+#
+# To point this at an instance you started yourself instead:
+#   mcp-proto-okn-unified --transport streamable-http --host 127.0.0.1 --port 8000
+# (or set MCP_PROTO_OKN_TRANSPORT / _HOST / _PORT), then use
+#   url = "http://127.0.0.1:8000/mcp"
+name = "mcp-proto-okn"
+
+[upstream]
+transport = "http"
+url = "https://apps.okn.us/okn-mcp/mcp"

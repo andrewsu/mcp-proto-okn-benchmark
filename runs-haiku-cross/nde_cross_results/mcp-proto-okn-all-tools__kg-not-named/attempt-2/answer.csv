@@ -1,0 +1,15 @@
+Disease Name,Disease IRI,Distinct Dataset Count,Distinct Compound Count
+status epilepticus,http://purl.obolibrary.org/obo/MONDO_0002125,3,35
+hepatic encephalopathy,http://purl.obolibrary.org/obo/MONDO_0001711,3,25
+lymphosarcoma,http://purl.obolibrary.org/obo/MONDO_0004638,3,28
+primary central nervous system lymphoma,http://purl.obolibrary.org/obo/MONDO_0002571,3,30
+hepatorenal syndrome,http://purl.obolibrary.org/obo/MONDO_0001382,3,29
+mononeuritis multiplex,http://purl.obolibrary.org/obo/MONDO_0002128,2,39
+nephrocalcinosis,http://purl.obolibrary.org/obo/MONDO_0001567,2,28
+inborn mitochondrial metabolism disorder,http://purl.obolibrary.org/obo/MONDO_0004069,2,36
+B-cell neoplasm,http://purl.obolibrary.org/obo/MONDO_0004095,2,35
+lymphoma,http://purl.obolibrary.org/obo/MONDO_0005062,2,20
+intrahepatic cholangiocarcinoma,http://purl.obolibrary.org/obo/MONDO_0003210,2,24
+plasma cell myeloma,http://purl.obolibrary.org/obo/MONDO_0009693,3,25
+follicular lymphoma,http://purl.obolibrary.org/obo/MONDO_0018906,3,23
+heparin-induced thrombocytopenia,http://purl.obolibrary.org/obo/MONDO_0018048,3,23
