@@ -905,7 +905,7 @@ li { margin:0 0 .4rem; }
 <tr><td>Haiku 4.5</td><td>24.3s</td><td>35.5s</td><td>1.5×</td><td>108.4s</td><td>4.5×</td></tr>
 </tbody></table>
 <p>Not naming the graph costs about 1.4× in every model; withholding the six tools costs 4.5–9.5×. Whatever the agent does to recover a graph it has not been told about, it does not do it by hammering the endpoint — that comes later, in Figure 4.</p>
-<p>Opus's equipped arm is the bluest region of the figure: a median attempt spends 6.3 seconds at the endpoint, and the whole corpus takes 501 seconds. That is roughly an eighth of what the same model needs without the tools, bought for a two-question accuracy drop — the sharpest illustration in the study that <strong>the tooling buys efficiency rather than capability</strong>.</p>
+<p>Opus's equipped arm is the bluest region of the figure: a median attempt spends 6.3 seconds at the endpoint, and the whole corpus takes 501 seconds. That is roughly an eighth of what the same model needs without the tools, bought for a two-question accuracy drop — the sharpest illustration in the study that <strong>the tooling buys efficiency rather than capability</strong> — while nothing is rationed. Section 9 rations it, and the distinction does not survive.</p>
 <p>The baselines rise as the models weaken: Haiku's <em>equipped</em> median is already 3.9× Opus's. A weaker model spends more at the endpoint before anything is taken away.</p>
 <hr>
 <hr>
@@ -1751,7 +1751,82 @@ li { margin:0 0 .4rem; }
 <h2>8. Which tools were used</h2>
 <p><code>query</code>, <code>get_join_strategy</code> and <code>submit_csv</code> appear in every arm. <code>route_query</code> and <code>list_graphs</code> appear almost exclusively when the KG is <em>not</em> named, which is the KG-hint axis behaving as designed. <code>get_join_strategy</code> is used throughout — this is the cross tier, where a join always has to be worked out.</p>
 <hr>
-<h2>9. Overall assessment</h2>
+<h2>9. Capability under a resource budget</h2>
+<p>Sections 4 to 7 report both ablations as costs in time and money, and section 3 reports almost none in accuracy — Opus's <em>ever exact</em> never leaves 12/12 whatever is taken away. Those two readings coexist only because nothing here was rationed: the single ceiling was the 900s agent timeout, which bound on 25 of 324 episodes and on none that answered correctly. <strong>Under a budget, efficiency is capability</strong> — and the study can be asked that question without running anything, because what each attempt spent is already recorded per episode. Below, an attempt counts only if it was correct <strong>and</strong> stayed inside the budget.</p>
+<p>Nothing in this section is a lower bound. It reads the resource use of <em>correct</em> episodes only, and an episode killed at the timeout produced no answer — a failure at every budget, never in a numerator. The <code>≥</code> that qualifies the totals in section 7 has no counterpart here, and <code>build_budget.py</code> refuses to print at all if any correct episode has an incomplete record.</p>
+<h3>Under a server-time budget</h3>
+<table><thead><tr>
+<th>Model</th>
+<th>Condition</th>
+<th>≤10s</th>
+<th>≤20s</th>
+<th>≤40s</th>
+<th>≤80s</th>
+<th>no cap</th>
+</tr></thead><tbody>
+<tr><td><strong>Opus 5</strong></td><td>all tools · KG named</td><td>26</td><td>29</td><td>31</td><td>34</td><td>34</td></tr>
+<tr><td></td><td>all tools · KG not named</td><td>18</td><td>21</td><td>24</td><td>28</td><td>33</td></tr>
+<tr><td></td><td>−6 tools · KG named</td><td>4</td><td>5</td><td>10</td><td>17</td><td>32</td></tr>
+<tr><td><strong>Sonnet 5</strong></td><td>all tools · KG named</td><td>13</td><td>19</td><td>23</td><td>25</td><td>29</td></tr>
+<tr><td></td><td>all tools · KG not named</td><td>5</td><td>10</td><td>15</td><td>18</td><td>21</td></tr>
+<tr><td></td><td>−6 tools · KG named</td><td>2</td><td>3</td><td>5</td><td>13</td><td>25</td></tr>
+<tr><td><strong>Haiku 4.5</strong></td><td>all tools · KG named</td><td>4</td><td>6</td><td>11</td><td>12</td><td>13</td></tr>
+<tr><td></td><td>all tools · KG not named</td><td>2</td><td>3</td><td>3</td><td>6</td><td>8</td></tr>
+<tr><td></td><td>−6 tools · KG named</td><td>0</td><td>0</td><td>0</td><td>1</td><td>7</td></tr>
+</tbody></table>
+<p>Ration the endpoint and the ablated arm collapses where uncapped it looked nearly free. Opus falls from 32 correct to <strong>5 at a 20-second budget</strong>, while its equipped arm only goes 34 → 29: a two-attempt difference becomes a twenty-four-attempt one. The KG-hint arm barely notices (33 → 21), because it was never spending its resource here.</p>
+<h3>Under a cost budget</h3>
+<table><thead><tr>
+<th>Model</th>
+<th>Condition</th>
+<th>≤$0.25</th>
+<th>≤$0.50</th>
+<th>≤$1.00</th>
+<th>≤$1.50</th>
+<th>no cap</th>
+</tr></thead><tbody>
+<tr><td><strong>Opus 5</strong></td><td>all tools · KG named</td><td>0</td><td>18</td><td>26</td><td>30</td><td>34</td></tr>
+<tr><td></td><td>all tools · KG not named</td><td>0</td><td>3</td><td>19</td><td>26</td><td>33</td></tr>
+<tr><td></td><td>−6 tools · KG named</td><td>0</td><td>8</td><td>21</td><td>28</td><td>32</td></tr>
+<tr><td><strong>Sonnet 5</strong></td><td>all tools · KG named</td><td>1</td><td>15</td><td>21</td><td>21</td><td>29</td></tr>
+<tr><td></td><td>all tools · KG not named</td><td>0</td><td>3</td><td>11</td><td>13</td><td>21</td></tr>
+<tr><td></td><td>−6 tools · KG named</td><td>0</td><td>13</td><td>17</td><td>20</td><td>25</td></tr>
+<tr><td><strong>Haiku 4.5</strong></td><td>all tools · KG named</td><td>11</td><td>13</td><td>13</td><td>13</td><td>13</td></tr>
+<tr><td></td><td>all tools · KG not named</td><td>6</td><td>8</td><td>8</td><td>8</td><td>8</td></tr>
+<tr><td></td><td>−6 tools · KG named</td><td>1</td><td>6</td><td>7</td><td>7</td><td>7</td></tr>
+</tbody></table>
+<p>Ration tokens instead and the ordering reverses in the two models with room to show it. At $0.50 Opus scores 18 equipped and 8 with the six tools withheld, but only <strong>3 with the graph unnamed</strong>; Sonnet is 15 equipped, 13 ablated, 3 unnamed. The arm that survives an endpoint budget is the one a token budget breaks. Haiku does not reverse — its ablated arm is the worse of the two on both axes — but Haiku is the model section 10 reports as saturated, and its uncapped 13 / 8 / 7 is already inside the noise of a twelve-question set.</p>
+<p>This is the "two currencies" result of section 10 restated as capability rather than as overhead: whether withholding a tool costs you <em>answers</em> depends on which resource you are short of.</p>
+<h3>Budget needed to reach 50% of the equipped arm's uncapped score</h3>
+<table><thead><tr>
+<th>Model</th>
+<th>Target</th>
+<th>Condition</th>
+<th>Server budget</th>
+<th>vs equipped</th>
+<th>Cost budget</th>
+<th>vs equipped</th>
+</tr></thead><tbody>
+<tr><td><strong>Opus 5</strong></td><td>17/36</td><td>all tools · KG named</td><td>5.8s</td><td>1.0×</td><td>$0.49</td><td>1.0×</td></tr>
+<tr><td></td><td></td><td>all tools · KG not named</td><td>8.9s</td><td>1.5×</td><td>$0.90</td><td>1.8×</td></tr>
+<tr><td></td><td></td><td>−6 tools · KG named</td><td>76.2s</td><td>13.1×</td><td>$0.78</td><td>1.6×</td></tr>
+<tr><td><strong>Sonnet 5</strong></td><td>15/36</td><td>all tools · KG named</td><td>10.4s</td><td>1.0×</td><td>$0.49</td><td>1.0×</td></tr>
+<tr><td></td><td></td><td>all tools · KG not named</td><td>39.0s</td><td>3.7×</td><td>$1.85</td><td>3.7×</td></tr>
+<tr><td></td><td></td><td>−6 tools · KG named</td><td>92.6s</td><td>8.9×</td><td>$0.57</td><td>1.1×</td></tr>
+<tr><td><strong>Haiku 4.5</strong></td><td>7/36</td><td>all tools · KG named</td><td>24.2s</td><td>1.0×</td><td>$0.18</td><td>1.0×</td></tr>
+<tr><td></td><td></td><td>all tools · KG not named</td><td>82.7s</td><td>3.4×</td><td>$0.27</td><td>1.5×</td></tr>
+<tr><td></td><td></td><td>−6 tools · KG named</td><td>319.2s</td><td>13.2×</td><td>$0.61</td><td>3.4×</td></tr>
+</tbody></table>
+<p>Reading a single fixed budget invites picking a flattering one, and the tables above span an eight-fold range in server time and a six-fold one in cost — enough room for a reader to find almost any headline. Inverting the question resists that: for each model, the smallest budget at which an arm still gets half of what the equipped arm managed with no budget at all.</p>
+<p>The server column separates cleanly, and the same way in all three models — withholding the six tools costs <strong>8.9–13.2× the endpoint budget</strong>, withholding the graph name 1.5–3.7×. The cost column is both smaller and inconsistent in direction (1.8× / 3.7× / 1.5× against 1.6× / 1.1× / 3.4×), so the token-budget reversal above is a two-model observation and not a law. The endpoint-budget result is the one that carries.</p>
+<h3>This budget was applied after the fact</h3>
+<p>Every number above is <strong>censoring, not a run under a constraint</strong>. Each episode was recorded with no budget in force, and a budget is then drawn across what it happened to spend. That assumes the agent's trajectory would have been identical up to the moment the budget bound — which is exactly what the 900s timeout does, and exactly what a real budget would not do.</p>
+<p>The assumption fails in a known direction. An agent <em>told</em> it has twenty seconds of endpoint time would triage: fewer exploratory queries, narrower patterns, an earlier commit to an answer. It should therefore score <strong>better</strong> than truncating its unconstrained trajectory predicts. Read the capped columns as a floor on the capped arm's score, and the gaps as a ceiling on the effect. What this establishes is that the effect exists and which resource it is denominated in — not its size.</p>
+<h3>Running it prospectively</h3>
+<p>The harness is most of the way there. <code>--agent-timeout</code> is already a prospective wall-clock budget, and the proxy already times every call, so a cumulative server-time budget is the same mechanism one level down: refuse once an episode's endpoint total passes the ceiling, and record the refusal the way a withheld tool's is recorded, so a budget-exhausted episode is distinguishable in the log from a wrong answer. A token budget is harder and would not be symmetric — the agent host reports cost only on a clean exit, so it would have to be approximated from token accounting mid-episode rather than enforced exactly.</p>
+<p>Two design points would matter more than the mechanism. <strong>Whether the agent is told its budget</strong> decides what is being measured: an unannounced ceiling reproduces the censoring above under real conditions, while an announced one measures triage, which is the more useful capability and the harder scoring problem. And <strong>the budget has to be fixed across arms</strong>, not per-arm, or the comparison dissolves. Both make it a fourth axis rather than a fourth condition, and axes are expensive: three budget levels across the three existing arms is nine cells, 324 episodes per model — the whole study again, three times over. A single ceiling added to the three arms is 108 episodes, and answers the narrower question of whether the censoring above survives enforcement.</p>
+<hr>
+<h2>10. Overall assessment</h2>
 <h3>The two ablations stress different resources</h3>
 <p>Across all three models the two axes separate cleanly — and they separate the same way in each one, which is what makes the result trustworthy at n = 12.</p>
 <table><thead><tr>
@@ -1768,6 +1843,7 @@ li { margin:0 0 .4rem; }
 <p><strong>Withholding the KG name is a reasoning cost.</strong> Token cost rises in all three models (1.28–1.65×) while endpoint work barely moves. The agent has to work out which two graphs the question is about, and that happens in the model rather than at the endpoint.</p>
 <p><strong>Withholding the six discovery tools is an endpoint cost.</strong> The median attempt gets 4.5–9.5× slower at the server in all three models, while token cost stays essentially flat (0.97–1.29×). The agent compensates for the missing schema by interrogating the graph directly.</p>
 <p>So an ablation that looks mild on one axis can be severe on the other, and neither time nor money alone describes what a tool is worth. <code>get_schema</code> and the router are cheap in tokens and enormous in endpoint load; naming the graph is the reverse.</p>
+<p>Section 9 restates this as capability rather than overhead. Give an agent a fixed endpoint budget and the ablated arm starts losing answers it does not lose here; give it a fixed token budget and the unnamed-graph arm does instead. Which tool is worth having depends on which resource is scarce — a question this study can only ask retrospectively, and section 9 says so.</p>
 <h3>What running the ablation on weaker models adds</h3>
 <p>The intuitive expectation — that a weaker model leans on the tools more, so the ablation shows a larger effect — is only half right, and the half that fails is the half that matters for measurement.</p>
 <p><strong>The attempt-level signal does grow as the model weakens.</strong> Removing the six tools costs Opus 2 attempts, Sonnet 4 and Haiku 6. On that measure the weaker the model, the more the tools are demonstrably worth.</p>
@@ -1776,15 +1852,16 @@ li { margin:0 0 .4rem; }
 <p>Sonnet is the informative middle case: capable enough for the metric to have room to move, weak enough that it does move. The KG-name ablation costs it 8 attempts and 4 questions — the largest single effect in the study, and one Opus is too strong to show.</p>
 <p><strong>A tooling ablation therefore needs a model that can already do the task.</strong> Too strong, and the accuracy deltas are small while the real result moves into efficiency, as it does for Opus. Too weak, and there is no signal at all. Report attempt-level counts alongside question-level ones, or the weak-model arm will read as saying nothing when it is in fact where the raw counts move most.</p>
 <hr>
-<h2>10. Limitations</h2>
+<h2>11. Limitations</h2>
 <ul>
 <li><strong>Small n.</strong> Twelve questions, three attempts. One question flipping is worth 8.3 points — more than several of the differences reported here. The Haiku deltas in particular are inside that noise.</li>
 <li><strong>A single run, not an independent replication.</strong> Every cell is three attempts of one pass.</li>
 <li><strong>One question concentrates a single failure mode.</strong> <code>biomarkerkg</code> — the corpus's hardest, and the only question Opus fails in its best arm — turns on one type restriction: the property linking an event to its target is asserted on both key events and key event <em>relationships</em>, and an agent that does not restrict the type over-counts. The answer key and the prose are both correct; the models fell into the same trap. Traced in <a href="QUESTIONS.html"><code>QUESTIONS.md</code></a>.</li>
 <li><strong>Cost and server time are lower bounds</strong> wherever an episode stalled: 25 of 324 episodes were killed at the timeout, and <code>agent.json</code> is only written on a clean exit.</li>
+<li><strong>The budgets in section 9 were applied retrospectively.</strong> No episode was run under a constraint; each was recorded unconstrained and then censored at a budget. A budget-aware agent would triage rather than be truncated, so those capped counts understate what a real capped run would score. The section states the direction of the error and what running it prospectively would take.</li>
 <li><strong>One server, one corpus, one tier</strong>, from a local checkout rather than the deployment.</li>
 </ul>
-<h2>11. Reproducing the numbers</h2>
+<h2>12. Reproducing the numbers</h2>
 <pre><code>export CORPUS=benchmarks
 uv run okn-benchmark reference --corpus "$CORPUS"          # ground truth, no model
 
@@ -1806,7 +1883,9 @@ for model in claude-opus-5 claude-sonnet-5 claude-haiku-4-5-20251001; do
   uv run okn-benchmark report "$out" --markdown "$out/README.md"
 done
 
-uv run python results/build_comparison.py                  # the four cross-model figures</code></pre>
+uv run python results/build_comparison.py                  # the four cross-model figures
+uv run python results/build_budget.py                      # the section 9 budget tables</code></pre>
+<p><code>build_budget.py</code> re-reads the recorded episodes and needs no model, endpoint or network: the budgets in section 9 are applied to runs that already exist.</p>
 <p>Add <code>--effort high</code> for Opus and <code>--effort medium</code> for Sonnet to match the recorded runs; Haiku's was left unset. Each is that model's default.</p>
 <p>Where the figures live:</p>
 <table><thead><tr>
@@ -1818,6 +1897,7 @@ uv run python results/build_comparison.py                  # the four cross-mode
 <tr><td><code>runs-*-cross/&lt;question&gt;_results/ground_truth.csv</code></td><td>expected rows, diffable against any <code>answer.csv</code></td></tr>
 <tr><td><code>runs-*-cross/README.md</code></td><td>the generated per-model report</td></tr>
 <tr><td><code>results/*-by-model.svg</code></td><td>the four cross-model figures, built by <code>build_comparison.py</code></td></tr>
+<tr><td><code>results/build_budget.py</code></td><td>the section 9 tables, recomputed from the same episodes</td></tr>
 </tbody></table>
 <p>Each <code>conditions/*.json</code> records the corpus and its ref, the profile, model, effort, agent version, reference endpoint and engine, and the scoring parameters — so every number is attributable to a specific build rather than to "the server" in the abstract.</p>
 </body>

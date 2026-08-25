@@ -58,6 +58,22 @@ a fifth of the size, and what `build_comparison.py` writes. The PNGs are rendere
 [`SUMMARY.md`](SUMMARY.md) links the PNGs so it stays portable into those tools; the table above
 links the SVGs.
 
+## The budget tables
+
+Section 9 of [`SUMMARY.md`](SUMMARY.md) has no figure. It is a re-reading of the same 324
+episodes under a resource ceiling — an attempt counts only if it was correct *and* stayed inside
+the budget — so there is nothing new to plot, only the recorded numbers counted a different way.
+Its three tables are written by:
+
+```bash
+uv run python results/build_budget.py
+```
+
+which prints them as markdown to stdout, to be pasted back into the section. It reads the three
+roots and nothing else: no model, no endpoint, no network. It also refuses to print if any
+correct episode is missing its recorded cost, because the section's claim that its numbers are
+not lower bounds rests on that and a silent hole would look like a result.
+
 ## Rebuilding
 
 These four are hand-built. The harness renders one runs root at a time and cannot draw three
